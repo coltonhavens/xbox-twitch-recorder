@@ -1,0 +1,175 @@
+{
+ "vod": "2939971395",
+ "start": 2811.0,
+ "end": 2837.5,
+ "title": "Died in 3 seconds.\nBut I DID MY PART",
+ "meaning": "He runs into two enemies, gets dropped almost instantly, and comforts himself: he hit the guy with at least one bullet, so he did his part.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "Oh,",
+   "s": 2816.0,
+   "e": 2816.68,
+   "spk": "me"
+  },
+  {
+   "w": "there's",
+   "s": 2817.6,
+   "e": 2817.94,
+   "spk": "me"
+  },
+  {
+   "w": "two",
+   "s": 2817.94,
+   "e": 2818.18,
+   "spk": "me"
+  },
+  {
+   "w": "of",
+   "s": 2818.18,
+   "e": 2818.32,
+   "spk": "me"
+  },
+  {
+   "w": "them.",
+   "s": 2818.32,
+   "e": 2818.46,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2829.56,
+   "e": 2830.2,
+   "spk": "me"
+  },
+  {
+   "w": "shot",
+   "s": 2830.2,
+   "e": 2830.58,
+   "spk": "me"
+  },
+  {
+   "w": "somebody",
+   "s": 2830.58,
+   "e": 2831.02,
+   "spk": "me"
+  },
+  {
+   "w": "and",
+   "s": 2831.02,
+   "e": 2831.32,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2831.5,
+   "e": 2831.92,
+   "spk": "me"
+  },
+  {
+   "w": "hit",
+   "s": 2831.92,
+   "e": 2832.04,
+   "spk": "me"
+  },
+  {
+   "w": "him",
+   "s": 2832.04,
+   "e": 2832.28,
+   "spk": "me"
+  },
+  {
+   "w": "with",
+   "s": 2832.28,
+   "e": 2832.44,
+   "spk": "me"
+  },
+  {
+   "w": "at",
+   "s": 2832.44,
+   "e": 2832.6,
+   "spk": "me"
+  },
+  {
+   "w": "least",
+   "s": 2832.6,
+   "e": 2832.82,
+   "spk": "me"
+  },
+  {
+   "w": "one",
+   "s": 2832.82,
+   "e": 2833.24,
+   "spk": "me"
+  },
+  {
+   "w": "bullet",
+   "s": 2833.24,
+   "e": 2833.54,
+   "spk": "me"
+  },
+  {
+   "w": "so",
+   "s": 2833.54,
+   "e": 2833.94,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2833.94,
+   "e": 2834.9,
+   "spk": "me"
+  },
+  {
+   "w": "did",
+   "s": 2834.9,
+   "e": 2835.1,
+   "spk": "me"
+  },
+  {
+   "w": "my",
+   "s": 2835.1,
+   "e": 2835.34,
+   "spk": "me"
+  },
+  {
+   "w": "part",
+   "s": 2835.34,
+   "e": 2835.7,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 2835.7,
+   "e": 2835.98,
+   "spk": "me"
+  },
+  {
+   "w": "know.",
+   "s": 2835.98,
+   "e": 2836.32,
+   "spk": "me"
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   2811,
+   2818,
+   "shocked"
+  ],
+  [
+   2818,
+   2829,
+   "sad"
+  ],
+  [
+   2829,
+   2837.5,
+   "laugh"
+  ]
+ ],
+ "name": "2026-11-29_hit_him_with_one_bullet",
+ "caption": "Hit him with at least one bullet. I did my part #callofduty #warzone #mrhype420 #codclips #gaming",
+ "setup": "two of them, one of me..."
+}

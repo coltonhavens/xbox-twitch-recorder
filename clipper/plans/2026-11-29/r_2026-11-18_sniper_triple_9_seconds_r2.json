@@ -1,0 +1,61 @@
+{
+ "vod": "2931992210",
+ "start": 1323.0,
+ "end": 1339.5,
+ "title": "Three guys, one sniper,\nNINE seconds",
+ "meaning": "Repost try 2: three different enemies downed with the sniper in 9 seconds, then 'those are good shots'.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 1326.5,
+   "e": 1327.3
+  },
+  {
+   "w": "DOUBLE!",
+   "s": 1331.5,
+   "e": 1332.3
+  },
+  {
+   "w": "TRIPLE!",
+   "s": 1335.5,
+   "e": 1336.3
+  },
+  {
+   "w": "Those",
+   "s": 1337.82,
+   "e": 1338.06
+  },
+  {
+   "w": "are",
+   "s": 1338.06,
+   "e": 1338.18
+  },
+  {
+   "w": "good",
+   "s": 1338.18,
+   "e": 1338.3
+  },
+  {
+   "w": "shots.",
+   "s": 1338.3,
+   "e": 1338.7
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   1323.0,
+   1331,
+   "calm"
+  ],
+  [
+   1331,
+   9000000000.0,
+   "shocked"
+  ]
+ ],
+ "name": "2026-11-18_sniper_triple_9_seconds_r2",
+ "setup": "three enemies, one scope...",
+ "caption": "One scope, three guys, nine seconds #callofduty #warzone #mrhype420 #codclips #gaming"
+}

@@ -1,0 +1,162 @@
+{
+ "vod": "2937351364",
+ "start": 238.0,
+ "end": 257.5,
+ "title": "Sit down.\nThen MAKE IT TWO",
+ "meaning": "Sniping from a rooftop, he one-shots a guy (sit down), then drops a second one nine seconds later: make it two.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "There",
+   "s": 243.12,
+   "e": 243.82,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 243.82,
+   "e": 244.52,
+   "spk": "me"
+  },
+  {
+   "w": "go,",
+   "s": 244.52,
+   "e": 244.66,
+   "spk": "me"
+  },
+  {
+   "w": "sit",
+   "s": 244.7,
+   "e": 244.76,
+   "spk": "me"
+  },
+  {
+   "w": "down",
+   "s": 244.76,
+   "e": 245.06,
+   "spk": "me"
+  },
+  {
+   "w": "bitch.",
+   "s": 245.06,
+   "e": 245.46,
+   "spk": "me"
+  },
+  {
+   "w": "Got",
+   "s": 247.26,
+   "e": 247.8,
+   "spk": "me"
+  },
+  {
+   "w": "one",
+   "s": 247.8,
+   "e": 247.98,
+   "spk": "me"
+  },
+  {
+   "w": "down",
+   "s": 247.98,
+   "e": 248.22,
+   "spk": "me"
+  },
+  {
+   "w": "on",
+   "s": 248.22,
+   "e": 248.38,
+   "spk": "me"
+  },
+  {
+   "w": "the",
+   "s": 248.38,
+   "e": 248.48,
+   "spk": "me"
+  },
+  {
+   "w": "left",
+   "s": 248.48,
+   "e": 248.64,
+   "spk": "me"
+  },
+  {
+   "w": "side",
+   "s": 248.64,
+   "e": 248.94,
+   "spk": "me"
+  },
+  {
+   "w": "there.",
+   "s": 248.94,
+   "e": 249.84,
+   "spk": "me"
+  },
+  {
+   "w": "Make",
+   "s": 252.73,
+   "e": 253.0,
+   "spk": "me"
+  },
+  {
+   "w": "it",
+   "s": 253.0,
+   "e": 253.18,
+   "spk": "me"
+  },
+  {
+   "w": "two,",
+   "s": 253.18,
+   "e": 253.5,
+   "spk": "me"
+  },
+  {
+   "w": "then",
+   "s": 254.46,
+   "e": 254.58,
+   "spk": "me"
+  },
+  {
+   "w": "make",
+   "s": 254.58,
+   "e": 254.74,
+   "spk": "me"
+  },
+  {
+   "w": "it",
+   "s": 254.74,
+   "e": 254.88,
+   "spk": "me"
+  },
+  {
+   "w": "two.",
+   "s": 254.88,
+   "e": 255.26,
+   "spk": "me"
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   238,
+   242.4,
+   "calm"
+  ],
+  [
+   242.4,
+   247,
+   "rage"
+  ],
+  [
+   247,
+   251.5,
+   "calm"
+  ],
+  [
+   251.5,
+   257.5,
+   "laugh"
+  ]
+ ],
+ "name": "2026-11-29_sit_down_then_make_it_two",
+ "caption": "Sit down. Then make it two #callofduty #warzone #mrhype420 #codclips #gaming",
+ "setup": "sniping from the rooftop..."
+}

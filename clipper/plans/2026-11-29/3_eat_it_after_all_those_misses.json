@@ -1,0 +1,109 @@
+{
+ "vod": "2937351364",
+ "start": 3975.0,
+ "end": 4002.0,
+ "title": "Missed, missed, missed...\nthen EAT THAT",
+ "meaning": "Sniping from a rooftop he keeps peeking and missing, finally drops the guy and lets him hear about it.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 3989.0,
+   "e": 3989.8,
+   "spk": "callout"
+  },
+  {
+   "w": "Let's",
+   "s": 3990.0,
+   "e": 3990.28,
+   "spk": "me"
+  },
+  {
+   "w": "go",
+   "s": 3990.28,
+   "e": 3990.36,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 3990.36,
+   "e": 3990.56,
+   "spk": "me"
+  },
+  {
+   "w": "fucker",
+   "s": 3990.56,
+   "e": 3992.36,
+   "spk": "me"
+  },
+  {
+   "w": "That's",
+   "s": 3995.64,
+   "e": 3996.54,
+   "spk": "me"
+  },
+  {
+   "w": "right",
+   "s": 3996.54,
+   "e": 3996.9,
+   "spk": "me"
+  },
+  {
+   "w": "eat",
+   "s": 3996.9,
+   "e": 3997.36,
+   "spk": "me"
+  },
+  {
+   "w": "shit",
+   "s": 3997.36,
+   "e": 3998.04,
+   "spk": "me"
+  },
+  {
+   "w": "eat",
+   "s": 3998.04,
+   "e": 3998.7,
+   "spk": "me"
+  },
+  {
+   "w": "shit",
+   "s": 3998.7,
+   "e": 3999.14,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 3999.14,
+   "e": 3999.36,
+   "spk": "me"
+  },
+  {
+   "w": "motherfucker",
+   "s": 3999.36,
+   "e": 4001.26,
+   "spk": "me"
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   3975.0,
+   3988.5,
+   "calm"
+  ],
+  [
+   3988.5,
+   3995,
+   "shocked"
+  ],
+  [
+   3995,
+   4002,
+   "rage"
+  ]
+ ],
+ "name": "2026-11-29_eat_it_after_all_those_misses",
+ "caption": "Took a few tries. Worth it #callofduty #warzone #mrhype420 #codclips #gaming",
+ "setup": "peeking from the rooftop..."
+}
