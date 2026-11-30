@@ -1,0 +1,163 @@
+{
+ "vod": "2944595531",
+ "start": 6188.8,
+ "end": 6207.5,
+ "title": "Hold that for me.\nYou too. HOLD THAT",
+ "meaning": "He snipes one guy, finishes off a second six seconds later, and talks trash to both: hold that for me.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "Hey",
+   "s": 6192.4,
+   "e": 6192.8,
+   "spk": "me"
+  },
+  {
+   "w": "take",
+   "s": 6192.8,
+   "e": 6193.06,
+   "spk": "me"
+  },
+  {
+   "w": "DOWN!",
+   "s": 6193.0,
+   "e": 6193.9,
+   "spk": "callout"
+  },
+  {
+   "w": "that",
+   "s": 6193.06,
+   "e": 6193.44,
+   "spk": "me"
+  },
+  {
+   "w": "hold",
+   "s": 6193.44,
+   "e": 6194.1,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 6194.1,
+   "e": 6194.62,
+   "spk": "me"
+  },
+  {
+   "w": "why",
+   "s": 6194.62,
+   "e": 6195.16,
+   "spk": "me"
+  },
+  {
+   "w": "don't",
+   "s": 6195.16,
+   "e": 6195.32,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 6195.32,
+   "e": 6195.38,
+   "spk": "me"
+  },
+  {
+   "w": "hold",
+   "s": 6195.38,
+   "e": 6195.58,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 6195.58,
+   "e": 6195.76,
+   "spk": "me"
+  },
+  {
+   "w": "for",
+   "s": 6195.76,
+   "e": 6195.94,
+   "spk": "me"
+  },
+  {
+   "w": "me",
+   "s": 6195.94,
+   "e": 6196.1,
+   "spk": "me"
+  },
+  {
+   "w": "boy?",
+   "s": 6196.1,
+   "e": 6196.78,
+   "spk": "me"
+  },
+  {
+   "w": "DOUBLE!",
+   "s": 6199.0,
+   "e": 6199.9,
+   "spk": "callout"
+  },
+  {
+   "w": "How",
+   "s": 6200.72,
+   "e": 6200.8,
+   "spk": "me"
+  },
+  {
+   "w": "about",
+   "s": 6200.8,
+   "e": 6200.92,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 6200.92,
+   "e": 6201.1,
+   "spk": "me"
+  },
+  {
+   "w": "hold",
+   "s": 6204.88,
+   "e": 6205.02,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 6205.02,
+   "e": 6205.18,
+   "spk": "me"
+  },
+  {
+   "w": "for",
+   "s": 6205.18,
+   "e": 6205.3,
+   "spk": "me"
+  },
+  {
+   "w": "me",
+   "s": 6205.3,
+   "e": 6205.46,
+   "spk": "me"
+  },
+  {
+   "w": "too",
+   "s": 6205.46,
+   "e": 6205.66,
+   "spk": "me"
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   6188.8,
+   6193,
+   "calm"
+  ],
+  [
+   6193,
+   6207.5,
+   "laugh"
+  ]
+ ],
+ "name": "2026-11-30_hold_that_for_me",
+ "caption": "Why don't you hold that for me. You too #callofduty #warzone #mrhype420 #codclips #gaming"
+}

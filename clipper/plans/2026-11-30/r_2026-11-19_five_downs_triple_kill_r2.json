@@ -1,0 +1,130 @@
+{
+ "vod": "2932398326",
+ "start": 144.0,
+ "end": 190.0,
+ "title": "Shotgun vs a whole building.\nFIVE DOWN",
+ "meaning": "Repost try 2: he clears a building with a shotgun, five downs in about 35 seconds, ending on a triple kill.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 146.5,
+   "e": 147.3,
+   "spk": "callout"
+  },
+  {
+   "w": "DOWN!",
+   "s": 160.0,
+   "e": 160.8,
+   "spk": "callout"
+  },
+  {
+   "w": "That'll",
+   "s": 160.62,
+   "e": 161.14,
+   "spk": "me"
+  },
+  {
+   "w": "be",
+   "s": 161.14,
+   "e": 161.24,
+   "spk": "me"
+  },
+  {
+   "w": "people",
+   "s": 161.24,
+   "e": 161.5,
+   "spk": "me"
+  },
+  {
+   "w": "on",
+   "s": 161.5,
+   "e": 161.68,
+   "spk": "me"
+  },
+  {
+   "w": "this",
+   "s": 161.68,
+   "e": 161.86,
+   "spk": "me"
+  },
+  {
+   "w": "roof.",
+   "s": 161.86,
+   "e": 162.86,
+   "spk": "me"
+  },
+  {
+   "w": "DOWN!",
+   "s": 170.6,
+   "e": 171.4,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh,",
+   "s": 171.8,
+   "e": 172.32,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 172.36,
+   "e": 172.54,
+   "spk": "callout"
+  },
+  {
+   "w": "just",
+   "s": 172.54,
+   "e": 172.66,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 172.66,
+   "e": 172.88,
+   "spk": "me"
+  },
+  {
+   "w": "fucking",
+   "s": 172.88,
+   "e": 173.18,
+   "spk": "me"
+  },
+  {
+   "w": "shotgun.",
+   "s": 173.18,
+   "e": 173.6,
+   "spk": "me"
+  },
+  {
+   "w": "DOUBLE!",
+   "s": 178.5,
+   "e": 179.3,
+   "spk": "callout"
+  },
+  {
+   "w": "TRIPLE KILL!",
+   "s": 181.0,
+   "e": 182.2,
+   "spk": "callout"
+  }
+ ],
+ "fix": {
+  "That'll": "Gotta"
+ },
+ "moods": [
+  [
+   144,
+   170,
+   "calm"
+  ],
+  [
+   170,
+   9000000000.0,
+   "shocked"
+  ]
+ ],
+ "name": "2026-11-19_five_downs_triple_kill_r2",
+ "setup": "clearing this building...",
+ "caption": "One building, one shotgun, five downs #callofduty #warzone #mrhype420 #codclips #gaming"
+}

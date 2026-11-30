@@ -1,0 +1,98 @@
+{
+ "vod": "2944595531",
+ "start": 3921.5,
+ "end": 3953.0,
+ "title": "Three downs in 12 seconds.\nCLIP ALL THAT",
+ "meaning": "He drops three players from one squad in 12 seconds (QUEEENPEACH, LARSON2007, TRUSTNOPE) and tells chat to clip all that.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 3925.0,
+   "e": 3925.9,
+   "spk": "callout"
+  },
+  {
+   "w": "DOUBLE!",
+   "s": 3931.5,
+   "e": 3932.4,
+   "spk": "callout"
+  },
+  {
+   "w": "TRIPLE!",
+   "s": 3937.0,
+   "e": 3937.9,
+   "spk": "callout"
+  },
+  {
+   "w": "There",
+   "s": 3945.12,
+   "e": 3945.66,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 3947.1,
+   "e": 3947.64,
+   "spk": "me"
+  },
+  {
+   "w": "go",
+   "s": 3947.64,
+   "e": 3947.82,
+   "spk": "me"
+  },
+  {
+   "w": "clip",
+   "s": 3947.82,
+   "e": 3948.02,
+   "spk": "me"
+  },
+  {
+   "w": "all",
+   "s": 3948.02,
+   "e": 3948.24,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 3948.24,
+   "e": 3948.56,
+   "spk": "me"
+  },
+  {
+   "w": "That's",
+   "s": 3950.74,
+   "e": 3951.28,
+   "spk": "me"
+  },
+  {
+   "w": "good,",
+   "s": 3951.28,
+   "e": 3951.82,
+   "spk": "me"
+  },
+  {
+   "w": "I'm",
+   "s": 3951.82,
+   "e": 3953.06,
+   "spk": "me"
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   3921.5,
+   3937,
+   "rage"
+  ],
+  [
+   3937,
+   3953,
+   "laugh"
+  ]
+ ],
+ "name": "2026-11-30_triple_then_clip_all_that",
+ "setup": "a squad by the tanks...",
+ "caption": "Three in 12 seconds. Clip all that #callofduty #warzone #mrhype420 #codclips #gaming"
+}

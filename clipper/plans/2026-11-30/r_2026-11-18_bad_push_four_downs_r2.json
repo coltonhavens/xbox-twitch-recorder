@@ -1,0 +1,170 @@
+{
+ "vod": "2931992210",
+ "start": 1375.5,
+ "end": 1416.0,
+ "title": "Their whole squad pushed me.\nTerrible TIMING",
+ "meaning": "Repost try 2: a squad pushes his spot and he downs four of them in 30 seconds, then roasts their push timing.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 1378.0,
+   "e": 1378.8,
+   "spk": "callout"
+  },
+  {
+   "w": "DOUBLE!",
+   "s": 1385.5,
+   "e": 1386.3,
+   "spk": "callout"
+  },
+  {
+   "w": "TRIPLE!",
+   "s": 1394.0,
+   "e": 1394.8,
+   "spk": "callout"
+  },
+  {
+   "w": "4 DOWN!",
+   "s": 1407.5,
+   "e": 1408.3,
+   "spk": "callout"
+  },
+  {
+   "w": "I",
+   "s": 1408.64,
+   "e": 1409.08,
+   "spk": "callout"
+  },
+  {
+   "w": "waited",
+   "s": 1409.08,
+   "e": 1409.52,
+   "spk": "me"
+  },
+  {
+   "w": "just",
+   "s": 1409.52,
+   "e": 1409.8,
+   "spk": "me"
+  },
+  {
+   "w": "in",
+   "s": 1409.8,
+   "e": 1409.96,
+   "spk": "me"
+  },
+  {
+   "w": "time",
+   "s": 1409.96,
+   "e": 1410.1,
+   "spk": "me"
+  },
+  {
+   "w": "for",
+   "s": 1410.1,
+   "e": 1410.26,
+   "spk": "me"
+  },
+  {
+   "w": "me",
+   "s": 1410.26,
+   "e": 1410.36,
+   "spk": "me"
+  },
+  {
+   "w": "to",
+   "s": 1410.36,
+   "e": 1410.46,
+   "spk": "me"
+  },
+  {
+   "w": "play",
+   "s": 1410.46,
+   "e": 1410.66,
+   "spk": "me"
+  },
+  {
+   "w": "it",
+   "s": 1410.66,
+   "e": 1410.72,
+   "spk": "me"
+  },
+  {
+   "w": "out",
+   "s": 1410.72,
+   "e": 1410.88,
+   "spk": "me"
+  },
+  {
+   "w": "boy.",
+   "s": 1410.88,
+   "e": 1411.14,
+   "spk": "me"
+  },
+  {
+   "w": "The",
+   "s": 1413.14,
+   "e": 1413.58,
+   "spk": "me"
+  },
+  {
+   "w": "push",
+   "s": 1413.58,
+   "e": 1413.8,
+   "spk": "me"
+  },
+  {
+   "w": "in",
+   "s": 1413.8,
+   "e": 1413.98,
+   "spk": "me"
+  },
+  {
+   "w": "the",
+   "s": 1413.98,
+   "e": 1414.12,
+   "spk": "me"
+  },
+  {
+   "w": "timing",
+   "s": 1414.12,
+   "e": 1414.38,
+   "spk": "me"
+  },
+  {
+   "w": "was",
+   "s": 1414.38,
+   "e": 1414.6,
+   "spk": "me"
+  },
+  {
+   "w": "just",
+   "s": 1414.6,
+   "e": 1414.94,
+   "spk": "me"
+  },
+  {
+   "w": "terrible.",
+   "s": 1414.94,
+   "e": 1415.36,
+   "spk": "me"
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   1375.5,
+   1394,
+   "rage"
+  ],
+  [
+   1394,
+   9000000000.0,
+   "laugh"
+  ]
+ ],
+ "name": "2026-11-18_bad_push_four_downs_r2",
+ "setup": "a whole squad pushing me...",
+ "caption": "Pushed me with the worst timing ever. 4 down #callofduty #warzone #mrhype420 #codclips #gaming"
+}
