@@ -599,6 +599,43 @@
    "transcribed": true,
    "clipped": [],
    "note": "Nov 29 stream (89m) Warzone Resurgence (Thanksgiving talk with party). 720p ~3.0 Mbps (still low). Nightly run 2026-11-30: full banner OCR (2 fps) downs: 182, 221.5 KINGCOLE, 359.5 THANISANIS, 715-718 (CHUCKY?), 770 UNCLEDOUGH, 1022.5, 1110, 1149.5 + 1150-1154 WIGOGOD, 1190 RETRO OVERLOAD, 1961 PLUG, 2024.5 SPRAGUES279, 2145/2181 SAMUEL L JACKSON, 2835.5 [MOMM]KEUCHTEKWEEN, 3429/3496/3581 YANG2BIG, 3745.5 ROY (scan stopped ~3750). Checked 3620-3680 'I got him, another one' = teammate revive then he dies (no enemy downs, skipped); 1935-1975 one down (PLUG), no line. Unused talk: 2571-2621 rant 'three shot sniper is a waste of space, should down you if it's only three... shoot him in the legs' (unchecked); 2866-2989 'got no bodies this game, zero' (I-suck)."
+  },
+  "2945683422": {
+   "transcribed": true,
+   "clipped": [
+    [
+     1855.0,
+     1891.5,
+     "mosin_build_parachute_snipe"
+    ],
+    [
+     3718.5,
+     3743.5,
+     "double_for_the_win"
+    ]
+   ],
+   "note": "Nov 30 stream (63m) Warzone Resurgence casuals with Panda; no voice 122-1712 (he was on a phone call). 720p ~2.9 Mbps (still low). Nightly run 2026-12-01. Banner downs: 1888.0 ST_COBRA (Mosin one-shot on a parachuting enemy, clipped), 1939 TIVCRYBOUTIT?, 1980 SMOOTHPULSARA, 1998 XX_SKY_2083, 2065 WEEDWITZASHLEY, 2084.5 DOUBLEWOOD123 + 2088.5 VQ_BLOODYDENNY (double, no line), 3698 CLAPPINCH33KS24, 3722 NELLY_NIKES96 + 3724 URIELSUGURU (double, clipped) -> VICTORY 3734 with 14 kills. Checked: 3037-3095 callouts during buy-station menu + teammate fights (messy, skipped); 3455-3520 \"I got you\" = reviving a teammate, no enemy downs (skipped). Panda \"your mom\" banter 2605-2720, 3346-3375 fails stranger test/PG."
+  },
+  "2945363151": {
+   "transcribed": true,
+   "clipped": [
+    [
+     2637.0,
+     2689.0,
+     "playing_with_my_food"
+    ],
+    [
+     2538.6,
+     2648.0,
+     "montage_mosin_one_shots"
+    ]
+   ],
+   "note": "Nov 29-30 stream (85m) Warzone Resurgence casuals with Dakota; later an extraction-style mode at the end (VICTORY 5048). Nightly run 2026-12-01. Mosin downs (down_check sniper): 2541.0 THE_YOGIE_BEAR (one-shot), 2557.5 GATOLOKO2013 (2 shots), 2618.0 FOXPIGEONS (one-shot), 2623.5 NEBULAN (one-shot), 2641.75 MRQUEEFADOR (quickscope one-shot), then he is downed ~2648. Unused talk: 545-585 Mosin tip \"hit him above the shoulders... Mosin is the best sniper\" (talk to Dakota, no kill); 718 rage \"you shut up... he is lucky\" (lag death); 2040-2046 \"that was some moves... I was so dead\" (unchecked); 3250-3292 bots rant \"I die shooting a stupid bot then a real team gets me, that is why I run silencers\" (unchecked); 4628-4671 died to a bot pistol (I-suck); 5052 \"I knew that guy was going to come for a buy, I was camping a buy station\" (no kill banner of his found, skipped)."
+  },
+  "2945614253": {
+   "transcribed": true,
+   "clipped": [],
+   "note": "Nov 30 stream (88m). Audio_Only track has AAC decode errors (channel element 2.4 not allocated): base.en got only 48 lines. Re-transcribe from the 720p audio track before clipping. Nightly run 2026-12-01: not clipped."
   }
  },
  "headshots": {
@@ -830,6 +867,22 @@
      ]
     ]
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "style": "sniper_one_shots",
+   "music": false,
+   "kills": [
+    [
+     "2945363151",
+     [
+      2541.0,
+      2618.0,
+      2623.5,
+      2641.75
+     ]
+    ]
+   ]
   }
  ],
  "reposts": {
@@ -894,10 +947,25 @@
    "likes": [
     0
    ]
+  },
+  "2026-11-19_prison_snipe_team_wipe": {
+   "tries": 2,
+   "last": "2026-12-01",
+   "likes": [
+    0
+   ]
+  },
+  "2026-11-19_timing_country_boy": {
+   "tries": 2,
+   "last": "2026-12-01",
+   "likes": [
+    0
+   ]
   }
  },
  "repost_skipped": {
   "2026-11-18_triple_18_seconds": "2026-11-28: oldest 0-like post, but it has no voice of his (silent kills only), so a repost would break 'personality in every clip'. Skipped.",
-  "2026-11-17_triple_kill_hunter_spree": "2026-11-30: oldest 0-like post, but only callouts (no voice of his), skipped."
+  "2026-11-17_triple_kill_hunter_spree": "2026-11-30: oldest 0-like post, but only callouts (no voice of his), skipped.",
+  "2026-11-19_rooftop_sniper_quad": "2026-12-01: next-oldest 0-like post, but only callouts (no voice of his), skipped."
  }
 }

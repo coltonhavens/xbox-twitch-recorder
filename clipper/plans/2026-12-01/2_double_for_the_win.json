@@ -1,0 +1,212 @@
+{
+ "vod": "2945683422",
+ "start": 3718.5,
+ "end": 3743.5,
+ "title": "Final fight...\nDOUBLE for the WIN",
+ "meaning": "In the final fight he downs two players two seconds apart for the win, then says even with all the trash talk the team pulled it together.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "There",
+   "s": 3721.6,
+   "e": 3722.26,
+   "spk": "me"
+  },
+  {
+   "w": "DOWN!",
+   "s": 3722.0,
+   "e": 3722.9,
+   "spk": "callout"
+  },
+  {
+   "w": "we",
+   "s": 3722.26,
+   "e": 3722.26,
+   "spk": "me"
+  },
+  {
+   "w": "go.",
+   "s": 3722.26,
+   "e": 3723.46,
+   "spk": "me"
+  },
+  {
+   "w": "DOUBLE!",
+   "s": 3724.0,
+   "e": 3724.9,
+   "spk": "callout"
+  },
+  {
+   "w": "We",
+   "s": 3733.55,
+   "e": 3733.88,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 3733.88,
+   "e": 3734.04,
+   "spk": "me"
+  },
+  {
+   "w": "it.",
+   "s": 3734.04,
+   "e": 3734.4,
+   "spk": "me"
+  },
+  {
+   "w": "VICTORY!",
+   "s": 3734.2,
+   "e": 3735.1,
+   "spk": "callout"
+  },
+  {
+   "w": "We",
+   "s": 3734.84,
+   "e": 3734.96,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 3734.96,
+   "e": 3735.14,
+   "spk": "me"
+  },
+  {
+   "w": "it.",
+   "s": 3735.14,
+   "e": 3735.44,
+   "spk": "me"
+  },
+  {
+   "w": "Good",
+   "s": 3735.68,
+   "e": 3735.82,
+   "spk": "me"
+  },
+  {
+   "w": "job.",
+   "s": 3735.82,
+   "e": 3736.0,
+   "spk": "me"
+  },
+  {
+   "w": "even",
+   "s": 3736.68,
+   "e": 3737.08,
+   "spk": "me"
+  },
+  {
+   "w": "with",
+   "s": 3737.08,
+   "e": 3737.3,
+   "spk": "me"
+  },
+  {
+   "w": "all",
+   "s": 3737.3,
+   "e": 3737.4,
+   "spk": "me"
+  },
+  {
+   "w": "the",
+   "s": 3737.4,
+   "e": 3737.58,
+   "spk": "me"
+  },
+  {
+   "w": "trash",
+   "s": 3737.58,
+   "e": 3737.82,
+   "spk": "me"
+  },
+  {
+   "w": "talk",
+   "s": 3737.82,
+   "e": 3738.06,
+   "spk": "me"
+  },
+  {
+   "w": "we",
+   "s": 3738.06,
+   "e": 3738.22,
+   "spk": "me"
+  },
+  {
+   "w": "still",
+   "s": 3738.22,
+   "e": 3738.4,
+   "spk": "me"
+  },
+  {
+   "w": "pulled",
+   "s": 3738.4,
+   "e": 3738.66,
+   "spk": "me"
+  },
+  {
+   "w": "it",
+   "s": 3738.66,
+   "e": 3738.78,
+   "spk": "me"
+  },
+  {
+   "w": "together",
+   "s": 3738.78,
+   "e": 3739.02,
+   "spk": "me"
+  },
+  {
+   "w": "as",
+   "s": 3739.02,
+   "e": 3739.18,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 3739.18,
+   "e": 3739.38,
+   "spk": "me"
+  },
+  {
+   "w": "team",
+   "s": 3739.38,
+   "e": 3739.86,
+   "spk": "me"
+  },
+  {
+   "w": "good",
+   "s": 3739.86,
+   "e": 3741.0,
+   "spk": "me"
+  },
+  {
+   "w": "work",
+   "s": 3741.0,
+   "e": 3741.3,
+   "spk": "me"
+  },
+  {
+   "w": "boys",
+   "s": 3742.2,
+   "e": 3742.6,
+   "spk": "me"
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   3718.5,
+   3726.0,
+   "shocked"
+  ],
+  [
+   3726.0,
+   9000000000.0,
+   "laugh"
+  ]
+ ],
+ "setup": "final fight for the win...",
+ "name": "2026-12-01_double_for_the_win",
+ "caption": "Trash talked each other all game. Still got the dub. 14 kills #callofduty #warzone #mrhype420 #codclips #gaming"
+}

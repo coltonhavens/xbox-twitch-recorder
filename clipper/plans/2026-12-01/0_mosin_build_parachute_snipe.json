@@ -1,0 +1,168 @@
+{
+ "vod": "2945683422",
+ "start": 1855.0,
+ "end": 1891.5,
+ "title": "New Mosin build...\nsniped him MID-AIR",
+ "meaning": "He brags his new Mosin build is slapping, then one-shots an enemy out of the sky while he's still on his parachute.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "got",
+   "s": 1855.82,
+   "e": 1857.02,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 1857.24,
+   "e": 1857.4,
+   "spk": "me"
+  },
+  {
+   "w": "new",
+   "s": 1857.4,
+   "e": 1857.54,
+   "spk": "me"
+  },
+  {
+   "w": "build",
+   "s": 1857.54,
+   "e": 1857.74,
+   "spk": "me"
+  },
+  {
+   "w": "for",
+   "s": 1857.74,
+   "e": 1857.98,
+   "spk": "me"
+  },
+  {
+   "w": "my",
+   "s": 1857.98,
+   "e": 1858.22,
+   "spk": "me"
+  },
+  {
+   "w": "Mosin",
+   "s": 1858.22,
+   "e": 1858.62,
+   "spk": "me"
+  },
+  {
+   "w": "dude",
+   "s": 1858.62,
+   "e": 1858.82,
+   "spk": "me"
+  },
+  {
+   "w": "it's",
+   "s": 1858.82,
+   "e": 1859.1,
+   "spk": "me"
+  },
+  {
+   "w": "fucking",
+   "s": 1859.1,
+   "e": 1859.32,
+   "spk": "me"
+  },
+  {
+   "w": "slapping",
+   "s": 1859.32,
+   "e": 1860.0,
+   "spk": "me"
+  },
+  {
+   "w": "bitches",
+   "s": 1860.0,
+   "e": 1860.48,
+   "spk": "me"
+  },
+  {
+   "w": "dude",
+   "s": 1860.48,
+   "e": 1860.82,
+   "spk": "me"
+  },
+  {
+   "w": "it's",
+   "s": 1860.82,
+   "e": 1862.02,
+   "spk": "me"
+  },
+  {
+   "w": "quick",
+   "s": 1862.32,
+   "e": 1862.62,
+   "spk": "me"
+  },
+  {
+   "w": "man",
+   "s": 1884.62,
+   "e": 1885.06,
+   "spk": "me"
+  },
+  {
+   "w": "my",
+   "s": 1885.06,
+   "e": 1885.32,
+   "spk": "me"
+  },
+  {
+   "w": "computer",
+   "s": 1885.32,
+   "e": 1885.8,
+   "spk": "me"
+  },
+  {
+   "w": "is",
+   "s": 1885.8,
+   "e": 1886.48,
+   "spk": "me"
+  },
+  {
+   "w": "lagging",
+   "s": 1886.48,
+   "e": 1887.68,
+   "spk": "me"
+  },
+  {
+   "w": "DOWN!",
+   "s": 1888.0,
+   "e": 1888.9,
+   "spk": "callout"
+  },
+  {
+   "w": "MID-AIR!",
+   "s": 1889.0,
+   "e": 1889.9,
+   "spk": "callout"
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   1855.0,
+   1886.0,
+   "calm"
+  ],
+  [
+   1886.0,
+   1889.5,
+   "shocked"
+  ],
+  [
+   1889.5,
+   9000000000.0,
+   "laugh"
+  ]
+ ],
+ "memes": [
+  {
+   "t": 1888.1,
+   "kind": "smoked"
+  }
+ ],
+ "name": "2026-12-01_mosin_build_parachute_snipe",
+ "caption": "Said my new Mosin build slaps. Then this guy parachuted in #callofduty #warzone #mrhype420 #codclips #gaming"
+}
