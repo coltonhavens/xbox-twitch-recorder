@@ -1,0 +1,93 @@
+{
+ "vod": "2944595531",
+ "start": 3089.5,
+ "end": 3126.0,
+ "title": "'That was a shot, dude'\n...then I'm in trouble",
+ "setup": "last fight of the game...",
+ "meaning": "In the last fight he downs a guy with a clean scoped shot, brags 'that was a shot, dude', immediately gets in trouble and dies, but the squad still takes the win.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 3093.5,
+   "e": 3094.6,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh,",
+   "s": 3093.9,
+   "e": 3094.58
+  },
+  {
+   "w": "that",
+   "s": 3094.58,
+   "e": 3095.26
+  },
+  {
+   "w": "was",
+   "s": 3095.26,
+   "e": 3095.46
+  },
+  {
+   "w": "a",
+   "s": 3095.46,
+   "e": 3095.72
+  },
+  {
+   "w": "shot,",
+   "s": 3095.72,
+   "e": 3096.0
+  },
+  {
+   "w": "dude.",
+   "s": 3096.06,
+   "e": 3096.6
+  },
+  {
+   "w": "I'm",
+   "s": 3107.9,
+   "e": 3108.3
+  },
+  {
+   "w": "in",
+   "s": 3108.44,
+   "e": 3108.58
+  },
+  {
+   "w": "trouble.",
+   "s": 3108.58,
+   "e": 3109.2
+  },
+  {
+   "w": "VICTORY!",
+   "s": 3123.0,
+   "e": 3125.8,
+   "spk": "callout"
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   3089.5,
+   3093.5,
+   "calm"
+  ],
+  [
+   3093.5,
+   3100,
+   "laugh"
+  ],
+  [
+   3100,
+   3118,
+   "shocked"
+  ],
+  [
+   3118,
+   9000000000.0,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-03_that_was_a_shot_then_trouble",
+ "caption": "That was a shot, dude. Then I was in trouble. Still a dub #callofduty #warzone #mrhype420 #codclips #gaming"
+}

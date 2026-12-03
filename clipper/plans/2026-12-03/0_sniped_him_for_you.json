@@ -1,0 +1,141 @@
+{
+ "vod": "2944595531",
+ "start": 10406.5,
+ "end": 10475.0,
+ "title": "Triple + squad wipe.\nThen I avenged my buddy",
+ "setup": "enemy squad on the river walk...",
+ "meaning": "He drops three players and wipes a squad on the river walk, then when his teammate goes down he snipes the guy right back: 'I got him for you buddy, I sniped him for you.'",
+ "type": "talk",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 10409.5,
+   "e": 10414.0,
+   "spk": "callout"
+  },
+  {
+   "w": "SQUAD WIPED!",
+   "s": 10417.0,
+   "e": 10419.0,
+   "spk": "callout"
+  },
+  {
+   "w": "DOWN!",
+   "s": 10419.5,
+   "e": 10421.0,
+   "spk": "callout"
+  },
+  {
+   "w": "THREE DOWNS!",
+   "s": 10422.5,
+   "e": 10425.0,
+   "spk": "callout"
+  },
+  {
+   "w": "DOWN!",
+   "s": 10465.2,
+   "e": 10467.4,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh,",
+   "s": 10468.58,
+   "e": 10468.98
+  },
+  {
+   "w": "I",
+   "s": 10468.98,
+   "e": 10469.38
+  },
+  {
+   "w": "got",
+   "s": 10469.38,
+   "e": 10469.56
+  },
+  {
+   "w": "him",
+   "s": 10469.56,
+   "e": 10469.72
+  },
+  {
+   "w": "I",
+   "s": 10469.72,
+   "e": 10470.0
+  },
+  {
+   "w": "got",
+   "s": 10470.0,
+   "e": 10470.14
+  },
+  {
+   "w": "him",
+   "s": 10470.14,
+   "e": 10470.28
+  },
+  {
+   "w": "for",
+   "s": 10470.28,
+   "e": 10470.42
+  },
+  {
+   "w": "you",
+   "s": 10470.42,
+   "e": 10470.52
+  },
+  {
+   "w": "buddy",
+   "s": 10470.52,
+   "e": 10470.74
+  },
+  {
+   "w": "I",
+   "s": 10470.74,
+   "e": 10472.08
+  },
+  {
+   "w": "sniped",
+   "s": 10472.08,
+   "e": 10472.4
+  },
+  {
+   "w": "him",
+   "s": 10472.4,
+   "e": 10472.54
+  },
+  {
+   "w": "for",
+   "s": 10472.54,
+   "e": 10472.72
+  },
+  {
+   "w": "you",
+   "s": 10472.72,
+   "e": 10472.92
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   10406.5,
+   10409,
+   "calm"
+  ],
+  [
+   10409,
+   10426,
+   "shocked"
+  ],
+  [
+   10426,
+   10466,
+   "calm"
+  ],
+  [
+   10466,
+   9000000000.0,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-03_sniped_him_for_you",
+ "caption": "Three down, squad wiped, then I got one back for my buddy #callofduty #warzone #mrhype420 #codclips #gaming"
+}
