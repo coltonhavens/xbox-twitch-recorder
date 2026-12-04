@@ -606,9 +606,14 @@
      5182.5,
      5225.0,
      "knew_there_was_a_guy"
+    ],
+    [
+     3777.0,
+     3839.0,
+     "thanks_everybody_but_panda"
     ]
    ],
-   "note": "Nov 27-28 stream (3h11m) Warzone Resurgence, mostly casuals with Panda (on Discord via his phone), Dakota, Brent, cool gamer; lots of party/mic-check talk (stranger test fails). 720p ~2.8-3.0 Mbps. Nightly run 2026-11-30. Banner downs (exact): 2537 SHOE2017, 2551 CROC_SIMPL_ONO, 2569 SPY_971, 2578 QVOSQUAL_JASON; 3925 SK0DN QUEEENPEACHZ03, 3931.5 LARSON2007, 3937 ENBUD TRUSTNOPE (triple 12s); 6076.5 (roof snipe); 6193 SLOWBURN, 6199 ICEMALEC360; 10419 SILLY000 + 10422.5 XXTHETANGERINE (double, no line found by medium.en). Unused talk: 2118-2181 after a VICTORY (final kill ~2134, kill cam 2146-2155) 'they should have play of the game... that was my kill, my bullet mattered, yours didn't' (talk over menus, medium); 6339-6347 'look at that Panda, I got two more kills than you... that's cuz I was better' (scoreboard roast, visuals unchecked); 8251 'I just got melted, I'm so blind' (I-suck); 6742 'I just got assassinated'. base.en VAD timestamps drift ~20-30 s early vs medium.en here (e.g. 'I don't try hard' base 2512 -> real 2540). 2026-12-02: clipped 2116.5-2172.5 VICTORY + Mosin final kill cam 2146-2157 + 'my bullet mattered, yours didn't' 2166-2171 (medium.en). 6336-6346 scoreboard roast 'two more kills than you, Panda' checked: Panda not on the scoreboard, too thin (skipped). 2026-12-03: banner OCR 10400-10470: 10409.5 XSECRETMIMIXD (Mosin, LONGSHOT + HEADSHOT ELIMINATION popups ~3 s later, finisher test not done), SQUAD WIPED 10417, 10419.5 SILLY000 (WZ.55 Striga), 10422.5 XXTHETANGERINE (Mosin), teammate down 10465.5 then 10466.5 SWXZ (Mosin) + 'I got him for you buddy, I sniped him for you' 10468.6 (clipped). 3079.5 SQUAD WIPED popup (no ENEMY DOWNED banner of his before it), 3093.5 GRUMPYCAT64 + 'oh that was a shot dude' + 'I'm in trouble' 3108, dies ~3117, VICTORY 3123 (clipped). 5183-5224 'I knew there was a guy over there' -> sniped ~5196 -> 'I'm dead... I'm coming back' (clipped). Checked 11380-11483 (no usable talk)."
+   "note": "Nov 27-28 stream (3h11m) Warzone Resurgence, mostly casuals with Panda (on Discord via his phone), Dakota, Brent, cool gamer; lots of party/mic-check talk (stranger test fails). 720p ~2.8-3.0 Mbps. Nightly run 2026-11-30. Banner downs (exact): 2537 SHOE2017, 2551 CROC_SIMPL_ONO, 2569 SPY_971, 2578 QVOSQUAL_JASON; 3925 SK0DN QUEEENPEACHZ03, 3931.5 LARSON2007, 3937 ENBUD TRUSTNOPE (triple 12s); 6076.5 (roof snipe); 6193 SLOWBURN, 6199 ICEMALEC360; 10419 SILLY000 + 10422.5 XXTHETANGERINE (double, no line found by medium.en). Unused talk: 2118-2181 after a VICTORY (final kill ~2134, kill cam 2146-2155) 'they should have play of the game... that was my kill, my bullet mattered, yours didn't' (talk over menus, medium); 6339-6347 'look at that Panda, I got two more kills than you... that's cuz I was better' (scoreboard roast, visuals unchecked); 8251 'I just got melted, I'm so blind' (I-suck); 6742 'I just got assassinated'. base.en VAD timestamps drift ~20-30 s early vs medium.en here (e.g. 'I don't try hard' base 2512 -> real 2540). 2026-12-02: clipped 2116.5-2172.5 VICTORY + Mosin final kill cam 2146-2157 + 'my bullet mattered, yours didn't' 2166-2171 (medium.en). 6336-6346 scoreboard roast 'two more kills than you, Panda' checked: Panda not on the scoreboard, too thin (skipped). 2026-12-03: banner OCR 10400-10470: 10409.5 XSECRETMIMIXD (Mosin, LONGSHOT + HEADSHOT ELIMINATION popups ~3 s later, finisher test not done), SQUAD WIPED 10417, 10419.5 SILLY000 (WZ.55 Striga), 10422.5 XXTHETANGERINE (Mosin), teammate down 10465.5 then 10466.5 SWXZ (Mosin) + 'I got him for you buddy, I sniped him for you' 10468.6 (clipped). 3079.5 SQUAD WIPED popup (no ENEMY DOWNED banner of his before it), 3093.5 GRUMPYCAT64 + 'oh that was a shot dude' + 'I'm in trouble' 3108, dies ~3117, VICTORY 3123 (clipped). 5183-5224 'I knew there was a guy over there' -> sniped ~5196 -> 'I'm dead... I'm coming back' (clipped). Checked 11380-11483 (no usable talk). 2026-12-04: medium.en 3690-3850: downs 3741 [SK0DN]QUEEENPEACHZ03, 3749 [EHBUD]TRUSTNOPE, 3765 BEACONTHUNDER, then he is downed on the train tracks ~3780, begs for a pickup, revived ~3824, 'thanks everybody besides Panda for helping me there' 3833 (clipped 3777-3839). Checked/skipped: 6735-6800 'I just got assassinated' (he also downs FLYBLAKE_XD 6740, messy); 8240-8290 'I just got melted' (I-suck, short); 8360-8420 no talk; 10030-10080 only 'the one with the three bullets in it' (down TURTLE9O 10030); 3500-3560 'there's a sniper... that's a real guy' (teammates dying, no payoff)."
   },
   "2944892033": {
    "transcribed": true,
@@ -618,7 +623,7 @@
   "2944924337": {
    "transcribed": true,
    "clipped": [],
-   "note": "Nov 29 stream (89m) Warzone Resurgence (Thanksgiving talk with party). 720p ~3.0 Mbps (still low). Nightly run 2026-11-30: full banner OCR (2 fps) downs: 182, 221.5 KINGCOLE, 359.5 THANISANIS, 715-718 (CHUCKY?), 770 UNCLEDOUGH, 1022.5, 1110, 1149.5 + 1150-1154 WIGOGOD, 1190 RETRO OVERLOAD, 1961 PLUG, 2024.5 SPRAGUES279, 2145/2181 SAMUEL L JACKSON, 2835.5 [MOMM]KEUCHTEKWEEN, 3429/3496/3581 YANG2BIG, 3745.5 ROY (scan stopped ~3750). Checked 3620-3680 'I got him, another one' = teammate revive then he dies (no enemy downs, skipped); 1935-1975 one down (PLUG), no line. Unused talk: 2571-2621 rant 'three shot sniper is a waste of space, should down you if it's only three... shoot him in the legs' (unchecked); 2866-2989 'got no bodies this game, zero' (I-suck). 2026-12-02: 2555-2628 three-shot-sniper rant is over a death/redeploy and mostly unintelligible (skipped); 1138-1200 downs have no voice (skipped)."
+   "note": "Nov 29 stream (89m) Warzone Resurgence (Thanksgiving talk with party). 720p ~3.0 Mbps (still low). Nightly run 2026-11-30: full banner OCR (2 fps) downs: 182, 221.5 KINGCOLE, 359.5 THANISANIS, 715-718 (CHUCKY?), 770 UNCLEDOUGH, 1022.5, 1110, 1149.5 + 1150-1154 WIGOGOD, 1190 RETRO OVERLOAD, 1961 PLUG, 2024.5 SPRAGUES279, 2145/2181 SAMUEL L JACKSON, 2835.5 [MOMM]KEUCHTEKWEEN, 3429/3496/3581 YANG2BIG, 3745.5 ROY (scan stopped ~3750). Checked 3620-3680 'I got him, another one' = teammate revive then he dies (no enemy downs, skipped); 1935-1975 one down (PLUG), no line. Unused talk: 2571-2621 rant 'three shot sniper is a waste of space, should down you if it's only three... shoot him in the legs' (unchecked); 2866-2989 'got no bodies this game, zero' (I-suck). 2026-12-02: 2555-2628 three-shot-sniper rant is over a death/redeploy and mostly unintelligible (skipped); 1138-1200 downs have no voice (skipped). 2026-12-04: 3680-3715 'I almost died on my own saliva' over a teammate death (no context on screen, skipped)."
   },
   "2945683422": {
    "transcribed": true,
@@ -658,9 +663,19 @@
      4618.5,
      4676.2,
      "bot_pistol_again"
+    ],
+    [
+     1423.0,
+     1480.0,
+     "unmute_yourself_every_game"
+    ],
+    [
+     3221.0,
+     3257.0,
+     "top_10_but_casuals"
     ]
    ],
-   "note": "Nov 29-30 stream (85m) Warzone Resurgence casuals with Dakota; later an extraction-style mode at the end (VICTORY 5048). Nightly run 2026-12-01. Mosin downs (down_check sniper): 2541.0 THE_YOGIE_BEAR (one-shot), 2557.5 GATOLOKO2013 (2 shots), 2618.0 FOXPIGEONS (one-shot), 2623.5 NEBULAN (one-shot), 2641.75 MRQUEEFADOR (quickscope one-shot), then he is downed ~2648. Unused talk: 545-585 Mosin tip \"hit him above the shoulders... Mosin is the best sniper\" (talk to Dakota, no kill); 718 rage \"you shut up... he is lucky\" (lag death); 2040-2046 \"that was some moves... I was so dead\" (unchecked); 3250-3292 bots rant \"I die shooting a stupid bot then a real team gets me, that is why I run silencers\" (unchecked); 4628-4671 died to a bot pistol (I-suck); 5052 \"I knew that guy was going to come for a buy, I was camping a buy station\" (no kill banner of his found, skipped). 2026-12-02: medium.en + banner OCR 1985-2058: downs 1996.2 XX_STRAWBERRY, 2002.0 STALEBAG, 2013.8 FRESHVELOCITY, 2023.0 ELARAB, 2030.5 EL-POE-T (teammates LA MIGRA dead 2010, KINGRAGNAR31 down 2020), 'clip that... that was some moves... I was so dead' 2034-2046, he dies ~2049 (clipped). 3238-3297 bots/silencer rant plays over lobby + helicopter intro (screen doesn't match, skipped). 2026-12-03: clipped 4618.5-4676.2 bot pistol death + 'doesn't seem to matter, I have to play like they're all real' (medium.en). 4465-4560 is callouts only (skipped). 695-745 lag death rage 'you shut up dude... he's lucky I lagged' (medium.en confirms; 'you shut up' is aimed at someone we can't hear, stranger test borderline, unused)."
+   "note": "Nov 29-30 stream (85m) Warzone Resurgence casuals with Dakota; later an extraction-style mode at the end (VICTORY 5048). Nightly run 2026-12-01. Mosin downs (down_check sniper): 2541.0 THE_YOGIE_BEAR (one-shot), 2557.5 GATOLOKO2013 (2 shots), 2618.0 FOXPIGEONS (one-shot), 2623.5 NEBULAN (one-shot), 2641.75 MRQUEEFADOR (quickscope one-shot), then he is downed ~2648. Unused talk: 545-585 Mosin tip \"hit him above the shoulders... Mosin is the best sniper\" (talk to Dakota, no kill); 718 rage \"you shut up... he is lucky\" (lag death); 2040-2046 \"that was some moves... I was so dead\" (unchecked); 3250-3292 bots rant \"I die shooting a stupid bot then a real team gets me, that is why I run silencers\" (unchecked); 4628-4671 died to a bot pistol (I-suck); 5052 \"I knew that guy was going to come for a buy, I was camping a buy station\" (no kill banner of his found, skipped). 2026-12-02: medium.en + banner OCR 1985-2058: downs 1996.2 XX_STRAWBERRY, 2002.0 STALEBAG, 2013.8 FRESHVELOCITY, 2023.0 ELARAB, 2030.5 EL-POE-T (teammates LA MIGRA dead 2010, KINGRAGNAR31 down 2020), 'clip that... that was some moves... I was so dead' 2034-2046, he dies ~2049 (clipped). 3238-3297 bots/silencer rant plays over lobby + helicopter intro (screen doesn't match, skipped). 2026-12-03: clipped 4618.5-4676.2 bot pistol death + 'doesn't seem to matter, I have to play like they're all real' (medium.en). 4465-4560 is callouts only (skipped). 695-745 lag death rage 'you shut up dude... he's lucky I lagged' (medium.en confirms; 'you shut up' is aimed at someone we can't hear, stranger test borderline, unused). 2026-12-04: clipped 1423-1480 mute/unmute rant while he walks the settings menu on screen ('why do I have to do that for myself every game'), ends on a Mosin quickscope one-shot down PACKER5555 ~1474.5 (ONE SHOT ONE KILL / QUICK SCOPE popup); clipped 3221-3257 stats screen '244 games, top 10 210 times... it's casuals, take that with a grain of salt... they've made the bots pretty decent'. Checked 4035-4075 'that guy came in and wrecked us' (teammate down/revive, no downs of his, skipped)."
   },
   "2945614253": {
    "transcribed": true,
@@ -1016,6 +1031,20 @@
   "2026-11-21_last_guy_very_top": {
    "tries": 2,
    "last": "2026-12-03",
+   "likes": [
+    0
+   ]
+  },
+  "2026-11-21_stupid_robot_three_downs": {
+   "tries": 2,
+   "last": "2026-12-04",
+   "likes": [
+    0
+   ]
+  },
+  "2026-11-22_bot_pistol_rant": {
+   "tries": 2,
+   "last": "2026-12-04",
    "likes": [
     0
    ]
