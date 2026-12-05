@@ -141,7 +141,7 @@ score (`kit/colton_voice.npy`, resemblyzer) is a hint only: game audio makes it 
 ## Daily montage — ON for a 1-week test (Colton, Nov 21: "I like them all, let's run them for the next week")
 Every night: 5 clips (≥2 personality) + **1 montage, 10–15 s** = 6 plans. The Mac poster has a 6th slot at 21:00.
 Rotate the montage style by day: Mon/Thu triple-kill (kill-to-kill, `trap_slow_1`, each triple from ONE fight),
-Tue/Fri sniper one-shot downs (confirmed downs, not finishers), Wed/Sat sniper headshot downs if the pool has 4+
+Tue sniper one-shot downs, Fri sniper multi-kill runs (see "Sniper multi-kill montage" below) (confirmed downs, not finishers), Wed/Sat sniper headshot downs if the pool has 4+
 unused (else one-shot), Sun best kills of the week. Captions/callouts on every kill. Title says what it is.
 Name montage plans `5_<style>_montage.json`.
 ## (montage details)
@@ -223,3 +223,18 @@ For each clip: title, the one-sentence meaning, stream + timestamp, length. Plus
 "Schedule days in advance so if my computer is off one day we still have videos going out."
 - The Mac poster now schedules every finished clip it finds (not just 6 a day) into the next free slots, up to 4 days ahead. A day with the Mac off still posts from that queue.
 - To fill the queue: each night check GHL (get-posts, type scheduled, @mrhype4208, next 4 days). If fewer than 20 posts are scheduled, make up to 8 clips that night instead of 5 (still max 2 reposts, still every rule above; never pad with weak clips; the 3.9 h stream 2939971395 and other backlog streams still have plenty of unclipped moments).
+
+## Sniper multi-kill montage (Colton Dec 4: "This is actually really good", approved into the rotation)
+Fridays (rotation above). Built from sniper RUNS: 2+ confirmed sniper downs in ONE fight within ~10 s (doubles,
+triples, squad wipes). Example plan: `clipper/examples_sniper_multikill_2026-12-04.json` (no-music montage format).
+- Check the weapon on a frame (scope / sniper in hand) for every down. Banner times from the ledger notes are fine.
+- Each run plays whole, in real time (never cut inside a run), ~1.6-1.8 s before the first shot, ~1.8 s after the last down.
+  Callouts: DOWN!, DOUBLE KILL!, TRIPLE!, SQUAD WIPED!.
+- His personality: add his own line right after a run when he reacts to it (separate piece with "words" + "post").
+  End on his best line. At least one line in every montage.
+- Aim for ~30 s (3-4 runs). If the runs push it past ~40 s, drop the run with no voice first.
+- Fresh footage only: don't reuse a run already posted in a clip or montage in the last 2 weeks (check ledger "clipped").
+- **Two versions (Colton wants both):** Warzone runs -> headline "SNIPER MULTI-KILL\nMONTAGE". Multiplayer runs ->
+  headline "MULTIPLAYER SNIPER\nMONTAGE"; when a stream has multiplayer games, prefer the multiplayer version that Friday.
+  Never mix Warzone and multiplayer runs in one montage.
+- Not enough fresh runs (fewer than 3)? Fall back to the sniper one-shot montage and say so in the report.
