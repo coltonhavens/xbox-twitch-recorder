@@ -140,9 +140,8 @@ score (`kit/colton_voice.npy`, resemblyzer) is a hint only: game audio makes it 
 
 ## Daily montage — ON for a 1-week test (Colton, Nov 21: "I like them all, let's run them for the next week")
 Every night: 5 clips (≥2 personality) + **1 montage, 10–15 s** = 6 plans. The Mac poster has a 6th slot at 21:00.
-Rotate the montage style by day: Mon/Thu triple-kill (kill-to-kill, `trap_slow_1`, each triple from ONE fight),
-Tue sniper one-shot downs, Fri sniper multi-kill runs (see "Sniper multi-kill montage" below) (confirmed downs, not finishers), Wed/Sat sniper headshot downs if the pool has 4+
-unused (else one-shot), Sun best kills of the week. Captions/callouts on every kill. Title says what it is.
+Rotate the montage style by day. **Themed days are LOCKED (Colton Dec 4, "Love it")** — see "Themed montage days" below.
+Captions/callouts on every kill.
 Name montage plans `5_<style>_montage.json`.
 ## (montage details)
 Write one plan with `"type": "montage"` (format at the top of `make_montage.py`). Rendered by the same push.
@@ -238,3 +237,22 @@ triples, squad wipes). Example plan: `clipper/examples_sniper_multikill_2026-12-
   headline "MULTIPLAYER SNIPER\nMONTAGE"; when a stream has multiplayer games, prefer the multiplayer version that Friday.
   Never mix Warzone and multiplayer runs in one montage.
 - Not enough fresh runs (fewer than 3)? Fall back to the sniper one-shot montage and say so in the report.
+
+## Themed montage days (Colton Dec 4 — overrides any older day rotation)
+The day = the day the montage POSTS (Mountain time). Only the daily montage is themed; the 5 clips stay mixed.
+| Day | Name | What's in it |
+|---|---|---|
+| Mon | MULTI-KILL MONDAY | triple kills, each triple from ONE fight |
+| Tue | ONE SHOT TUESDAY | sniper one-shot downs (confirmed downs, not finishers) |
+| Wed | HEADSHOT WEDNESDAY | sniper headshots that DOWN the enemy (pool needs 4+ unused, else one-shots) |
+| Thu | TRIPLE THREAT THURSDAY | triple kills, each from ONE fight |
+| Fri | SNIPER FRIDAY | sniper multi-kill runs (see "Sniper multi-kill montage"); multiplayer weeks -> MULTIPLAYER SNIPER FRIDAY |
+| Sat | SQUAD WIPE SATURDAY | whole squads wiped, each wipe one unbroken fight; no fresh wipes -> headshots |
+| Sun | BEST OF THE WEEK SUNDAY | his best kills of the week |
+- **Headline:** line 1 = the day name, line 2 = what it is and says MONTAGE when kills are from different games,
+  e.g. `"SNIPER FRIDAY\nMULTI-KILL MONTAGE"`, `"ONE SHOT TUESDAY\nSNIPER MONTAGE"`. Same day name every week, same spelling.
+- **Caption:** starts with the day name, ends with "New <Day Name> every week." then the usual hashtags, e.g.
+  "Sniper Friday: doubles, a triple and a squad wipe. New Sniper Friday every week. #callofduty #warzone #mrhype420 #codmontage #gaming"
+- If the day's style has no fresh material, use the fallback named above but keep the day's own name only if it fits;
+  otherwise use the fallback's style with the day name dropped, and say so in the report.
+- All kill-montage v2 rules still apply (no music, real time, never cut inside a run, his voice in every montage).
