@@ -256,3 +256,17 @@ The day = the day the montage POSTS (Mountain time). Only the daily montage is t
 - If the day's style has no fresh material, use the fallback named above but keep the day's own name only if it fits;
   otherwise use the fallback's style with the day name dropped, and say so in the report.
 - All kill-montage v2 rules still apply (no music, real time, never cut inside a run, his voice in every montage).
+
+## Sniper Streak series (Colton Dec 5)
+Counts his sniper downs in ONE life (only dying ends it; other-gun downs don't count and don't break it; every counted
+down needs the sniper on screen: scope + small mag count). Renderer: `"type": "streak"` -> `make_streak.py`
+(example `examples_sniper_streak_1.json`). Rules:
+- **No cuts (Colton: "no proof I did not die" with cuts).** One unbroken window from ~3 s before the first counted
+  down to the death or the VICTORY screen. Kills, his lines and the end play in real time; gaps are fast-forwarded to
+  ~2 s each with a FAST FORWARD callout. Headline: "SNIPER STREAK #N\nNO CUTS. NO DEATHS."
+- Counter callouts "1 IN A ROW", "2 IN A ROW"...; end label "NO DEATHS. PB: X" or "NEW PB: X" or "STREAK OVER: X".
+- **Voice-over:** a calm line in his own cloned voice over the first snipe (ElevenLabs voice "Colton havens"
+  WCHlmHpIvrEJaYpmgYP7, model eleven_multilingual_v2, NOT the energetic one; casual, like talking to a friend while
+  watching), e.g. "Alright, sniper streak number two. My best is seven. Let's see if I can beat it." Cartoon stays in
+  its corner (no big intro card). Save the mp3 to `kit/vo/sniper_streak_N.mp3`.
+- Personal best: 7 (streak #1, VOD 2944595531, 10319-10516, ended in VICTORY). Make a new one when a streak hits 5+.

@@ -123,6 +123,20 @@ def no_music(plan, outdir):
         lst = os.path.join(d, "list.txt"); open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
         raw = os.path.join(d, "raw.mp4")
         run("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", raw)
+        vo = plan.get("vo")      # {"file": mp3, "at": s, "words": [[w, s, e], ...]} voice-over in his cloned voice (sniper streak)
+        if vo:
+            at = float(vo.get("at", 0.3)); dur = max(e for _, _, e in vo["words"]) + 0.3
+            mixed = os.path.join(d, "raw_vo.mp4")
+            vof = vo["file"] if os.path.isabs(vo["file"]) else os.path.join(HERE, vo["file"])
+            duck = f"if(between(t,{at:.2f},{at + dur:.2f}),0.35,1)"
+            run("ffmpeg", "-v", "error", "-y", "-i", raw, "-i", vof, "-filter_complex",
+                f"[0:a]volume='{duck}':eval=frame[g];[1:a]aresample=48000,adelay={int(at * 1000)}|{int(at * 1000)},volume=1.5[v];"
+                "[g][v]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.95[a]",
+                "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", mixed)
+            raw = mixed
+            words = [w for w in words if not (w["spk"] == "me" and at <= w["s"] <= at + dur)]
+            words += [{"w": w, "s": round(at + ws, 2), "e": round(at + we, 2), "spk": "me"} for w, ws, we in vo["words"]]
+            moods.append([round(at, 2), round(at + dur, 2), "calm"])
         words.sort(key=lambda w: w["s"])
         moods = sorted(moods) + [[0, L, "calm"]]
         spec = {"src": raw, "start": 0, "end": round(L, 2), "title": plan["title"], "words": words,

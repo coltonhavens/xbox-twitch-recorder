@@ -15,6 +15,9 @@ import json, os, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 plan = json.load(open(sys.argv[1])); outdir = sys.argv[2]
 os.makedirs(outdir, exist_ok=True)
+if plan.get("type") == "streak":                       # sniper streak: one unbroken window, gaps fast-forwarded
+    subprocess.run(["python3", os.path.join(HERE, "make_streak.py"), sys.argv[1], outdir], check=True)
+    raise SystemExit(0)
 if plan.get("type") == "montage":                      # beat-synced kill montage: its own renderer
     subprocess.run(["python3", os.path.join(HERE, "make_montage.py"), sys.argv[1], outdir], check=True)
     raise SystemExit(0)
