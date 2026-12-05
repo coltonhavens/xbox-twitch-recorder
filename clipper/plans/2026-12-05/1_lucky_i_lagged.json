@@ -1,0 +1,176 @@
+{
+ "vod": "2945363151",
+ "start": 706.0,
+ "end": 732.6,
+ "title": "Lag got me killed\n\"he's lucky I lagged\"",
+ "meaning": "Lined up with the Mosin in the train station, he lags and gets dropped, yells at the guy standing over him, then 'he's lucky I lagged'.",
+ "type": "gameplay",
+ "setup": "sniping the train station...",
+ "words": [
+  {
+   "w": "Fucking",
+   "s": 712.82,
+   "e": 713.42
+  },
+  {
+   "w": "lag",
+   "s": 713.42,
+   "e": 713.82
+  },
+  {
+   "w": "dude,",
+   "s": 713.82,
+   "e": 714.64
+  },
+  {
+   "w": "god",
+   "s": 714.64,
+   "e": 715.88
+  },
+  {
+   "w": "damn",
+   "s": 715.88,
+   "e": 716.18
+  },
+  {
+   "w": "it.",
+   "s": 716.18,
+   "e": 716.92
+  },
+  {
+   "w": "You",
+   "s": 717.9,
+   "e": 718.04
+  },
+  {
+   "w": "shut",
+   "s": 718.04,
+   "e": 718.32
+  },
+  {
+   "w": "up",
+   "s": 718.32,
+   "e": 718.54
+  },
+  {
+   "w": "dude,",
+   "s": 718.54,
+   "e": 718.72
+  },
+  {
+   "w": "you",
+   "s": 718.88,
+   "e": 718.92
+  },
+  {
+   "w": "shut",
+   "s": 718.92,
+   "e": 719.12
+  },
+  {
+   "w": "the",
+   "s": 719.12,
+   "e": 719.28
+  },
+  {
+   "w": "fuck",
+   "s": 719.28,
+   "e": 719.44
+  },
+  {
+   "w": "up",
+   "s": 719.44,
+   "e": 719.68
+  },
+  {
+   "w": "dude.",
+   "s": 719.68,
+   "e": 719.88
+  },
+  {
+   "w": "Fucking",
+   "s": 720.36,
+   "e": 720.82
+  },
+  {
+   "w": "stupid",
+   "s": 720.82,
+   "e": 721.18
+  },
+  {
+   "w": "bitch,",
+   "s": 721.18,
+   "e": 721.6
+  },
+  {
+   "w": "get",
+   "s": 721.84,
+   "e": 722.08
+  },
+  {
+   "w": "this",
+   "s": 722.08,
+   "e": 722.28
+  },
+  {
+   "w": "fucking",
+   "s": 722.28,
+   "e": 722.54
+  },
+  {
+   "w": "bitch.",
+   "s": 722.54,
+   "e": 723.34
+  },
+  {
+   "w": "Oh",
+   "s": 728.06,
+   "e": 728.66
+  },
+  {
+   "w": "man,",
+   "s": 728.66,
+   "e": 729.08
+  },
+  {
+   "w": "he's",
+   "s": 730.02,
+   "e": 730.22
+  },
+  {
+   "w": "lucky",
+   "s": 730.22,
+   "e": 730.48
+  },
+  {
+   "w": "I'm",
+   "s": 730.48,
+   "e": 730.9
+  },
+  {
+   "w": "fucking",
+   "s": 730.9,
+   "e": 731.18
+  },
+  {
+   "w": "lagged.",
+   "s": 731.18,
+   "e": 731.58
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   706,
+   712.7,
+   "calm"
+  ],
+  [
+   712.7,
+   732.6,
+   "rage"
+  ]
+ ],
+ "name": "2026-12-05_lucky_i_lagged",
+ "caption": "Lag dropped me and he still had the nerve to stand over me. He's lucky I lagged #callofduty #warzone #mrhype420 #codclips #gaming"
+}
