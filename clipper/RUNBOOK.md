@@ -270,3 +270,4 @@ down needs the sniper on screen: scope + small mag count). Renderer: `"type": "s
   watching), e.g. "Alright, sniper streak number two. My best is seven. Let's see if I can beat it." Cartoon stays in
   its corner (no big intro card). Save the mp3 to `kit/vo/sniper_streak_N.mp3`.
 - Personal best: 7 (streak #1, VOD 2944595531, 10319-10516, ended in VICTORY). Make a new one when a streak hits 5+.
+- Streak #1 posted via plans/2026-12-05/s_sniper_streak_1.json (Colton approved Dec 5). Name streak plans `s_sniper_streak_<N>.json`.
