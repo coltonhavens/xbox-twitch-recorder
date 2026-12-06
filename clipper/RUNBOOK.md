@@ -277,3 +277,11 @@ down needs the sniper on screen: scope + small mag count). Renderer: `"type": "s
   its corner (no big intro card). Save the mp3 to `kit/vo/sniper_streak_N.mp3`.
 - Personal best: 7 (streak #1, VOD 2944595531, 10319-10516, ended in VICTORY). Make a new one when a streak hits 5+.
 - Streak #1 posted via plans/2026-12-05/s_sniper_streak_1.json (Colton approved Dec 5). Name streak plans `s_sniper_streak_<N>.json`.
+
+## No-new-streams alarm (Colton Dec 6: clips were quietly recycled from old streams for a week)
+At the START of every nightly run, list VODs (`twitch_fetch.py list`) and compare the newest one with the ledger.
+- If no VOD is newer than 48 hours, the FIRST line of the nightly report to Colton must say:
+  "NO NEW STREAMS on twitch.tv/mrhype420 since <date of newest VOD>. Tonight's clips are from old streams."
+  plus one line on the likely cause (stream not saved / not published on Twitch, or not streamed).
+- Never present clips from old streams as new without that line. Repost (`_r2`) and backlog clips must be labeled as such in the report.
+- Also check the Drive backup (`gh run list -w "Archive completed Twitch VODs to Drive" -L 3`); if the last 3 runs failed, say so in the report.
