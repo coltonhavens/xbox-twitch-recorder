@@ -16,7 +16,7 @@ cd <repo>/clipper
 
 ## 1. Pick streams
 `python3 twitch_fetch.py list` → newest first. Skip a stream that is still live (`audio` prints `"live": true`).
-Work newest unprocessed streams first, then the backlog, until you have 5 good clips.
+Work newest unprocessed streams first, then the backlog, until you have 5 good clips. **(Dec 6-13 override, Colton: "I just want them to be new clips": NO backlog. Only streams from Dec 1 2026 onward; if they run dry, make fewer clips and say so in the report.)**
 Transcribe each new stream once: `python3 preview.py transcribe VOD transcripts/VOD.json` and record it in the ledger.
 
 ## 2. Find moments in the transcript
@@ -285,3 +285,10 @@ At the START of every nightly run, list VODs (`twitch_fetch.py list`) and compar
   plus one line on the likely cause (stream not saved / not published on Twitch, or not streamed).
 - Never present clips from old streams as new without that line. Repost (`_r2`) and backlog clips must be labeled as such in the report.
 - Also check the Drive backup (`gh run list -w "Archive completed Twitch VODs to Drive" -L 3`); if the last 3 runs failed, say so in the report.
+
+## Dec 6-13: new clips only (Colton Dec 6)
+- Every clip, montage and streak posted this week is cut from streams dated Dec 1 2026 or later. No reposts, no backlog, no re-cuts of anything already posted.
+- 20 new VODs (Dec 1-5) are public now (VOD list in ledger notes / `twitch_fetch.py list`); work them newest first. Twitch deletes VODs after 7 days; clip the Dec 1-2 ones first if time is short, or use the Drive copy.
+- Keep the themed days (Multi-Kill Monday ... Best of the Week Sunday). Domination matches have the most multiplayer kills (Colton); the "DOMINATION" label sits under the minimap (crop x15-215, y160-200 at 1280x720). His multiplayer tag in the kill feed is MrHype4202325 (feed crop x0-470, y330-500): his name on the LEFT of a line = his kill, on the RIGHT = his death.
+- Colton also wants knife-only and throwing-knife clips from these streams.
+- Fetch new VODs with raw HLS pieces joined byte-for-byte; the 720p window re-encode smeared these streams.
