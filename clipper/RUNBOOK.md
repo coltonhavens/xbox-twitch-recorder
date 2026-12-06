@@ -309,3 +309,8 @@ Every nightly run, for each new VOD: read its 720p playlist resolution and measu
 - He's at his mom's until Wednesday (weak Wi-Fi). Clip from the OLD clean streams (Nov 27-30 and earlier backlog, incl. Drive copies): new, never-posted moments only. Still no reposts, no re-cuts of anything already posted. Keep the themed days.
 - Dec 1-5 streams (and any stream while he's away) stay on hold EXCEPT clean moments Claude hand-picks with a sharpness check and Colton approves after seeing them. Never auto-post from those streams.
 - After Wednesday, go back to newest streams first once a home stream passes the quality check.
+
+## Dec 5 night stream (2950643035) clean picks (Colton reviewed Dec 6)
+- APPROVED standalone clip: 15565.2-15597.4 (4 sniper kills, one life, clean). Post as its own clip.
+- MONTAGE POOL (solid snipes, not full clips on their own): 8628.9-8660.9 and 16323.6-16344.7 (one life each, clean).
+- Lesson: count kills by distinct enemy names in the feed (a feed line stays up ~5 s); deaths = the ~0.5 s fully black respawn screen (mean luma < 8). A standalone streak clip needs 3+ REAL kills in one life; 2 solid snipes go to the montage pool.
