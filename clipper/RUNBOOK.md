@@ -298,3 +298,8 @@ Every nightly run, for each new VOD: read its 720p playlist resolution and measu
 - Target: 1280x720, at least 4.5 Mbps. Streams Nov 27-Dec 5 came in at only 1.4-3.1 Mbps (Xbox upload / Xbox Twitch app setting), which smears multiplayer badly.
 - If a new stream is under 720p or under 3.5 Mbps, the FIRST lines of the nightly report say so with the numbers and remind Colton: set 720p (and the highest bitrate his upload allows) in the Twitch app on his Xbox, and check upload speed (Settings > General > Network settings > Test network speed); wired is best.
 - Do not post multiplayer clips from streams under 3.5 Mbps unless Colton approves the clip after seeing it. Warzone clips at ~3 Mbps are OK (he approved those).
+
+## HOLD (Colton Dec 6: Dec 1-5 streams are "trash", smeared even in Warzone)
+- Do NOT clip or post anything from VODs dated Dec 1-5 2026 (2945981558 through 2950643035). The smearing is in Twitch's copy (his upload dropped to ~1.4 Mbps), not fixable.
+- Until a new stream passes a visual check (look at frames during fast action: no purple/green smears or big blocks) AND Colton approves a sample, make no new clips. Report "holding: stream quality" instead.
+- Already-scheduled posts from Nov 27-30 streams are fine and stay.
