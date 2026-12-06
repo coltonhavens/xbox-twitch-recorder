@@ -303,3 +303,4 @@ Every nightly run, for each new VOD: read its 720p playlist resolution and measu
 - Do NOT clip or post anything from VODs dated Dec 1-5 2026 (2945981558 through 2950643035). The smearing is in Twitch's copy (his upload dropped to ~1.4 Mbps), not fixable.
 - Until a new stream passes a visual check (look at frames during fast action: no purple/green smears or big blocks) AND Colton approves a sample, make no new clips. Report "holding: stream quality" instead.
 - Already-scheduled posts from Nov 27-30 streams are fine and stay.
+- Why (Colton Dec 6): he streamed Dec 1-5 from his mom's house on her Wi-Fi (~1.4 Mbps upload). His home connection was fine (Nov 27-30 streams clean). Resume automatically for any new stream that measures >= 2.5 Mbps AND shows no purple/green smears or large blocks in fast-action frames; mention in the report that clipping resumed. Streams that fail the check stay on hold (likely streamed away from home again).
