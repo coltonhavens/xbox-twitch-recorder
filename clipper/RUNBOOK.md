@@ -304,3 +304,8 @@ Every nightly run, for each new VOD: read its 720p playlist resolution and measu
 - Until a new stream passes a visual check (look at frames during fast action: no purple/green smears or big blocks) AND Colton approves a sample, make no new clips. Report "holding: stream quality" instead.
 - Already-scheduled posts from Nov 27-30 streams are fine and stay.
 - Why (Colton Dec 6): he streamed Dec 1-5 from his mom's house on her Wi-Fi (~1.4 Mbps upload). His home connection was fine (Nov 27-30 streams clean). Resume automatically for any new stream that measures >= 2.5 Mbps AND shows no purple/green smears or large blocks in fast-action frames; mention in the report that clipping resumed. Streams that fail the check stay on hold (likely streamed away from home again).
+
+## UNTIL WED DEC 9 (Colton Dec 6, overrides the "Dec 6-13 new clips only / NO backlog" rule above)
+- He's at his mom's until Wednesday (weak Wi-Fi). Clip from the OLD clean streams (Nov 27-30 and earlier backlog, incl. Drive copies): new, never-posted moments only. Still no reposts, no re-cuts of anything already posted. Keep the themed days.
+- Dec 1-5 streams (and any stream while he's away) stay on hold EXCEPT clean moments Claude hand-picks with a sharpness check and Colton approves after seeing them. Never auto-post from those streams.
+- After Wednesday, go back to newest streams first once a home stream passes the quality check.
