@@ -314,3 +314,8 @@ Every nightly run, for each new VOD: read its 720p playlist resolution and measu
 - APPROVED standalone clip: 15565.2-15597.4 (4 sniper kills, one life, clean). Post as its own clip.
 - MONTAGE POOL (solid snipes, not full clips on their own): 8628.9-8660.9 and 16323.6-16344.7 (one life each, clean).
 - Lesson: count kills by distinct enemy names in the feed (a feed line stays up ~5 s); deaths = the ~0.5 s fully black respawn screen (mean luma < 8). A standalone streak clip needs 3+ REAL kills in one life; 2 solid snipes go to the montage pool.
+
+## Quickscope montage (Colton Dec 6)
+- Quickscope = scope view up <= ~0.8 s (dark scope ring around the crosshair; detector in Claude's scan/scope.py idea: ring luma < 40 and 8+ darker than inside/outside) followed by HIS kill in the feed. Long holds (seconds) are hardscopes: not in this montage.
+- Each piece: start ~1.5 s before the scope comes up, end 3 s AFTER the scope drops (Colton: "you cut away" before the kill when pieces ended ~2 s after scope-in). Real time, no music. Merge overlapping pieces into one.
+- Only clean (sharpness-checked) footage. Headline says MONTAGE when kills come from different games.
