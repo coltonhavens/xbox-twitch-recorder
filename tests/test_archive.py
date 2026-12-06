@@ -177,6 +177,20 @@ class ArchiveTests(unittest.TestCase):
             source.assert_not_called()
         self.assertEqual(drive.data['videos']['2917078189']['stable_since'], 1000)
 
+    def test_vod_twitch_deleted_is_marked_gone_and_does_not_fail_run(self):
+        drive = drive_fake()
+        drive.data['videos']['2923236977'] = {'attempts': 1}
+        with patch('recorder.worker.metadata', side_effect=subprocess.CalledProcessError(1, 'yt-dlp')):
+            run(drive, ['2923236977'], listed={'2945683422'})
+            self.assertTrue(drive.data['videos']['2923236977']['gone'])
+            run(drive, ['2923236977'], listed=set())   # skipped next time, no error
+
+    def test_listed_vod_failure_still_fails_run(self):
+        drive = drive_fake()
+        with patch('recorder.worker.metadata', side_effect=subprocess.CalledProcessError(1, 'yt-dlp')):
+            with self.assertRaises(RuntimeError):
+                run(drive, ['2945683422'], listed={'2945683422'})
+
     def test_expensive_attempt_limit_does_not_redownload(self):
         drive = drive_fake()
         drive.data['videos']['2917078189'] = {'attempts':5}

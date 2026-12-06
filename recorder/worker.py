@@ -309,10 +309,12 @@ class Drive:
         self.save()
 
 
-def run(drive, ids, now=time.time):
+def run(drive, ids, now=time.time, listed=None):
     errors = 0
     for vod_id in ids:
         entry = drive.data['videos'].get(vod_id, {})
+        if entry.get('gone'):
+            continue  # Twitch deleted it before it was archived; nothing left to fetch.
         try:
             # Always reconcile prior success before spending a retry or querying Twitch.
             if entry.get('file_id') and not drive.prepare(entry, vod_id):
@@ -342,6 +344,14 @@ def run(drive, ids, now=time.time):
         except Exception as exc:
             if isinstance(exc, RunDeadline):
                 raise
+            if listed is not None and vod_id not in listed and not entry.get('file_id'):
+                # Twitch no longer lists it (expired or deleted) and nothing was uploaded: stop retrying it
+                # forever, so one dead VOD can't fail every run and hide real problems.
+                entry = drive.data['videos'].setdefault(vod_id, entry)
+                entry['gone'] = True
+                drive.save()
+                print(json.dumps({'vod_id': vod_id, 'gone': True}), flush=True)
+                continue
             errors += 1
             # No extractor error strings: they can contain signed URLs or credentials.
             print(json.dumps({'vod_id': vod_id, 'error_type': type(exc).__name__}), flush=True)
@@ -366,8 +376,11 @@ def main():
     try:
         config = json.loads(os.environ.pop('XTR_DRIVE_AUTH'))
         drive = Drive(config)
+        listed = None
         try:
             ids = [args.vod_id] if args.vod_id else discover()
+            if not args.vod_id:
+                listed = set(ids)
         except ValueError:
             if not any(not v.get('done') for v in drive.data['videos'].values()):
                 raise
@@ -375,8 +388,10 @@ def main():
         if any(not re.fullmatch(r'\d+', item) for item in ids):
             raise ValueError('Invalid VOD ID')
         # Also reconcile unfinished IDs no longer listed by Twitch (e.g. expired VOD).
-        ids = list(dict.fromkeys(ids + [key for key, v in drive.data['videos'].items() if not v.get('done')]))
-        run(drive, ids)
+        ids = list(dict.fromkeys(ids + [key for key, v in drive.data['videos'].items()
+                                        if not v.get('done') and not v.get('gone')]))
+        print(json.dumps({'listed_on_twitch': sorted(listed) if listed is not None else None}), flush=True)
+        run(drive, ids, listed=listed)
     finally:
         signal.alarm(0)
 
