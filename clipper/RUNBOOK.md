@@ -292,3 +292,9 @@ At the START of every nightly run, list VODs (`twitch_fetch.py list`) and compar
 - Keep the themed days (Multi-Kill Monday ... Best of the Week Sunday). Domination matches have the most multiplayer kills (Colton); the "DOMINATION" label sits under the minimap (crop x15-215, y160-200 at 1280x720). His multiplayer tag in the kill feed is MrHype4202325 (feed crop x0-470, y330-500): his name on the LEFT of a line = his kill, on the RIGHT = his death.
 - Colton also wants knife-only and throwing-knife clips from these streams.
 - Fetch new VODs with raw HLS pieces joined byte-for-byte; the 720p window re-encode smeared these streams.
+
+## Stream quality check (Colton Dec 6: new multiplayer streams too blurry to use)
+Every nightly run, for each new VOD: read its 720p playlist resolution and measure bitrate on 3 pieces (25/50/75%).
+- Target: 1280x720, at least 4.5 Mbps. Streams Nov 27-Dec 5 came in at only 1.4-3.1 Mbps (Xbox upload / Xbox Twitch app setting), which smears multiplayer badly.
+- If a new stream is under 720p or under 3.5 Mbps, the FIRST lines of the nightly report say so with the numbers and remind Colton: set 720p (and the highest bitrate his upload allows) in the Twitch app on his Xbox, and check upload speed (Settings > General > Network settings > Test network speed); wired is best.
+- Do not post multiplayer clips from streams under 3.5 Mbps unless Colton approves the clip after seeing it. Warzone clips at ~3 Mbps are OK (he approved those).
