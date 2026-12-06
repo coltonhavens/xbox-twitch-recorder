@@ -209,7 +209,13 @@ For each clip: title, the one-sentence meaning, stream + timestamp, length. Plus
 - When in doubt, cut less, not more. Approved examples: 2026-11-27_two_downs_two_sit_downs, 2026-11-27_trash_talk_then_missed_easy_shots, 2026-11-27_zip_line_team_wipe, the no-music SNIPER MONTAGE.
 - Stream quality: blocky scope shots are in the source (720p ~2.8 Mbps). Colton was told to raise the Xbox stream to 1080p / up to 6000 kbps; check a new stream's bitrate with ffprobe and report if it is still low.
 
-## Second chances: repost low-view clips up to 5 times (Colton Nov 26)
+## REPOSTS ARE OFF (Colton Dec 5: "I don't wanna repost any of my old videos anymore until we start getting good views")
+- Make **no reposts** (no `_r2`..`_r5` plans) and do not reschedule or re-cut any old @mrhype4208 clip. All daily clips are new moments.
+- The old-account weekly face-video repeats are OFF too.
+- This stays off until Colton says to turn it back on. Keep the ledger `reposts` history as is.
+- The section below is kept only for reference and does NOT apply.
+
+## (OFF) Second chances: repost low-view clips up to 5 times (Colton Nov 26)
 "With them getting 4 or 6 views we don't know if it can get views." Every clip gets up to 5 tries to reach ~200 views.
 - **Who qualifies:** a @mrhype4208 post that has been live 48 h+ and has fewer than 5 likes (GHL gives no per-video views; under 5 likes is the stand-in for under ~200 views). Skip the old-account weekly repeats.
 - **How to find them:** GHL `social-media-posting_get-posts` (location 3GWBlKHTxotVFwehqNhh, TikTok account 6afa6587056a1e58e0327c12_3GWBlKHTxotVFwehqNhh_00083BtNWTFcRuTnAYcyj9g3Bcb26fW4Brs_business, type published, last 10 days), read `insights.like`. Match a post to its plan by the media file name (`2026-11-24-throwing-knife-then-headshot.mp4` = plan `2026-11-24_throwing_knife_then_headshot`), stripping any `_r2`..`_r5` suffix.
@@ -221,7 +227,7 @@ For each clip: title, the one-sentence meaning, stream + timestamp, length. Plus
 ## Stay 3-4 days ahead (Colton Nov 26)
 "Schedule days in advance so if my computer is off one day we still have videos going out."
 - The Mac poster now schedules every finished clip it finds (not just 6 a day) into the next free slots, up to 4 days ahead. A day with the Mac off still posts from that queue.
-- To fill the queue: each night check GHL (get-posts, type scheduled, @mrhype4208, next 4 days). If fewer than 20 posts are scheduled, make up to 8 clips that night instead of 5 (still max 2 reposts, still every rule above; never pad with weak clips; the 3.9 h stream 2939971395 and other backlog streams still have plenty of unclipped moments).
+- To fill the queue: each night check GHL (get-posts, type scheduled, @mrhype4208, next 4 days). If fewer than 20 posts are scheduled, make up to 8 clips that night instead of 5 (no reposts, still every rule above; never pad with weak clips; the 3.9 h stream 2939971395 and other backlog streams still have plenty of unclipped moments).
 
 ## Sniper multi-kill montage (Colton Dec 4: "This is actually really good", approved into the rotation)
 Fridays (rotation above). Built from sniper RUNS: 2+ confirmed sniper downs in ONE fight within ~10 s (doubles,
