@@ -330,3 +330,9 @@ Colton: "that was only one kill in this." The kill feed showed 3 of his lines, b
 - Kill feed lines alone never count (feed lines can land at the death screen or be unclear on screen).
 - Before sending any clip, step through it frame by frame and list each visible kill with its time. If fewer than claimed, say the real number.
 - Feed check: his line is the GOLD name "MrHype4202325" on the LEFT. Read the killer name on every line at full resolution from the clip itself, never from the death-screen recap. (Dec 6 miss: two kills by teammate "Faze Amor5743" were credited to him.)
+
+## SPEED RULE (Dec 6)
+Colton: "the best clips is when i can do this faster unless i do this like 4 or more."
+- 3-kill clips: the kills must come FAST (aim: all 3 within ~10 s of each other). A slow triple with long fast-forward gaps is a weak clip.
+- 4+ kills in one life: longer gaps are fine (use the Sniper Streak fast-forward format).
+- When ranking candidates: more kills first, then shortest time between first and last kill.
