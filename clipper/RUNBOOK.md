@@ -321,3 +321,5 @@ Every nightly run, for each new VOD: read its 720p playlist resolution and measu
 - Only clean (sharpness-checked) footage. Headline says MONTAGE when kills come from different games.
 - LAG CHECK (Colton Dec 6: "has a bad lag"): run `ffmpeg -vf freezedetect=n=0.003:d=0.25` on every piece. Reject a piece if a freeze overlaps the action (scope-in to 2.5 s after the shot); a freeze only in the first/last 0.5 s gets trimmed. Weak-Wi-Fi streams freeze often.
 - Count kills honestly by eye before telling Colton a number; feed-based counts over-report.
+- MONTAGE ORDER (Colton Dec 6: "finish one clip then go to the next, not jump back and forth"): group pieces by game, play each game's pieces in time order, then move to the next game. Never interleave games. Pieces from the same fight that are within a few seconds of each other become ONE continuous piece.
+- Run the lag check on the FINISHED montage too; trim any freeze at a piece's edge and re-check.
