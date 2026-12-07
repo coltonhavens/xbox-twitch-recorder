@@ -329,3 +329,4 @@ Colton: "that was only one kill in this." The kill feed showed 3 of his lines, b
 - A kill counts only if the viewer SEES it: enemy in the scope or sights, shot, enemy drops.
 - Kill feed lines alone never count (feed lines can land at the death screen or be unclear on screen).
 - Before sending any clip, step through it frame by frame and list each visible kill with its time. If fewer than claimed, say the real number.
+- Feed check: his line is the GOLD name "MrHype4202325" on the LEFT. Read the killer name on every line at full resolution from the clip itself, never from the death-screen recap. (Dec 6 miss: two kills by teammate "Faze Amor5743" were credited to him.)
