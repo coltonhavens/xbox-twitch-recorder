@@ -46,7 +46,11 @@ def main(plan_path, outdir):
 
     with tempfile.TemporaryDirectory() as d:
         win = os.path.join(d, "win.mp4")
-        run("python3", os.path.join(HERE, "twitch_fetch.py"), "window", str(plan["vod"]), str(A), str(B), win)
+        if plan.get("src_file"):   # local clip already fetched; a/b/downs are seconds inside that file
+            run("ffmpeg", "-v", "error", "-y", "-ss", str(A), "-i", plan["src_file"], "-t", str(B - A), "-c:v", "libx264",
+                "-preset", "veryfast", "-crf", "16", "-c:a", "aac", "-b:a", "192k", win)
+        else:
+            run("python3", os.path.join(HERE, "twitch_fetch.py"), "window", str(plan["vod"]), str(A), str(B), win)
         parts = []
         for i, (s, e, sp) in enumerate(spans):
             f = os.path.join(d, f"s{i}.mp4")
