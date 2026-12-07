@@ -319,3 +319,5 @@ Every nightly run, for each new VOD: read its 720p playlist resolution and measu
 - Quickscope = scope view up <= ~0.8 s (dark scope ring around the crosshair; detector in Claude's scan/scope.py idea: ring luma < 40 and 8+ darker than inside/outside) followed by HIS kill in the feed. Long holds (seconds) are hardscopes: not in this montage.
 - Each piece: start ~1.5 s before the scope comes up, end 3 s AFTER the scope drops (Colton: "you cut away" before the kill when pieces ended ~2 s after scope-in). Real time, no music. Merge overlapping pieces into one.
 - Only clean (sharpness-checked) footage. Headline says MONTAGE when kills come from different games.
+- LAG CHECK (Colton Dec 6: "has a bad lag"): run `ffmpeg -vf freezedetect=n=0.003:d=0.25` on every piece. Reject a piece if a freeze overlaps the action (scope-in to 2.5 s after the shot); a freeze only in the first/last 0.5 s gets trimmed. Weak-Wi-Fi streams freeze often.
+- Count kills honestly by eye before telling Colton a number; feed-based counts over-report.
