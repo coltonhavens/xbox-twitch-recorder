@@ -1,0 +1,82 @@
+{
+ "vod": "2945830890",
+ "start": 3446.5,
+ "end": 3466.0,
+ "title": "They dropped my teammate\nso I got him BACK",
+ "setup": "teammate just got downed...",
+ "meaning": "His teammate unknown96db goes down (TEAMMATE DOWN ~3452), he swings around the corner, Mosin hit then AR finish downs BRANDON_15 (~3454.5) right in front of him: 'Got him buddy, I got him for you, boy.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 3454.5,
+   "e": 3455.8,
+   "spk": "callout"
+  },
+  {
+   "w": "Got",
+   "s": 3461.76,
+   "e": 3462.16
+  },
+  {
+   "w": "him",
+   "s": 3462.16,
+   "e": 3462.56
+  },
+  {
+   "w": "buddy,",
+   "s": 3462.56,
+   "e": 3462.78
+  },
+  {
+   "w": "I",
+   "s": 3462.98,
+   "e": 3462.98
+  },
+  {
+   "w": "got",
+   "s": 3462.98,
+   "e": 3463.04
+  },
+  {
+   "w": "him",
+   "s": 3463.04,
+   "e": 3463.22
+  },
+  {
+   "w": "for",
+   "s": 3463.22,
+   "e": 3463.4
+  },
+  {
+   "w": "you,",
+   "s": 3463.4,
+   "e": 3463.54
+  },
+  {
+   "w": "boy",
+   "s": 3464.52,
+   "e": 3464.52
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   3446.5,
+   3453,
+   "calm"
+  ],
+  [
+   3453,
+   3460,
+   "rage"
+  ],
+  [
+   3460,
+   3466,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-07_got_him_back_buddy",
+ "caption": "They dropped my teammate so I got him back. Got him for you, buddy #callofduty #warzone #mrhype420 #codclips #gaming"
+}

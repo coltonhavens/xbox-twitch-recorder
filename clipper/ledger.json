@@ -696,6 +696,27 @@
    "transcribed": true,
    "clipped": [],
    "note": "Nov 30 stream (88m). Audio_Only track has AAC decode errors (channel element 2.4 not allocated): base.en got only 48 lines. Re-transcribe from the 720p audio track before clipping. Nightly run 2026-12-01: not clipped. 2026-12-02: re-transcribed from the 720p track: same AAC decode errors (channel element 2.4), only 41 lines of garbage. The stream audio itself is broken; nothing clippable with his voice. 720p ~2.86 Mbps."
+  },
+  "2945830890": {
+   "transcribed": true,
+   "clipped": [
+    [
+     3325.5,
+     3361.0,
+     "landed_and_clip_that"
+    ],
+    [
+     3446.5,
+     3466.0,
+     "got_him_back_buddy"
+    ]
+   ],
+   "note": "Nov 30 night stream (4h37m, started 7:24 PM MT, at home), 720p 2.48-3.00 Mbps, never processed before 2026-12-07. 0-~4080 Warzone Resurgence (Rebirth); ~4090-16599 MW3 MULTIPLAYER (TDM, Gun Game, Search & Destroy, riot shield). TRANSCRIPT FIX: the old concat audio decode dropped 180 s after AAC errors (timestamps drifted early, up to -183 s by ~10000 s); twitch_fetch.audio now decodes per fragment, transcript redone 2026-12-07 (times true). Warzone banner downs: 2465.5 RAYMDWDNICKEDIS (+2466/2467), 3352 NLPA88 (Mosin, 'there you go clip that' 3358, clipped), 3454.5 BRANDON_15 after TEAMMATE DOWN UNKNOWN96DB 3452 (clipped), 3480.5 [NWO]WALKDOWN? (Mosin, several shots; 'I got to snipe that guy from a ways away, didn't want him to get up' 3510). Unused Warzone talk: 650-720 'he's got angle on me, I'm hurt... I'm dead' (I-suck); 3858-4060 'too much going on... shot out of the sky, I was no help, rough game' (I-suck). MULTIPLAYER (needs Colton's OK: <3.5 Mbps rule): 10354-10383 S&D one-shot ONE SHOT ONE KILL ~10362 + 'I shot at his crotch instead of his head... rookie mistake' (plan saved in plans_queue/mp_review_2026-12-07, one blocky frame ~10361.5); 13300-13372 S&D 'oh I got him' 13341 + 'you guys all saw the quickscope, right?' 13366 (unchecked visually); 15100-15145 'gotcha... a little quickscope' (base.en ~15127, medium.en didn't find it there, re-check); 13480-13500 'get a mic from this decade' (other player's voice unclear); 15788-15805 'my first day with the riot shield... me and my 10 kills'; 6150-6275 Gun Game throwing knife talk ('you don't get your knife back, I lost my knife', 'couldn't hit that throwing knife'); 4135 'eat that shit', 4522 'they're gonna miss some easy shots... oh let's go'."
+  },
+  "2951673665": {
+   "transcribed": false,
+   "clipped": [],
+   "note": "Dec 6 stream (3h42m, started 7:48 PM MT, at his mom's), MW3 multiplayer Domination. 720p 2.66 Mbps avg (2.85-2.89 on 25/50/75% pieces). HOLD (away from home until Dec 9; multiplayer under 3.5 Mbps). Not transcribed 2026-12-07."
   }
  },
  "headshots": {

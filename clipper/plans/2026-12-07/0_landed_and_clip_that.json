@@ -1,0 +1,92 @@
+{
+ "vod": "2945830890",
+ "start": 3325.5,
+ "end": 3361.0,
+ "title": "Landed, grabbed a sniper\nand DROPPED him",
+ "setup": "just redeployed...",
+ "meaning": "He redeploys onto the docks, grabs his Mosin, scopes an enemy across the yard and drops him (ENEMY DOWNED ~3352), enemy down in the scope, then: 'There you go, clip that.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "All",
+   "s": 3326.44,
+   "e": 3326.76
+  },
+  {
+   "w": "right,",
+   "s": 3326.76,
+   "e": 3327.08
+  },
+  {
+   "w": "let's",
+   "s": 3327.16,
+   "e": 3327.3
+  },
+  {
+   "w": "do",
+   "s": 3327.3,
+   "e": 3327.46
+  },
+  {
+   "w": "it,",
+   "s": 3327.46,
+   "e": 3327.64
+  },
+  {
+   "w": "boys.",
+   "s": 3327.74,
+   "e": 3327.86
+  },
+  {
+   "w": "DOWN!",
+   "s": 3352.0,
+   "e": 3353.2,
+   "spk": "callout"
+  },
+  {
+   "w": "There",
+   "s": 3357.92,
+   "e": 3358.36
+  },
+  {
+   "w": "you",
+   "s": 3358.36,
+   "e": 3358.46
+  },
+  {
+   "w": "go",
+   "s": 3358.46,
+   "e": 3358.6
+  },
+  {
+   "w": "clip",
+   "s": 3358.6,
+   "e": 3358.82
+  },
+  {
+   "w": "that",
+   "s": 3358.82,
+   "e": 3359.64
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   3325.5,
+   3349,
+   "calm"
+  ],
+  [
+   3349,
+   3356,
+   "shocked"
+  ],
+  [
+   3356,
+   3361,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-07_landed_and_clip_that",
+ "caption": "Redeployed, grabbed the sniper, dropped him. There you go, clip that #callofduty #warzone #mrhype420 #codclips #gaming"
+}

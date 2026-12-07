@@ -69,10 +69,20 @@ def fetch(base, frags, folder, video):
 
 def audio(vod, out):
     base, frags, live = playlist(vod, "Audio_Only")
+    # Decode every fragment on its own and pad/trim it to its playlist length. Decoding the concat list in one
+    # ffmpeg run silently dropped audio after AAC errors ("channel element 2.4 is not allocated"), so every later
+    # timestamp drifted early (2945830890 lost 180 s that way; 2945614253 looked like garbage).
     with tempfile.TemporaryDirectory() as d:
         lst, missing = fetch(base, frags, d, video=False)
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst,
-                        "-ac", "1", "-ar", "16000", out], check=True)
+        paths = [l.split("'")[1] for l in open(lst).read().splitlines()]
+        raw = os.path.join(d, "all.s16")
+        with open(raw, "wb") as fo:
+            for frag, p in zip(frags, paths):
+                pcm = subprocess.run(["ffmpeg", "-v", "quiet", "-i", p, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                                     capture_output=True).stdout
+                want = int(round(frag["dur"] * 16000)) * 2
+                fo.write(pcm[:want] + b"\0" * max(0, want - len(pcm)))
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", "16000", "-ac", "1", "-i", raw, out], check=True)
     print(json.dumps({"vod": vod, "seconds": round(sum(f["dur"] for f in frags), 2), "missing_fragments": missing, "live": live}))
 
 ARCHIVE_FOLDER = "1X9VfSes_byvkygreHfdvGNHzVXjvAYBG"   # Xbox Game Recordings (the recorder's Drive backups)

@@ -1,0 +1,138 @@
+{
+ "vod": "2945830890",
+ "start": 10354.0,
+ "end": 10383.0,
+ "title": "I aimed for his head.\nHit the CROTCH.",
+ "setup": "Search & Destroy, 2 vs 5...",
+ "meaning": "S&D round, he calls 'two of them in the alley, left side', scopes in and one-shots the guy (ONE SHOT ONE KILL ~10362), then admits 'I fucking shot at his crotch instead of his head... rookie mistake.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "Two",
+   "s": 10357.4,
+   "e": 10357.86
+  },
+  {
+   "w": "of",
+   "s": 10357.86,
+   "e": 10357.98
+  },
+  {
+   "w": "them",
+   "s": 10357.98,
+   "e": 10358.02
+  },
+  {
+   "w": "in",
+   "s": 10358.02,
+   "e": 10358.14
+  },
+  {
+   "w": "the",
+   "s": 10358.14,
+   "e": 10358.28
+  },
+  {
+   "w": "alley,",
+   "s": 10358.28,
+   "e": 10358.5
+  },
+  {
+   "w": "left",
+   "s": 10358.68,
+   "e": 10358.76
+  },
+  {
+   "w": "side",
+   "s": 10358.76,
+   "e": 10359.84
+  },
+  {
+   "w": "ONE SHOT!",
+   "s": 10361.6,
+   "e": 10362.8,
+   "spk": "callout"
+  },
+  {
+   "w": "I",
+   "s": 10362.6,
+   "e": 10362.86
+  },
+  {
+   "w": "fucking",
+   "s": 10362.86,
+   "e": 10363.94
+  },
+  {
+   "w": "shot",
+   "s": 10363.94,
+   "e": 10364.18
+  },
+  {
+   "w": "at",
+   "s": 10364.18,
+   "e": 10364.34
+  },
+  {
+   "w": "his",
+   "s": 10364.34,
+   "e": 10364.48
+  },
+  {
+   "w": "crotch",
+   "s": 10364.48,
+   "e": 10364.76
+  },
+  {
+   "w": "instead",
+   "s": 10364.76,
+   "e": 10365.06
+  },
+  {
+   "w": "of",
+   "s": 10365.06,
+   "e": 10365.2
+  },
+  {
+   "w": "his",
+   "s": 10365.2,
+   "e": 10365.35
+  },
+  {
+   "w": "head.",
+   "s": 10365.35,
+   "e": 10365.8
+  },
+  {
+   "w": "Rookie",
+   "s": 10381.12,
+   "e": 10381.62
+  },
+  {
+   "w": "mistake",
+   "s": 10381.62,
+   "e": 10382.12
+  }
+ ],
+ "fix": {},
+ "moods": [
+  [
+   10354,
+   10361,
+   "calm"
+  ],
+  [
+   10361,
+   10363,
+   "shocked"
+  ],
+  [
+   10363,
+   10383,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-07_crotch_shot_one_shot",
+ "caption": "Aimed for his head. Hit the crotch. Still a one shot #callofduty #mw3 #mrhype420 #codclips #gaming",
+ "review_note": "MULTIPLAYER at ~2.9 Mbps: needs Colton's OK before rendering. One blocky frame at ~10361.5 (scope-out dodge)."
+}
