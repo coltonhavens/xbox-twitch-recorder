@@ -323,3 +323,9 @@ Every nightly run, for each new VOD: read its 720p playlist resolution and measu
 - Count kills honestly by eye before telling Colton a number; feed-based counts over-report.
 - MONTAGE ORDER (Colton Dec 6: "finish one clip then go to the next, not jump back and forth"): group pieces by game, play each game's pieces in time order, then move to the next game. Never interleave games. Pieces from the same fight that are within a few seconds of each other become ONE continuous piece.
 - Run the lag check on the FINISHED montage too; trim any freeze at a piece's edge and re-check.
+
+## KILLS MUST BE SEEN ON SCREEN (Dec 6)
+Colton: "that was only one kill in this." The kill feed showed 3 of his lines, but on screen you only see one.
+- A kill counts only if the viewer SEES it: enemy in the scope or sights, shot, enemy drops.
+- Kill feed lines alone never count (feed lines can land at the death screen or be unclear on screen).
+- Before sending any clip, step through it frame by frame and list each visible kill with its time. If fewer than claimed, say the real number.
