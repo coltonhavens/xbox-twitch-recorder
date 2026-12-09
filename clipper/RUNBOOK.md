@@ -336,3 +336,9 @@ Colton: "the best clips is when i can do this faster unless i do this like 4 or 
 - 3-kill clips: the kills must come FAST (aim: all 3 within ~10 s of each other). A slow triple with long fast-forward gaps is a weak clip.
 - 4+ kills in one life: longer gaps are fine (use the Sniper Streak fast-forward format).
 - When ranking candidates: more kills first, then shortest time between first and last kill.
+
+## NEW CLIPS ONLY, REPOSTS ONLY FOR BIG HITS (Colton Dec 9)
+"From this point on, let's just create new clips and post them... until we have a clip do really, really well, and then we'll only repost the really, really, really good clips."
+- Every post is a brand-new clip. No reposts, no re-cuts, no old-account repeats.
+- A repost is allowed only for a clip that did REALLY well, and only after Colton picks it. Never repost on Claude's own judgment of "good enough".
+- Every new CoD clip goes to TikTok @mrhype4208 + YouTube MRHYPE 420 (titled, never "Untitled") + Instagram @mrhype_420 (Reel). Nothing else goes to the YouTube/IG gaming accounts.
