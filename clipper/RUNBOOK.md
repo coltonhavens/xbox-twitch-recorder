@@ -353,3 +353,10 @@ Colton: "the best clips is when i can do this faster unless i do this like 4 or 
 - MATCH CUTS (Colton: "so clean!!"): when going from one clip to the next, cut where his movement and gun position match in both (e.g. running, gun in the same spot) so it feels like one continuous run. Prefer these over any transition. Use the scope circle only between scoped kills.
 - KILL FEED MAGNIFIER (Colton Dec 9): on double kills and up, pop a ~1.8x zoom of the kill feed (his MrHype4202325 lines with the weapon icons) in the bottom-left, cyan border, ~1.5 s right after the kills, clip keeps playing (no freeze, no move). Contrast-boost it; skip it when the feed is smeared and unreadable.
 - SOUNDBITES (Colton Dec 9): every YouTube video gets his personality: hype/excited/funny mic lines from the same game, game audio ducked under them. Keep out lines about real political figures; bleep swears.
+
+## CAPTIONS: WHO IS TALKING (Colton, Dec 9)
+- Never assume a voice is Colton. Check the voice-chat list at top right (speaker icon lit next to a gamertag) and match that name's kill-feed color: cyan = teammate, red = enemy.
+- Colton (MrHype4202325): rasta words (red, gold, green), no tag.
+- Teammate: cyan words with a "TEAMMATE <gamertag>" tag above.
+- Enemy: red words with an "ENEMY <gamertag>" tag above. Enemy trash talk is a great hook, so use it.
+- depthcap.py chunks take "role": "me" | "team" | "enemy" and "name".

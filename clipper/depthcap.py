@@ -15,7 +15,16 @@ CYAN = (41, 182, 216)
 
 RASTA = [(230, 32, 40), (255, 205, 0), (0, 160, 70)]   # red, gold, green
 
-def render_chunk(words, now):
+TEAM = (41, 200, 235)      # game's teammate cyan
+ENEMY = (235, 35, 35)      # game's enemy red
+tagfont = ImageFont.truetype(font.path, 54)
+
+def word_color(role, i):
+    if role == "team": return TEAM
+    if role == "enemy": return ENEMY
+    return RASTA[i % 3]          # Colton
+
+def render_chunk(words, now, role="me", name=None):
     """Text card with 3D extrusion. Spoken word = cyan, already-said = white, upcoming = hidden."""
     shown = [w for w in words if now >= w[0] - 0.02]
     if not shown: return None
@@ -24,16 +33,26 @@ def render_chunk(words, now):
     tw = int(d0.textlength(txt, font=font)) + 110; th = 230
     im = Image.new("RGBA", (tw, th), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     x = 20
+    top = 30
+    if role in ("team", "enemy"):   # speaker tag so viewers know it isn't Colton
+        tag = ("ENEMY  " if role == "enemy" else "TEAMMATE  ") + (name or "")
+        tc = word_color(role, 0)
+        tw = max(tw, int(d0.textlength(tag, font=tagfont)) + 110)
+        top = 100; th += 70
+        im = Image.new("RGBA", (tw, th), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        bw = d.textlength(tag, font=tagfont) + 40
+        d.rounded_rectangle((16, 14, 16 + bw, 84), 14, fill=tc + (235,))
+        d.text((36, 18), tag, font=tagfont, fill=(255, 255, 255, 255) if role == "enemy" else (0, 0, 0, 255))
     for i, w in enumerate(words):
         wt = w[2] + " "
         if now >= w[0] - 0.02:
-            base_c = RASTA[i % 3]
+            base_c = word_color(role, i)
             live = w[0] - 0.02 <= now <= w[1] + 0.15
             col = base_c if live else tuple(int(c * 0.78) for c in base_c)   # spoken word brightest
             for k in range(24, 0, -1):                       # extrusion: darker shade of the word's own color
                 f = 0.12 + 0.012 * (24 - k)
-                d.text((x + k * 1.3, 30 + k * 2.0), wt, font=font, fill=tuple(int(c * f) for c in base_c) + (255,))
-            d.text((x, 30), wt, font=font, fill=col + (255,), stroke_width=3, stroke_fill=(0, 0, 0, 255))
+                d.text((x + k * 1.3, top + k * 2.0), wt, font=font, fill=tuple(int(c * f) for c in base_c) + (255,))
+            d.text((x, top), wt, font=font, fill=col + (255,), stroke_width=3, stroke_fill=(0, 0, 0, 255))
         x += d0.textlength(wt, font=font)
     sh = im.split()[3].filter(ImageFilter.GaussianBlur(10))   # soft contact shadow
     shadow = Image.new("RGBA", im.size, (0, 0, 0, 0)); shadow.putalpha(sh.point(lambda v: int(v * 0.55)))
@@ -74,7 +93,7 @@ while True:
     for c in chunks:
         if c["t0"] <= t <= c["t1"]:
             if c.get("reset_at") is None: c["reset_at"] = (ax, ay)
-            card = render_chunk(c["words"], t)
+            card = render_chunk(c["words"], t, c.get("role", "me"), c.get("name"))
             if card is not None:
                 ox, oy = ax - c["reset_at"][0], ay - c["reset_at"][1]
                 ox = float(np.clip(ox * 0.6, -150, 150)); oy = float(np.clip(oy * 0.6, -70, 70))   # follow the scene, never fly off
