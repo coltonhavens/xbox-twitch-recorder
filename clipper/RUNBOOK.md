@@ -381,3 +381,7 @@ Colton: "the best clips is when i can do this faster unless i do this like 4 or 
 
 ## IDEA: SOUNDBITE VIDEO (Colton, Dec 9)
 - A video driven by what's being said: Colton's hype lines, teammate lines, enemy trash talk, each with speaker-colored 3D captions, cutting straight into the sniper shots. Needs the full-stream soundbite scan first.
+
+## SOUNDBITE MIX LEVELS (Colton, Dec 9: "turn the music down and the sound bite up")
+- Under any soundbite: music down to ~0.04-0.07 (near silent), game/background down to ~0.12.
+- Voice: highpass 120Hz + compressor (thr -24dB, 4:1, +6dB makeup) then x3. Must measure at least as loud as the gunfire around it.
