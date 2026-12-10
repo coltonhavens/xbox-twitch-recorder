@@ -732,6 +732,21 @@
    "transcribed": true,
    "clipped": [],
    "note": "Dec 7 night stream (76m, started 9:12 PM MT). MW3 MULTIPLAYER Team Deathmatch (sniper, Mosin + KV/Vulcan). 720p 2.96/2.99/2.90 Mbps on 25/50/75% pieces; sample frames look clean (no purple/green smears). HOLD: multiplayer under 3.5 Mbps needs Colton's OK + he's away until Dec 9. Transcribed (base.en) 2026-12-08. base.en got only 59 lines, mostly game announcer (Domination callouts); his voice: 138-148 'I'm gonna shotgun these bitches in the back with this pistol and they're getting mad' (crude), 189 'I did really bad', 792 'oh my goodness, but he killed me'. Little usable talk. 2026-12-09: still HOLD (no new home stream yet; newest VOD is Dec 7 night)."
+  },
+  "2953821005": {
+   "transcribed": true,
+   "clipped": 0,
+   "note": "Dec 9 morning stream (16m, started 7:43 AM MT). MW4 MULTIPLAYER Domination (sniper). 720p 2.96/2.87/2.98 Mbps on 25/50/75% pieces; sample frames clean. HOLD: multiplayer under 3.5 Mbps needs Colton's OK. Transcribed (base.en) 2026-12-10. Checked: 376-398 only 'oh my gosh'; 462-514 'playing down in that back corner... how serious is the game... they're catching up, just push B' = callouts over several deaths, no kill payoff (skipped); 560-592 VICTORY 200-186 + someone else's BEST PLAY, medium.en 'damn why don't I get a good job, that's some...' 575.5 (unclear line, fails stranger test, skipped). 299-325 political talk (skip)."
+  },
+  "2954152641": {
+   "transcribed": true,
+   "clipped": 0,
+   "note": "Dec 9 afternoon stream (47m, started 2:46 PM MT). MW4 MULTIPLAYER (Domination). 720p 3.02/2.37/2.96 Mbps. HOLD: multiplayer under 3.5 Mbps. Transcribed (base.en) 2026-12-10: almost only game announcer lines; 2190-2210 a voice talking about Dominica/work week (not gameplay talk). Nothing with his voice on a fight; nothing clippable under the personality rule."
+  },
+  "2954269488": {
+   "transcribed": true,
+   "clipped": 0,
+   "note": "Dec 9 evening stream (8m, started 5:07 PM MT). On 2026-12-10 Twitch served only the Audio_Only rendition (no 720p video yet), so no bitrate/frame check possible. base.en heard no speech at all. Re-check the video next run."
   }
  },
  "headshots": {
