@@ -403,3 +403,14 @@ YouTube title used: "MW4 Sniper Montage: Triple Kills, Quickscopes and a Collate
 - Structure: cold open = the game's best moment with a drop on the first shot -> result (DEFEAT/VICTORY scoreboard + BEST PLAY banner) -> beats (rough start death montage with red DEATHS counter, first kill, KINGSLAYER, rival kills with kill-feed magnifier, score panel zoom for the stakes) -> payoff replay with slow-mo + slam -> closing line over BEST PLAY.
 - Narration: MrHype420 cartoon talking in Colton's cloned ElevenLabs voice "Colton havens" (WCHlmHpIvrEJaYpmgYP7, eleven_multilingual_v2), calm and conversational, one line per beat; use the returned word timings for rasta 3D captions and mouth flaps. Music 0.05 and game 0.08 under narration.
 - Scripts: clipper/gamestory/ (build.py, mix.py, avatar.py).
+
+## GAME HIGHLIGHT VIDEOS (Colton, Dec 10: "I want to feel and experience the game", replaces narrated recaps)
+Viewer must feel like they're in the match. NO narration/explaining. Per game:
+1. Open on the game's BEST PLAY banner if he got it (win or lose).
+2. Real-time highlights of that game with hot mics: stack doubles (and better) with single one-shots between, the kill streak (sped up between kills, never cut, STREAK counter), a couple of deaths somewhere in the middle, then the best part (slow-mo on the final shot of a triple+).
+3. End on the game's own BEST PLAY replay, played as the game shows it (Game 3: 1272.1-1284.4).
+4. Close on the After Action Report (freeze it; it's only up ~2 s) with a MY GAME card: best play, kills, triples/doubles, best streak, quick scopes, medals, result.
+- Hold 2 s after each kill (he said cuts were still a tad early) so XP pop-ups and medals fully finish.
+- Depth: 3D rasta medal callouts (ONE SHOT, KINGSLAYER, QUICK SCOPE, THREE!), kill feed magnifier, impact hits, cartoon reactions (no talking).
+- Only count kills confirmed by eye in the kill feed (Game 3: 10 of 17 found by XP scan).
+- Scripts: clipper/gamehighlights/.
