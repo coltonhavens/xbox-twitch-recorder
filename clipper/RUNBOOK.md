@@ -386,3 +386,9 @@ Colton: "the best clips is when i can do this faster unless i do this like 4 or 
 - Colton wants soundbites LOUD (asked twice). Under any soundbite: music ~0.02-0.03, game/background ~0.05.
 - Voice: highpass 180Hz + lowpass 5kHz + compressor (thr -30dB, 6:1, +14dB makeup) then x4.5, limiter at 0.97.
 - Then lower everything that is NOT a soundbite by ~3dB (x0.68) so voices sit 9-14dB above the rest. Check with RMS: voice window vs the 2s around it.
+
+## MRHYPE420 CARTOON IN LONG-FORM (Colton, Dec 9: "add my little character from my TikTok videos")
+- kit/k0-k8 cartoon (transparent PNGs) sits bottom-right of the 16:9 video, ~360px tall, green "MrHype420" tag under it (same look as TikToks). Kill feed magnifier keeps bottom-left.
+- Mouth (k0 closed / k1 open) flaps only on Colton's own lines, from his voice loudness gated to word times.
+- Reacts to every big moment with a pop-in bounce: k3 shocked on drops/triples/collateral, k6 smoking + yellow "SMOKED" on clean doubles and one-shots, k8 blank stare during slow-mo/freeze suspense, k2 laughing at teammate/enemy soundbites, k4 hype-yell on slow-mo triple shots.
+- Renderer: clipper/montage2/avatar.py (event list -> qtrle overlay, then overlay=W-w-6:H-h+18).
