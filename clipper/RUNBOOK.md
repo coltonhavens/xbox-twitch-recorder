@@ -424,3 +424,10 @@ Viewer must feel like they're in the match. NO narration/explaining. Per game:
   - matchcut.py fix: on .ts sources, put -t AFTER -i (input-side -to/-t read ~2.4x too many frames and returned cut times outside the window).
   - COUNT KILLS FROM THE KILL FEED, not XP pop-ups: gamertag template match + line tracking (gamehighlights/feedtrack.py). Game 3: XP scan found 10, feed found 16 of 17 (5-kill streak, a double, second Luna kill, an early trade). Always compare with the scoreboard kill count.
   - Check for a death right after a clip's last kill inside the rendered clip (red-screen onset), not with single-frame seeks (single-frame -ss on .ts can be ~0.5-1 s off).
+
+## FULL GAME HYPE EDIT (Colton, Dec 10) — clipper/gamehype/
+- Full game story order, sniper-montage style: dubstep under everything, every clip a whole number of beats (first kill on a beat), biggest multi-kill shot on the track's drop with flash + shake + slow-mo, Colton's own soundbites from the same stream (none spoken in that game), cartoon, rasta 3D callouts, MY GAME stats card.
+- Opening fight: only the quick part (2-3 shots close together). Cut slow kills with long gaps.
+- NEVER cut clips with separate -ss seeks into the .ts: each seek lands up to ~1.7 s off, so callouts/beats drift. Extract the whole game ONCE (-ss start -i full.ts -t len -> G.mp4), re-run the kill-feed tracker on G (ftG.py, 30 fps, hits>=36), find death onsets (red-screen ratio) in G, and cut everything from G.
+- Game 3 result on G: all 17 of 17 kills found, and the "triple" was really 4 kills in ~6 s (4th at G 297.3, 610 XP, dies 1.3 s later).
+- Track too short: concat a beat-aligned second section (N2 from its 13.73 slam) so music runs to the end.

@@ -1,0 +1,197 @@
+[
+ {
+  "f": "o.mp4",
+  "t": 0.0,
+  "d": 4.3,
+  "tag": "OPEN Best Play",
+  "marks": [
+   [
+    0.0,
+    "IMPACT"
+   ]
+  ]
+ },
+ {
+  "f": "st.mp4",
+  "t": 4.286,
+  "d": 11.133,
+  "tag": "st",
+  "marks": [
+   [
+    7.286,
+    "KILL:QUICK SCOPE"
+   ],
+   [
+    10.686,
+    "KILL:ROSE AGAIN"
+   ],
+   [
+    12.086,
+    "KILL:WALDO AGAIN"
+   ],
+   [
+    14.086,
+    "DEATH:LUNA"
+   ],
+   [
+    14.136,
+    "BITE:CRY"
+   ]
+  ]
+ },
+ {
+  "f": "s1.mp4",
+  "t": 15.429,
+  "d": 5.567,
+  "tag": "s1",
+  "marks": [
+   [
+    18.429,
+    "KILL:ONE SHOT"
+   ]
+  ]
+ },
+ {
+  "f": "s2.mp4",
+  "t": 21.0,
+  "d": 6.0,
+  "tag": "s2",
+  "marks": [
+   [
+    24.0,
+    "KILL:POINT BLANK"
+   ]
+  ]
+ },
+ {
+  "f": "db.mp4",
+  "t": 27.0,
+  "d": 7.3,
+  "tag": "db",
+  "marks": [
+   [
+    30.0,
+    "KILL:ONE"
+   ],
+   [
+    31.7,
+    "KILL:DOUBLE!"
+   ]
+  ]
+ },
+ {
+  "f": "d1.mp4",
+  "t": 34.286,
+  "d": 3.4,
+  "tag": "d1",
+  "marks": [
+   [
+    36.857,
+    "KILL:TRADE"
+   ],
+   [
+    37.107,
+    "DEATH"
+   ]
+  ]
+ },
+ {
+  "f": "lu.mp4",
+  "t": 37.714,
+  "d": 6.0,
+  "tag": "lu",
+  "marks": [
+   [
+    40.714,
+    "KILL:PAYBACK ON LUNA"
+   ]
+  ]
+ },
+ {
+  "f": "d2.mp4",
+  "t": 43.714,
+  "d": 4.733,
+  "tag": "d2",
+  "marks": [
+   [
+    46.714,
+    "KILL:QUICK SCOPE"
+   ],
+   [
+    47.844,
+    "DEATH"
+   ]
+  ]
+ },
+ {
+  "f": "l2.mp4",
+  "t": 48.429,
+  "d": 5.567,
+  "tag": "l2",
+  "marks": [
+   [
+    51.429,
+    "KILL:LUNA AGAIN"
+   ]
+  ]
+ },
+ {
+  "f": "t1.mp4",
+  "t": 54.0,
+  "d": 6.867,
+  "tag": "four: 1,2",
+  "marks": [
+   [
+    57.697,
+    "KILL:ONE"
+   ],
+   [
+    59.397,
+    "KILL:TWO"
+   ]
+  ]
+ },
+ {
+  "f": "t2.mp4",
+  "t": 60.857,
+  "d": 3.0,
+  "tag": "slow-mo THREE",
+  "marks": [
+   [
+    61.714,
+    "BIG:THREE"
+   ]
+  ]
+ },
+ {
+  "f": "t3.mp4",
+  "t": 63.857,
+  "d": 2.567,
+  "tag": "FOUR",
+  "marks": [
+   [
+    65.337,
+    "KILL:FOUR!"
+   ]
+  ]
+ },
+ {
+  "f": "r.mp4",
+  "t": 66.429,
+  "d": 10.7,
+  "tag": "BEST PLAY replay",
+  "marks": [
+   [
+    66.429,
+    "IMPACT"
+   ]
+  ]
+ },
+ {
+  "f": "a.mp4",
+  "t": 77.143,
+  "d": 5.167,
+  "tag": "MY GAME stats",
+  "marks": []
+ }
+]
