@@ -1,0 +1,2201 @@
+[
+ {
+  "id": "G1",
+  "mode": "Grind",
+  "result": "won 103-82",
+  "a": 0,
+  "b": 365,
+  "kills": [
+   {
+    "t": 26.0,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 38.5,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 41.25,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 44.25,
+    "kill": true,
+    "medals": [
+     "QUICK SCOPE"
+    ],
+    "victim": null
+   },
+   {
+    "t": 47.25,
+    "kill": true,
+    "medals": [
+     "DOUBLE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 48.75,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 88.0,
+    "kill": true,
+    "medals": [
+     "QUICK SCOPE",
+     "ONE SHOT, ONE KILL",
+     "SAVIOR"
+    ],
+    "victim": null
+   },
+   {
+    "t": 94.5,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL",
+     "COLLATERAL",
+     "TRIPLE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 126.5,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 131.75,
+    "kill": true,
+    "medals": [
+     "QUICK SCOPE"
+    ],
+    "victim": null
+   },
+   {
+    "t": 136.25,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 160.5,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 161.75,
+    "kill": true,
+    "medals": [
+     "DOUBLE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 165.5,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 170.75,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 183.0,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 195.0,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 197.0,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 201.0,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 205.5,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 253.0,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 260.75,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 263.75,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 272.0,
+    "kill": true,
+    "medals": [
+     "REVENGE",
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 305.73,
+    "kill": true,
+    "medals": [
+     "QUICK SCOPE",
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 306.0,
+    "kill": true,
+    "medals": [
+     "QUICK SCOPE",
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 314.98,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 321.98,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   }
+  ],
+  "deaths": [
+   {
+    "t": 6.0,
+    "killers": []
+   },
+   {
+    "t": 31.8,
+    "killers": []
+   },
+   {
+    "t": 36.5,
+    "killers": []
+   },
+   {
+    "t": 58.0,
+    "killers": []
+   },
+   {
+    "t": 66.5,
+    "killers": []
+   },
+   {
+    "t": 121.2,
+    "killers": [
+     "VibezPonDem"
+    ]
+   },
+   {
+    "t": 173.8,
+    "killers": []
+   },
+   {
+    "t": 193.5,
+    "killers": []
+   },
+   {
+    "t": 200.0,
+    "killers": []
+   },
+   {
+    "t": 221.0,
+    "killers": []
+   },
+   {
+    "t": 245.2,
+    "killers": []
+   },
+   {
+    "t": 257.8,
+    "killers": []
+   },
+   {
+    "t": 267.8,
+    "killers": []
+   },
+   {
+    "t": 311.5,
+    "killers": []
+   },
+   {
+    "t": 326.5,
+    "killers": []
+   },
+   {
+    "t": 353.7,
+    "killers": []
+   }
+  ]
+ },
+ {
+  "id": "G2",
+  "mode": "Team Deathmatch",
+  "result": "won 150-145",
+  "a": 450,
+  "b": 880,
+  "kills": [
+   {
+    "t": 504.98,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 517.23,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 545.73,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 548.48,
+    "kill": true,
+    "medals": [],
+    "victim": "Baron the 3rd"
+   },
+   {
+    "t": 555.48,
+    "kill": true,
+    "medals": [
+     "BUZZKILL"
+    ],
+    "victim": "Baron the 3rd"
+   },
+   {
+    "t": 589.48,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 643.03,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 646.28,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 692.03,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 747.78,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 788.53,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 800.53,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 808.78,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 810.28,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 817.28,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 864.28,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   }
+  ],
+  "deaths": [
+   {
+    "t": 450.7,
+    "killers": []
+   },
+   {
+    "t": 468.2,
+    "killers": []
+   },
+   {
+    "t": 477.7,
+    "killers": []
+   },
+   {
+    "t": 488.0,
+    "killers": []
+   },
+   {
+    "t": 499.2,
+    "killers": []
+   },
+   {
+    "t": 509.5,
+    "killers": []
+   },
+   {
+    "t": 532.7,
+    "killers": []
+   },
+   {
+    "t": 541.0,
+    "killers": []
+   },
+   {
+    "t": 558.7,
+    "killers": []
+   },
+   {
+    "t": 567.2,
+    "killers": []
+   },
+   {
+    "t": 572.7,
+    "killers": []
+   },
+   {
+    "t": 582.7,
+    "killers": []
+   },
+   {
+    "t": 595.0,
+    "killers": []
+   },
+   {
+    "t": 612.0,
+    "killers": []
+   },
+   {
+    "t": 618.8,
+    "killers": []
+   },
+   {
+    "t": 630.3,
+    "killers": []
+   },
+   {
+    "t": 649.8,
+    "killers": []
+   },
+   {
+    "t": 666.0,
+    "killers": []
+   },
+   {
+    "t": 676.0,
+    "killers": []
+   },
+   {
+    "t": 681.0,
+    "killers": []
+   },
+   {
+    "t": 740.0,
+    "killers": []
+   },
+   {
+    "t": 755.5,
+    "killers": []
+   },
+   {
+    "t": 794.5,
+    "killers": []
+   },
+   {
+    "t": 827.0,
+    "killers": []
+   },
+   {
+    "t": 840.0,
+    "killers": []
+   },
+   {
+    "t": 865.5,
+    "killers": [
+     "Baron the 3rd"
+    ]
+   },
+   {
+    "t": 877.8,
+    "killers": []
+   }
+  ]
+ },
+ {
+  "id": "G3",
+  "mode": "Team Deathmatch",
+  "result": "lost 105-150",
+  "a": 930,
+  "b": 1265,
+  "kills": [
+   {
+    "t": 1007.08,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": "La Popis"
+   },
+   {
+    "t": 1012.33,
+    "kill": true,
+    "medals": [
+     "KINGSLAYER",
+     "ONE SHOT, ONE KILL",
+     "SAVIOR"
+    ],
+    "victim": null
+   },
+   {
+    "t": 1021.58,
+    "kill": true,
+    "medals": [
+     "QUICK SCOPE"
+    ],
+    "victim": "La Popis"
+   },
+   {
+    "t": 1041.08,
+    "kill": true,
+    "medals": [],
+    "victim": "Tripleups"
+   },
+   {
+    "t": 1049.83,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1074.33,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1097.83,
+    "kill": true,
+    "medals": [],
+    "victim": "XxIamLuna7xX"
+   },
+   {
+    "t": 1166.08,
+    "kill": true,
+    "medals": [
+     "QUICK SCOPE"
+    ],
+    "victim": null
+   },
+   {
+    "t": 1209.38,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1209.58,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1218.13,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1225.63,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1241.88,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": "rose"
+   },
+   {
+    "t": 1243.63,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": "La Popis"
+   },
+   {
+    "t": 1245.63,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": "La Popis"
+   }
+  ],
+  "deaths": [
+   {
+    "t": 940.1,
+    "killers": []
+   },
+   {
+    "t": 955.6,
+    "killers": []
+   },
+   {
+    "t": 968.6,
+    "killers": []
+   },
+   {
+    "t": 975.1,
+    "killers": []
+   },
+   {
+    "t": 982.6,
+    "killers": [
+     "La Popis"
+    ]
+   },
+   {
+    "t": 994.3,
+    "killers": []
+   },
+   {
+    "t": 1000.6,
+    "killers": []
+   },
+   {
+    "t": 1030.3,
+    "killers": []
+   },
+   {
+    "t": 1037.8,
+    "killers": []
+   },
+   {
+    "t": 1046.1,
+    "killers": []
+   },
+   {
+    "t": 1058.3,
+    "killers": []
+   },
+   {
+    "t": 1066.3,
+    "killers": []
+   },
+   {
+    "t": 1075.1,
+    "killers": []
+   },
+   {
+    "t": 1082.6,
+    "killers": []
+   },
+   {
+    "t": 1092.6,
+    "killers": []
+   },
+   {
+    "t": 1107.8,
+    "killers": []
+   },
+   {
+    "t": 1116.6,
+    "killers": []
+   },
+   {
+    "t": 1129.3,
+    "killers": []
+   },
+   {
+    "t": 1151.3,
+    "killers": []
+   },
+   {
+    "t": 1159.3,
+    "killers": []
+   },
+   {
+    "t": 1169.3,
+    "killers": []
+   },
+   {
+    "t": 1177.3,
+    "killers": []
+   },
+   {
+    "t": 1186.1,
+    "killers": []
+   },
+   {
+    "t": 1204.1,
+    "killers": []
+   },
+   {
+    "t": 1212.6,
+    "killers": [
+     "La Popis"
+    ]
+   },
+   {
+    "t": 1223.4,
+    "killers": []
+   },
+   {
+    "t": 1232.4,
+    "killers": []
+   },
+   {
+    "t": 1250.9,
+    "killers": []
+   },
+   {
+    "t": 1261.9,
+    "killers": []
+   }
+  ]
+ },
+ {
+  "id": "G4",
+  "mode": "Domination",
+  "result": "left at 82-74",
+  "a": 1440,
+  "b": 2092,
+  "kills": [
+   {
+    "t": 1459.38,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1477.13,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1492.13,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1492.18,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1493.38,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1493.43,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1529.43,
+    "kill": true,
+    "medals": [
+     "QUICK SCOPE",
+     "ONE SHOT, ONE KILL",
+     "CAPTURE"
+    ],
+    "victim": null
+   },
+   {
+    "t": 1604.68,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1610.43,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1618.43,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1621.18,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1655.93,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1692.68,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1865.23,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1932.23,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 1985.48,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2008.23,
+    "kill": true,
+    "medals": [
+     "REVENGE",
+     "KINGSLAYER",
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2011.48,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2037.98,
+    "kill": false,
+    "medals": [
+     "BLOODTHIRSTY"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2041.48,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2046.48,
+    "kill": false,
+    "medals": [
+     "CAPTURE"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2049.73,
+    "kill": false,
+    "medals": [
+     "CAPTURE"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2056.48,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2060.73,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2064.23,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   }
+  ],
+  "deaths": [
+   {
+    "t": 1462.1,
+    "killers": []
+   },
+   {
+    "t": 1503.9,
+    "killers": []
+   },
+   {
+    "t": 1518.4,
+    "killers": []
+   },
+   {
+    "t": 1534.4,
+    "killers": []
+   },
+   {
+    "t": 1549.9,
+    "killers": []
+   },
+   {
+    "t": 1603.9,
+    "killers": []
+   },
+   {
+    "t": 1626.7,
+    "killers": []
+   },
+   {
+    "t": 1644.4,
+    "killers": []
+   },
+   {
+    "t": 1666.9,
+    "killers": []
+   },
+   {
+    "t": 1690.4,
+    "killers": []
+   },
+   {
+    "t": 1700.4,
+    "killers": []
+   },
+   {
+    "t": 1718.2,
+    "killers": []
+   },
+   {
+    "t": 1775.2,
+    "killers": []
+   },
+   {
+    "t": 1791.4,
+    "killers": []
+   },
+   {
+    "t": 1803.0,
+    "killers": []
+   },
+   {
+    "t": 1826.2,
+    "killers": []
+   },
+   {
+    "t": 1880.2,
+    "killers": []
+   },
+   {
+    "t": 1925.0,
+    "killers": []
+   },
+   {
+    "t": 1943.0,
+    "killers": []
+   },
+   {
+    "t": 1963.2,
+    "killers": []
+   },
+   {
+    "t": 2040.7,
+    "killers": []
+   },
+   {
+    "t": 2055.7,
+    "killers": []
+   },
+   {
+    "t": 2073.7,
+    "killers": []
+   },
+   {
+    "t": 2091.0,
+    "killers": []
+   }
+  ]
+ },
+ {
+  "id": "G5",
+  "mode": "Team Deathmatch",
+  "result": "lost 117-150",
+  "a": 2190,
+  "b": 2565,
+  "kills": [
+   {
+    "t": 2236.52,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2275.77,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL",
+     "SURVIVOR"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2283.77,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2287.52,
+    "kill": true,
+    "medals": [
+     "POINT BLANK",
+     "SURGICAL"
+    ],
+    "victim": "toughguy"
+   },
+   {
+    "t": 2294.27,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2296.27,
+    "kill": true,
+    "medals": [
+     "QUICK SCOPE"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2300.77,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2312.27,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2324.27,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2327.77,
+    "kill": true,
+    "medals": [
+     "REVENGE",
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2330.77,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2332.77,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2335.02,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2345.77,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2365.52,
+    "kill": true,
+    "medals": [
+     "QUICK SCOPE"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2395.52,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL",
+     "SURVIVOR"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2396.07,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL",
+     "SURVIVOR",
+     "SAVIOR"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2400.77,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2400.82,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2413.32,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2444.82,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2484.82,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2487.07,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2489.07,
+    "kill": true,
+    "medals": [],
+    "victim": "Igris the shadow"
+   },
+   {
+    "t": 2492.82,
+    "kill": true,
+    "medals": [],
+    "victim": "TeGustaDuro"
+   },
+   {
+    "t": 2518.07,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2520.32,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   }
+  ],
+  "deaths": [
+   {
+    "t": 2198.3,
+    "killers": []
+   },
+   {
+    "t": 2212.8,
+    "killers": []
+   },
+   {
+    "t": 2220.8,
+    "killers": []
+   },
+   {
+    "t": 2244.0,
+    "killers": []
+   },
+   {
+    "t": 2252.0,
+    "killers": []
+   },
+   {
+    "t": 2260.0,
+    "killers": []
+   },
+   {
+    "t": 2268.5,
+    "killers": []
+   },
+   {
+    "t": 2316.5,
+    "killers": []
+   },
+   {
+    "t": 2351.5,
+    "killers": [
+     "Igris the shadow"
+    ]
+   },
+   {
+    "t": 2356.5,
+    "killers": []
+   },
+   {
+    "t": 2369.0,
+    "killers": []
+   },
+   {
+    "t": 2386.5,
+    "killers": []
+   },
+   {
+    "t": 2409.6,
+    "killers": []
+   },
+   {
+    "t": 2461.6,
+    "killers": []
+   },
+   {
+    "t": 2467.6,
+    "killers": []
+   },
+   {
+    "t": 2473.8,
+    "killers": []
+   },
+   {
+    "t": 2492.1,
+    "killers": []
+   },
+   {
+    "t": 2504.8,
+    "killers": []
+   },
+   {
+    "t": 2511.6,
+    "killers": []
+   },
+   {
+    "t": 2517.3,
+    "killers": [
+     "Gorillapino45"
+    ]
+   },
+   {
+    "t": 2524.8,
+    "killers": []
+   },
+   {
+    "t": 2537.6,
+    "killers": []
+   },
+   {
+    "t": 2543.3,
+    "killers": []
+   },
+   {
+    "t": 2551.3,
+    "killers": []
+   },
+   {
+    "t": 2555.8,
+    "killers": []
+   }
+  ]
+ },
+ {
+  "id": "G6",
+  "mode": "Team Deathmatch",
+  "result": "lost 136-150",
+  "a": 2640,
+  "b": 3060,
+  "kills": [
+   {
+    "t": 2676.32,
+    "kill": true,
+    "medals": [
+     "QUICK SCOPE",
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2690.82,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2722.12,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2742.12,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2775.37,
+    "kill": false,
+    "medals": [
+     "AVENGER"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2779.62,
+    "kill": true,
+    "medals": [
+     "REVENGE",
+     "BUZZKILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2794.87,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2813.12,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2832.62,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2842.62,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2846.37,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2878.12,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2881.87,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2889.37,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2973.37,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2974.62,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2985.62,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2991.87,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 2993.62,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2993.67,
+    "kill": true,
+    "medals": [
+     "ONE SHOT, ONE KILL"
+    ],
+    "victim": null
+   },
+   {
+    "t": 2997.12,
+    "kill": true,
+    "medals": [],
+    "victim": "Tweakdgoons"
+   },
+   {
+    "t": 2997.17,
+    "kill": true,
+    "medals": [],
+    "victim": "Tweakdgoons"
+   },
+   {
+    "t": 3007.67,
+    "kill": true,
+    "medals": [
+     "QUICK SCOPE",
+     "ONE SHOT, ONE KILL",
+     "BLOODTHIRSTY"
+    ],
+    "victim": null
+   },
+   {
+    "t": 3012.42,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3028.92,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3037.92,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3042.67,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3056.92,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   }
+  ],
+  "deaths": [
+   {
+    "t": 2652.8,
+    "killers": []
+   },
+   {
+    "t": 2665.1,
+    "killers": []
+   },
+   {
+    "t": 2683.6,
+    "killers": []
+   },
+   {
+    "t": 2695.3,
+    "killers": []
+   },
+   {
+    "t": 2712.6,
+    "killers": []
+   },
+   {
+    "t": 2726.9,
+    "killers": []
+   },
+   {
+    "t": 2764.4,
+    "killers": []
+   },
+   {
+    "t": 2785.6,
+    "killers": []
+   },
+   {
+    "t": 2797.4,
+    "killers": []
+   },
+   {
+    "t": 2801.9,
+    "killers": []
+   },
+   {
+    "t": 2810.4,
+    "killers": []
+   },
+   {
+    "t": 2819.4,
+    "killers": []
+   },
+   {
+    "t": 2829.1,
+    "killers": []
+   },
+   {
+    "t": 2835.4,
+    "killers": []
+   },
+   {
+    "t": 2855.9,
+    "killers": []
+   },
+   {
+    "t": 2869.1,
+    "killers": []
+   },
+   {
+    "t": 2884.4,
+    "killers": []
+   },
+   {
+    "t": 2898.6,
+    "killers": []
+   },
+   {
+    "t": 2912.6,
+    "killers": []
+   },
+   {
+    "t": 2918.4,
+    "killers": []
+   },
+   {
+    "t": 2927.4,
+    "killers": []
+   },
+   {
+    "t": 2940.1,
+    "killers": []
+   },
+   {
+    "t": 2958.4,
+    "killers": []
+   },
+   {
+    "t": 2964.4,
+    "killers": []
+   }
+  ]
+ },
+ {
+  "id": "G7",
+  "mode": "Domination",
+  "result": "no end screen (left during match)",
+  "a": 3150,
+  "b": 3720,
+  "kills": [
+   {
+    "t": 3246.67,
+    "kill": true,
+    "medals": [
+     "KINGSLAYER"
+    ],
+    "victim": null
+   },
+   {
+    "t": 3268.92,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3373.97,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3390.97,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3397.47,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3405.97,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3417.47,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3419.47,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3443.22,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3503.22,
+    "kill": false,
+    "medals": [
+     "POINT BLANK"
+    ],
+    "victim": null
+   },
+   {
+    "t": 3527.22,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3539.97,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3563.47,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3575.72,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3581.72,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3678.77,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3680.27,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   }
+  ],
+  "deaths": [
+   {
+    "t": 3162.7,
+    "killers": []
+   },
+   {
+    "t": 3186.4,
+    "killers": []
+   },
+   {
+    "t": 3196.9,
+    "killers": []
+   },
+   {
+    "t": 3218.7,
+    "killers": []
+   },
+   {
+    "t": 3241.7,
+    "killers": []
+   },
+   {
+    "t": 3255.2,
+    "killers": []
+   },
+   {
+    "t": 3271.2,
+    "killers": []
+   },
+   {
+    "t": 3279.4,
+    "killers": []
+   },
+   {
+    "t": 3291.4,
+    "killers": []
+   },
+   {
+    "t": 3298.2,
+    "killers": []
+   },
+   {
+    "t": 3383.0,
+    "killers": []
+   },
+   {
+    "t": 3430.7,
+    "killers": []
+   },
+   {
+    "t": 3441.2,
+    "killers": []
+   },
+   {
+    "t": 3467.0,
+    "killers": []
+   },
+   {
+    "t": 3484.5,
+    "killers": []
+   },
+   {
+    "t": 3508.2,
+    "killers": []
+   },
+   {
+    "t": 3544.2,
+    "killers": []
+   },
+   {
+    "t": 3553.7,
+    "killers": []
+   },
+   {
+    "t": 3562.0,
+    "killers": []
+   },
+   {
+    "t": 3662.5,
+    "killers": []
+   },
+   {
+    "t": 3677.3,
+    "killers": []
+   },
+   {
+    "t": 3694.5,
+    "killers": []
+   }
+  ]
+ },
+ {
+  "id": "G8",
+  "mode": "Domination",
+  "result": "won 200-161",
+  "a": 3900,
+  "b": 4562,
+  "kills": [
+   {
+    "t": 3945.06,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3949.81,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3952.81,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 3984.31,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4000.56,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4008.31,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4027.81,
+    "kill": false,
+    "medals": [
+     "SURVIVOR"
+    ],
+    "victim": null
+   },
+   {
+    "t": 4037.31,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4063.06,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4065.06,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4069.81,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4081.81,
+    "kill": true,
+    "medals": [
+     "KINGSLAYER",
+     "HEADSHOT"
+    ],
+    "victim": null
+   },
+   {
+    "t": 4085.06,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4144.06,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4146.81,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4150.56,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4164.56,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4206.11,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4212.86,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4221.86,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4257.36,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4294.86,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4296.36,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4301.36,
+    "kill": false,
+    "medals": [
+     "CAPTURE"
+    ],
+    "victim": null
+   },
+   {
+    "t": 4305.36,
+    "kill": false,
+    "medals": [
+     "POINT BLANK"
+    ],
+    "victim": null
+   },
+   {
+    "t": 4316.11,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4328.11,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4330.86,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4359.86,
+    "kill": false,
+    "medals": [
+     "CAPTURE"
+    ],
+    "victim": null
+   },
+   {
+    "t": 4406.86,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4410.61,
+    "kill": true,
+    "medals": [
+     "POINT BLANK"
+    ],
+    "victim": "play"
+   },
+   {
+    "t": 4412.86,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4417.61,
+    "kill": false,
+    "medals": [
+     "CAPTURE"
+    ],
+    "victim": null
+   },
+   {
+    "t": 4435.11,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4443.61,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4447.11,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4459.11,
+    "kill": true,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4467.61,
+    "kill": true,
+    "medals": [
+     "REVENGE",
+     "KINGSLAYER"
+    ],
+    "victim": null
+   },
+   {
+    "t": 4468.86,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4492.11,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4495.41,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4495.61,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4504.61,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4506.16,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4509.41,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4525.16,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4544.66,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   },
+   {
+    "t": 4557.66,
+    "kill": false,
+    "medals": [],
+    "victim": null
+   }
+  ],
+  "deaths": [
+   {
+    "t": 3910.1,
+    "killers": []
+   },
+   {
+    "t": 3921.6,
+    "killers": []
+   },
+   {
+    "t": 3968.1,
+    "killers": []
+   },
+   {
+    "t": 3983.6,
+    "killers": []
+   },
+   {
+    "t": 4006.1,
+    "killers": []
+   },
+   {
+    "t": 4032.6,
+    "killers": []
+   },
+   {
+    "t": 4087.6,
+    "killers": []
+   },
+   {
+    "t": 4111.8,
+    "killers": []
+   },
+   {
+    "t": 4176.3,
+    "killers": []
+   },
+   {
+    "t": 4237.9,
+    "killers": [
+     "play"
+    ]
+   },
+   {
+    "t": 4274.4,
+    "killers": []
+   },
+   {
+    "t": 4311.4,
+    "killers": []
+   },
+   {
+    "t": 4338.1,
+    "killers": []
+   },
+   {
+    "t": 4364.4,
+    "killers": []
+   },
+   {
+    "t": 4389.4,
+    "killers": []
+   },
+   {
+    "t": 4422.4,
+    "killers": []
+   },
+   {
+    "t": 4438.4,
+    "killers": []
+   },
+   {
+    "t": 4487.9,
+    "killers": []
+   },
+   {
+    "t": 4546.9,
+    "killers": []
+   }
+  ]
+ }
+]
