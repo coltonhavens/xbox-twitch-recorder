@@ -431,3 +431,7 @@ Viewer must feel like they're in the match. NO narration/explaining. Per game:
 - NEVER cut clips with separate -ss seeks into the .ts: each seek lands up to ~1.7 s off, so callouts/beats drift. Extract the whole game ONCE (-ss start -i full.ts -t len -> G.mp4), re-run the kill-feed tracker on G (ftG.py, 30 fps, hits>=36), find death onsets (red-screen ratio) in G, and cut everything from G.
 - Game 3 result on G: all 17 of 17 kills found, and the "triple" was really 4 kills in ~6 s (4th at G 297.3, 610 XP, dies 1.3 s later).
 - Track too short: concat a beat-aligned second section (N2 from its 13.73 slam) so music runs to the end.
+- (Dec 10, v3) Colton: "best clips in the front, the very best in the back, a tease of it in the front" + "kills need to happen faster".
+  - Order: TEASE (slow-mo walk into the best shot, cut on a white flash before it lands, "4 KILLS. 6 SECONDS.") -> BEST PLAY banner -> best clips (double, streak) -> rival/Luna kills -> deaths in the middle -> singles -> the full best play at the END -> game replay -> stats.
+  - Each kill = its own short clip: 3 beats before the SHOT (just before scope-in, usually 0.4-0.9 s before the feed line) and 2 beats after. Back-to-back kills <1.5 s apart stay in one real-time piece. Streak counter on each.
+  - The shot fires ~0.35 s before the kill-feed line: beats and callouts go on the SHOT, the feed magnifier on the feed line.

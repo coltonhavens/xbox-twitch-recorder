@@ -16,34 +16,46 @@ def place(nbeats):
     return t0, round(t1*FPS)-round(t0*FPS)
 def add(f,t0,nf,tag,marks=()):
     T.append({"f":f,"t":round(t0,3),"d":round(nf/FPS,3),"tag":tag,"marks":[(round(t0+m,3),lab) for m,lab in marks]})
-G="/tmp/g3c/G.mp4"
-t0,nf=place(10); seg2("o.mp4",316.6,nf,extra=",fade=t=in:st=0:d=0.2",SRC=G); add("o.mp4",t0,nf,"OPEN Best Play",[(0,"IMPACT")])
-# name, kills, labels, lead beats, n beats, extra marks (abs G time, label)
-C=[("st",[71.3,74.7,76.1],["QUICK SCOPE","ROSE AGAIN","WALDO AGAIN"],7,26,[(78.1,"DEATH:LUNA"),(78.15,"BITE:CRY")]),
-   ("s1",[90.9],["ONE SHOT"],7,13,[]),("s2",[98.9],["POINT BLANK"],7,14,[]),
-   ("db",[121.4,123.1],["ONE","DOUBLE!"],7,17,[]),("d1",[32.5],["TRADE"],6,8,[(32.75,"DEATH")]),
-   ("lu",[147.3],["PAYBACK ON LUNA"],7,14,[]),("d2",[215.8],["QUICK SCOPE"],7,11,[(216.93,"DEATH")]),("l2",[247.9],["LUNA AGAIN"],7,13,[])]
-for nm,K,labs,lead,nb,ex in C:
-    a=K[0]-lead*BL; t0,nf=place(nb); d=nf/FPS
+G="/tmp/g3c/G.mp4"; SH=0.35   # shot fires ~0.35 s before the kill-feed line
+FX=lambda T0:(f",crop=w=1840:h=1035:x='40+28*sin(n*9)*between(t\\,{T0:.3f}\\,{T0+0.25:.3f})':y='22+18*cos(n*11)*between(t\\,{T0:.3f}\\,{T0+0.25:.3f})',scale=1920:1080"
+    f",drawbox=x=0:y=0:w=iw:h=ih:color=white@0.85:t=fill:enable='between(t,{T0:.3f},{T0+0.07:.3f})'")
+def dt(txt,y=56,col="0xFFCD00",en=""): return f",drawtext=fontfile={FONT}:text='{txt}':x=(w-tw)/2:y={y}:fontsize=92:fontcolor={col}:borderw=9:bordercolor=black"+(f":enable='{en}'" if en else "")
+# tease: slow-mo walk into the third shot of the finish, cut on the flash
+t0,nf=place(6); s3=295.07; a=s3-nf/FPS*0.35
+seg2("tz.mp4",a,nf,speed=0.35,extra=dt("4 KILLS. 6 SECONDS.")+f",drawbox=x=0:y=0:w=iw:h=ih:color=white@0.9:t=fill:enable='gte(t,{nf/FPS-0.07:.3f})'",SRC=G)
+add("tz.mp4",t0,nf,"TEASE",[(0,"IMPACT")])
+t0,nf=place(6); seg2("o.mp4",318.0,nf,SRC=G); add("o.mp4",t0,nf,"Best Play banner",[(0,"IMPACT")])
+# clips: name, feed kill times, labels, lead beats (before first SHOT), n beats, extra marks, streak no. of first kill
+C=[("db",[121.4,123.1],["ONE","DOUBLE!"],3,9,[],0),
+   ("k1",[56.8],["ONE SHOT"],3,5,[],1),("k2",[62.0],["KINGSLAYER"],3,5,[],2),("k3",[71.3],["QUICK SCOPE"],3,5,[],3),
+   ("k4",[74.7,76.1],["ROSE AGAIN","WALDO AGAIN"],3,8,[],4),("kd",[],[],0,4,[(78.1,"DEATH:LUNA"),(78.15,"BITE:CRY")],5),
+   ("lu",[147.3],["PAYBACK ON LUNA"],3,5,[],0),("l2",[247.9],["LUNA AGAIN"],3,5,[],0),
+   ("d2",[215.8],["QUICK SCOPE"],3,8,[(216.93,"DEATH")],0),
+   ("s1",[90.9],["ONE SHOT"],3,5,[],0),("s2",[98.9],["POINT BLANK"],3,5,[],0),
+   ("d1",[32.5],["TRADE"],3,6,[(32.75,"DEATH")],0)]
+for nm,K,labs,lead,nb,ex,sk in C:
+    t0,nf=place(nb); d=nf/FPS
+    a=(K[0]-SH-lead*BL) if K else 77.85
     extra=""
-    if nm=="st":
-        for i,k in enumerate(K):
-            nxt=K[i+1]-a if i+1<len(K) else 999
-            extra+=f",drawtext=fontfile={FONT}:text='STREAK {i+3}':x=w-tw-60:y=56:fontsize=84:fontcolor=0xFFCD00:borderw=8:bordercolor=black:enable='between(t,{k-a:.2f},{nxt:.2f})'"
-    m0=K[-1]-a+0.1; m1=min(d-0.05,K[-1]-a+2.4); mag=(m0,m1) if m1-m0>0.6 else None
+    if sk:
+        for i in range(max(1,len(K))):
+            k0=(K[i]-SH-a) if K else 0; k1=(K[i+1]-SH-a) if i+1<len(K) else 999
+            extra+=f",drawtext=fontfile={FONT}:text='STREAK {sk+i}':x=w-tw-60:y=56:fontsize=84:fontcolor=0xFFCD00:borderw=8:bordercolor=black:enable='between(t,{k0:.2f},{k1:.2f})'"
+    mag=None
+    if K:
+        m0=K[-1]-a+0.1; m1=min(d-0.05,K[-1]-a+2.4); mag=(m0,m1) if m1-m0>0.5 else None
     seg2(nm+".mp4",a,nf,extra=extra,mag=mag,SRC=G)
-    mk=[(k-a,"KILL:"+l) for k,l in zip(K,labs)]+[(t-a,l) for t,l in ex]
+    mk=[(k-SH-a,"KILL:"+l) for k,l in zip(K,labs)]+[(t-a,l) for t,l in ex]
     print(nm,"G",round(a,2),"->",round(a+d,2),"t",round(t0,2)); add(nm+".mp4",t0,nf,nm,mk)
+# finish: real time from just before shot 1 into slow-mo shot 3 (drop), then FOUR
 sl0=295.07-0.35*2*BL
-t0,nf=place(16); a=sl0-nf/FPS; seg2("t1.mp4",a,nf,SRC=G)
-add("t1.mp4",t0,nf,"four: 1,2",[(291.6-a,"KILL:ONE"),(293.3-a,"KILL:TWO")])
+t0,nf=place(11); a=sl0-nf/FPS; seg2("t1.mp4",a,nf,SRC=G)
+add("t1.mp4",t0,nf,"finish 1,2",[(291.6-SH-a,"KILL:ONE"),(293.3-SH-a,"KILL:TWO")])
 t0,nf=place(7); TH=2*BL
-fx=(f",crop=w=1840:h=1035:x='40+28*sin(n*9)*between(t\\,{TH:.3f}\\,{TH+0.25:.3f})':y='22+18*cos(n*11)*between(t\\,{TH:.3f}\\,{TH+0.25:.3f})',scale=1920:1080"
-    f",drawbox=x=0:y=0:w=iw:h=ih:color=white@0.85:t=fill:enable='between(t,{TH:.3f},{TH+0.07:.3f})'")
-seg2("t2.mp4",sl0,nf,speed=0.35,mag=(1.45,2.75),extra=fx,SRC=G)
+seg2("t2.mp4",sl0,nf,speed=0.35,mag=(1.45,2.75),extra=FX(TH),SRC=G)
 add("t2.mp4",t0,nf,"slow-mo THREE",[(TH,"BIG:THREE")])
 a3=sl0+nf/FPS*0.35; t0,nf=place(6); seg2("t3.mp4",a3,nf,mag=(297.3-a3+0.1,nf/FPS-0.05),SRC=G)
-add("t3.mp4",t0,nf,"FOUR",[(297.3-a3,"KILL:FOUR!")])
+add("t3.mp4",t0,nf,"FOUR",[(297.3-SH-a3,"KILL:FOUR!")])
 print("THREE at",round(T[-2]["t"]+TH,3))
 t0,nf=place(25); seg2("r.mp4",323.0,nf,SRC=G); add("r.mp4",t0,nf,"BEST PLAY replay",[(0,"IMPACT")])
 from PIL import Image, ImageDraw, ImageFont
