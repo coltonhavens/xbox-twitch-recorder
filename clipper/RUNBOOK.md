@@ -350,3 +350,4 @@ Colton: "the best clips is when i can do this faster unless i do this like 4 or 
 - Between scoped kills from different clips use a quick through-the-scope transition (circle open from screen center, ~0.25 s) instead of a hard cut.
 - Cliffhanger: slow-mo + freeze right before the best shot (collateral), enemies outlined; pay it off at the end of the video.
 - No on-screen text until Colton asks for it.
+- MATCH CUTS (Colton: "so clean!!"): when going from one clip to the next, cut where his movement and gun position match in both (e.g. running, gun in the same spot) so it feels like one continuous run. Prefer these over any transition. Use the scope circle only between scoped kills.
