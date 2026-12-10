@@ -1,0 +1,98 @@
+[
+ {
+  "f": "s0.mp4",
+  "t": 0,
+  "d": 6.2,
+  "tag": "cold open triple, slam at first shot (+0.81)"
+ },
+ {
+  "f": "s1a.mp4",
+  "t": 6.2,
+  "d": 1.9,
+  "tag": "DEFEAT 105-150 scoreboard"
+ },
+ {
+  "f": "s1b.mp4",
+  "t": 8.1,
+  "d": 3.0,
+  "tag": "BEST PLAY banner"
+ },
+ {
+  "f": "s2_0.mp4",
+  "t": 11.1,
+  "d": 1.3,
+  "tag": "death 1"
+ },
+ {
+  "f": "s2_1.mp4",
+  "t": 12.4,
+  "d": 1.3,
+  "tag": "death 2"
+ },
+ {
+  "f": "s2_2.mp4",
+  "t": 13.7,
+  "d": 1.3,
+  "tag": "death 3"
+ },
+ {
+  "f": "s2_3.mp4",
+  "t": 15.0,
+  "d": 1.3,
+  "tag": "death 4"
+ },
+ {
+  "f": "s2_4.mp4",
+  "t": 16.3,
+  "d": 1.3,
+  "tag": "death 5"
+ },
+ {
+  "f": "s3a.mp4",
+  "t": 17.6,
+  "d": 2.4,
+  "tag": "first kill (rose)"
+ },
+ {
+  "f": "s3b.mp4",
+  "t": 20.0,
+  "d": 2.8,
+  "tag": "KINGSLAYER waldo1788"
+ },
+ {
+  "f": "s4.mp4",
+  "t": 22.8,
+  "d": 3.7,
+  "tag": "kills XxIamLuna7xX"
+ },
+ {
+  "f": "s5.mp4",
+  "t": 26.5,
+  "d": 5.3,
+  "tag": "score panel 98-146, 5:24"
+ },
+ {
+  "f": "s6a.mp4",
+  "t": 31.8,
+  "d": 4.4,
+  "tag": "triple normal"
+ },
+ {
+  "f": "s6b.mp4",
+  "t": 36.2,
+  "d": 1.7,
+  "tag": "slow-mo third shot (+0.43), SLAM"
+ },
+ {
+  "f": "s6c.mp4",
+  "t": 37.9,
+  "d": 1.5,
+  "tag": "tail, feed"
+ },
+ {
+  "f": "s7.mp4",
+  "t": 39.4,
+  "d": 4.5,
+  "tag": "BEST PLAY banner outro"
+ }
+]

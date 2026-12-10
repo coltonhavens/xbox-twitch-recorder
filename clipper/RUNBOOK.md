@@ -397,3 +397,9 @@ Colton: "the best clips is when i can do this faster unless i do this like 4 or 
 Colton named this format "Hype Sniper Videos" and saved it as the `hype-sniper-videos` skill. First posted: Collateral Montage v2
 (YouTube 16:9 + vertical 1080x1920 for TikTok/IG, files in Mac: Colton Havens Content Bot/MrHype420 Clips To Post/).
 YouTube title used: "MW4 Sniper Montage: Triple Kills, Quickscopes and a Collateral | COD Multiplayer".
+
+## GAME STORY VIDEOS (Colton, Dec 10: built from a match report, first one = VOD 2952625718 Game 3)
+- Source: clipper/matchreport/ report for one game. Story beats from facts ONLY after checking the kill feed by eye (the report's victim/killer reads can be wrong: Game 3's first kill was rose, the triple was La Popis/Tripleups/Heav3nlyLess, and 2 of the 7 "deaths" were the class menu -> real number 5).
+- Structure: cold open = the game's best moment with a drop on the first shot -> result (DEFEAT/VICTORY scoreboard + BEST PLAY banner) -> beats (rough start death montage with red DEATHS counter, first kill, KINGSLAYER, rival kills with kill-feed magnifier, score panel zoom for the stakes) -> payoff replay with slow-mo + slam -> closing line over BEST PLAY.
+- Narration: MrHype420 cartoon talking in Colton's cloned ElevenLabs voice "Colton havens" (WCHlmHpIvrEJaYpmgYP7, eleven_multilingual_v2), calm and conversational, one line per beat; use the returned word timings for rasta 3D captions and mouth flaps. Music 0.05 and game 0.08 under narration.
+- Scripts: clipper/gamestory/ (build.py, mix.py, avatar.py).
