@@ -13,6 +13,8 @@ chunks = json.load(open(cj))
 font = ImageFont.truetype(FONT, 118)
 CYAN = (41, 182, 216)
 
+RASTA = [(230, 32, 40), (255, 205, 0), (0, 160, 70)]   # red, gold, green
+
 def render_chunk(words, now):
     """Text card with 3D extrusion. Spoken word = cyan, already-said = white, upcoming = hidden."""
     shown = [w for w in words if now >= w[0] - 0.02]
@@ -22,13 +24,15 @@ def render_chunk(words, now):
     tw = int(d0.textlength(txt, font=font)) + 110; th = 230
     im = Image.new("RGBA", (tw, th), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     x = 20
-    for w in words:
+    for i, w in enumerate(words):
         wt = w[2] + " "
         if now >= w[0] - 0.02:
-            col = CYAN if w[0] - 0.02 <= now <= w[1] + 0.15 else (255, 255, 255)
-            for k in range(24, 0, -1):                       # extrusion: stacked darker copies down-right
-                g = int(10 + 3 * (24 - k))
-                d.text((x + k * 1.3, 30 + k * 2.0), wt, font=font, fill=(g, g, int(g*1.15), 255))
+            base_c = RASTA[i % 3]
+            live = w[0] - 0.02 <= now <= w[1] + 0.15
+            col = base_c if live else tuple(int(c * 0.78) for c in base_c)   # spoken word brightest
+            for k in range(24, 0, -1):                       # extrusion: darker shade of the word's own color
+                f = 0.12 + 0.012 * (24 - k)
+                d.text((x + k * 1.3, 30 + k * 2.0), wt, font=font, fill=tuple(int(c * f) for c in base_c) + (255,))
             d.text((x, 30), wt, font=font, fill=col + (255,), stroke_width=3, stroke_fill=(0, 0, 0, 255))
         x += d0.textlength(wt, font=font)
     sh = im.split()[3].filter(ImageFilter.GaussianBlur(10))   # soft contact shadow
