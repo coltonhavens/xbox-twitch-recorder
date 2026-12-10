@@ -414,3 +414,8 @@ Viewer must feel like they're in the match. NO narration/explaining. Per game:
 - Depth: 3D rasta medal callouts (ONE SHOT, KINGSLAYER, QUICK SCOPE, THREE!), kill feed magnifier, impact hits, cartoon reactions (no talking).
 - Only count kills confirmed by eye in the kill feed (Game 3: 10 of 17 found by XP scan).
 - Scripts: clipper/gamehighlights/.
+- (Dec 10, v2) "You're cutting way too fast, the shots don't line up with the kill feed, I can't tell what's happening":
+  - Kill time = the frame his gold line ENTERS the kill feed (shotfeed.py), not the XP pop-up (XP can be 0.5 s early or late).
+  - Every kill: 3 s before (see the aim) and 3 s after. No speed-ups; streaks play real time, uncut.
+  - Magnifier from kill+0.1 to kill+2.6; callouts at the kill frame.
+  - Check the tail for a killcam/death right after a kill (Game 3: died ~0.7 s after the triple) and end before it.

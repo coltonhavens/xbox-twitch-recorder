@@ -12,169 +12,132 @@
   ]
  },
  {
-  "f": "k1.mp4",
+  "f": "st.mp4",
   "t": 4.3,
-  "d": 2.8,
-  "tag": "streak kill 1 (one shot)",
+  "d": 21.033,
+  "tag": "3-kill streak, real time uncut",
   "marks": [
    [
-    5.11,
+    7.3,
     "KILL:ONE SHOT"
-   ]
-  ]
- },
- {
-  "f": "g1.mp4",
-  "t": 7.1,
-  "d": 0.933,
-  "tag": "gap x2.5",
-  "marks": []
- },
- {
-  "f": "k2.mp4",
-  "t": 8.033,
-  "d": 3.2,
-  "tag": "KINGSLAYER",
-  "marks": [
+   ],
    [
-    8.993,
+    12.35,
     "KILL:KINGSLAYER"
-   ]
-  ]
- },
- {
-  "f": "g2.mp4",
-  "t": 11.233,
-  "d": 2.0,
-  "tag": "gap x3",
-  "marks": []
- },
- {
-  "f": "k3.mp4",
-  "t": 13.233,
-  "d": 3.2,
-  "tag": "BUZZKILL QUICK SCOPE",
-  "marks": [
+   ],
    [
-    14.243,
+    22.34,
     "KILL:QUICK SCOPE"
    ]
   ]
  },
  {
   "f": "s1.mp4",
-  "t": 16.433,
-  "d": 3.2,
-  "tag": "one shot 1041",
+  "t": 25.333,
+  "d": 6.0,
+  "tag": "s1",
   "marks": [
    [
-    17.443,
+    28.333,
     "KILL:ONE SHOT"
    ]
   ]
  },
  {
   "f": "s2.mp4",
-  "t": 19.633,
-  "d": 3.3,
-  "tag": "POINT BLANK QUICK SCOPE waldo1788",
+  "t": 31.333,
+  "d": 6.0,
+  "tag": "s2",
   "marks": [
    [
-    20.693,
+    34.333,
     "KILL:POINT BLANK"
    ]
   ]
  },
  {
   "f": "d1.mp4",
-  "t": 22.933,
-  "d": 1.4,
+  "t": 37.333,
+  "d": 3.8,
   "tag": "death",
   "marks": [
    [
-    23.833,
+    39.933,
     "DEATH"
    ]
   ]
  },
  {
   "f": "d2.mp4",
-  "t": 24.333,
-  "d": 3.7,
+  "t": 41.133,
+  "d": 6.2,
   "tag": "quick scope trade, then dies",
   "marks": [
    [
-    25.343,
+    44.133,
     "KILL:QUICK SCOPE"
    ],
    [
-    26.733,
+    45.633,
     "DEATH"
    ]
   ]
  },
  {
-  "f": "s3.mp4",
-  "t": 28.033,
-  "d": 3.5,
-  "tag": "kills XxIamLuna7xX (39 kills)",
+  "f": "lu.mp4",
+  "t": 47.333,
+  "d": 6.0,
+  "tag": "kills XxIamLuna7xX",
   "marks": [
    [
-    29.293,
+    50.333,
     "KILL:LUNA DOWN"
    ]
   ]
  },
  {
   "f": "t1.mp4",
-  "t": 31.533,
-  "d": 4.7,
+  "t": 53.333,
+  "d": 6.5,
   "tag": "triple: shots 1,2",
   "marks": [
    [
-    32.643,
+    56.333,
     "KILL:ONE"
    ],
    [
-    34.393,
+    58.283,
     "KILL:TWO"
    ]
   ]
  },
  {
   "f": "t2.mp4",
-  "t": 36.233,
-  "d": 1.7,
-  "tag": "slow-mo third shot",
+  "t": 59.833,
+  "d": 2.8,
+  "tag": "slow-mo third shot + pop-ups",
   "marks": [
    [
-    36.663,
+    60.69,
     "BIG:THREE"
    ]
   ]
  },
  {
-  "f": "t3.mp4",
-  "t": 37.933,
-  "d": 2.2,
-  "tag": "tail",
-  "marks": []
- },
- {
   "f": "r.mp4",
-  "t": 40.133,
+  "t": 62.633,
   "d": 12.3,
   "tag": "BEST PLAY replay (game's own)",
   "marks": [
    [
-    40.133,
+    62.633,
     "IMPACT"
    ]
   ]
  },
  {
   "f": "a.mp4",
-  "t": 52.433,
+  "t": 74.933,
   "d": 5.0,
   "tag": "After Action Report + MY GAME stats",
   "marks": []
