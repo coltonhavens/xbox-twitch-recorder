@@ -342,3 +342,11 @@ Colton: "the best clips is when i can do this faster unless i do this like 4 or 
 - Every post is a brand-new clip. No reposts, no re-cuts, no old-account repeats.
 - A repost is allowed only for a clip that did REALLY well, and only after Colton picks it. Never repost on Claude's own judgment of "good enough".
 - Every new CoD clip goes to TikTok @mrhype4208 + YouTube MRHYPE 420 (titled, never "Untitled") + Instagram @mrhype_420 (Reel). Nothing else goes to the YouTube/IG gaming accounts.
+
+## KILL CLIP TIMING (Colton Dec 9, YouTube hook review)
+- Start each piece ~0.5 s before the first shot.
+- After a kill, HOLD until the XP pop-up, medals and banners (DOUBLE KILL etc.) have shown (~0.8-1.2 s). He gets satisfaction from the pop-ups/awards: never cut them off.
+- After that, keep going ONLY if another kill comes. Misses, waiting, dying = cut.
+- Between scoped kills from different clips use a quick through-the-scope transition (circle open from screen center, ~0.25 s) instead of a hard cut.
+- Cliffhanger: slow-mo + freeze right before the best shot (collateral), enemies outlined; pay it off at the end of the video.
+- No on-screen text until Colton asks for it.
