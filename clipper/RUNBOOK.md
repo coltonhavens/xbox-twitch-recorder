@@ -374,3 +374,10 @@ Colton: "the best clips is when i can do this faster unless i do this like 4 or 
 - Generated tracks without clear breakdowns: build your own drop by cutting a riser + drop section in, at a clip cut on a beat.
 - Ignore XP "10 XP" pop-ups (objective points) and enemy killcams ("KILLED BY") when picking kills.
 - clipper/beatcut.py = the body builder used for the first full test.
+
+## OUTLINE FREEZE = TRIPLES + COLLATERALS ONLY (Colton, Dec 9)
+- The slow-mo + freeze + wallhack outline treatment is only for triple kills (or better) and collaterals. Doubles get normal cuts.
+- The outline never lands in silence: hit it with a bass impact (drop's first hit + echo tail), a 2-frame white flash and a 0.2s shake. On the payoff, a reversed impact swells into the drop on the shot.
+
+## IDEA: SOUNDBITE VIDEO (Colton, Dec 9)
+- A video driven by what's being said: Colton's hype lines, teammate lines, enemy trash talk, each with speaker-colored 3D captions, cutting straight into the sniper shots. Needs the full-stream soundbite scan first.
