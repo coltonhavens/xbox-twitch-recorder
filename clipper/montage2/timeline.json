@@ -1,0 +1,135 @@
+[
+ {
+  "f": "h1.mp4",
+  "beat": 0,
+  "nb": 13,
+  "t": 0.0,
+  "tag": "H1 triple, slam on shot3 at +10b"
+ },
+ {
+  "f": "h2.mp4",
+  "beat": 13,
+  "nb": 9,
+  "t": 5.571,
+  "tag": "H2 double"
+ },
+ {
+  "f": "h3a.mp4",
+  "beat": 22,
+  "nb": 8,
+  "t": 9.429,
+  "tag": "H3 kill1 + line up"
+ },
+ {
+  "f": "h3b.mp4",
+  "beat": 30,
+  "nb": 3,
+  "t": 12.857,
+  "tag": "H3 slow-mo"
+ },
+ {
+  "f": "h3c.mp4",
+  "beat": 33,
+  "nb": 2,
+  "t": 14.143,
+  "tag": "H3 freeze->outline"
+ },
+ {
+  "f": "h3d.mp4",
+  "beat": 35,
+  "nb": 4,
+  "t": 15.0,
+  "tag": "H3 outline push-in IMPACT"
+ },
+ {
+  "f": "a1.mp4",
+  "beat": 39,
+  "nb": 10,
+  "t": 16.714,
+  "tag": "A1 double SLAM at start"
+ },
+ {
+  "f": "a2.mp4",
+  "beat": 49,
+  "nb": 10,
+  "t": 21.0,
+  "tag": "A2 double"
+ },
+ {
+  "f": "a3.mp4",
+  "beat": 59,
+  "nb": 6,
+  "t": 25.286,
+  "tag": "A3 kingslayer quickscope"
+ },
+ {
+  "f": "a4.mp4",
+  "beat": 65,
+  "nb": 7,
+  "t": 27.857,
+  "tag": "A4 rapid double"
+ },
+ {
+  "f": "b1.mp4",
+  "beat": 72,
+  "nb": 11,
+  "t": 30.857,
+  "tag": "B triple pre"
+ },
+ {
+  "f": "b2.mp4",
+  "beat": 83,
+  "nb": 4,
+  "t": 35.571,
+  "tag": "B slow-mo, SLAM at +1b"
+ },
+ {
+  "f": "b3.mp4",
+  "beat": 87,
+  "nb": 3,
+  "t": 37.286,
+  "tag": "B tail"
+ },
+ {
+  "f": "c1.mp4",
+  "beat": 90,
+  "nb": 11,
+  "t": 38.571,
+  "tag": "C triple pre"
+ },
+ {
+  "f": "c2.mp4",
+  "beat": 101,
+  "nb": 4,
+  "t": 43.286,
+  "tag": "C slow-mo headshot, SLAM at +1b, cut before death"
+ },
+ {
+  "f": "p1.mp4",
+  "beat": 105,
+  "nb": 2,
+  "t": 45.0,
+  "tag": "P lead"
+ },
+ {
+  "f": "p2.mp4",
+  "beat": 107,
+  "nb": 3,
+  "t": 45.857,
+  "tag": "P slow-mo"
+ },
+ {
+  "f": "p3.mp4",
+  "beat": 110,
+  "nb": 3,
+  "t": 47.143,
+  "tag": "P outline (reverse swell)"
+ },
+ {
+  "f": "p4.mp4",
+  "beat": 113,
+  "nb": 5,
+  "t": 48.429,
+  "tag": "P real-time: collateral shot on SLAM"
+ }
+]
