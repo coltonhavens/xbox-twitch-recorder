@@ -366,3 +366,11 @@ Colton: "the best clips is when i can do this faster unless i do this like 4 or 
 - Music sits under game audio (~0.4 build, ~0.75 on the drop), ducks to ~0.13 under any talking, then comes back up.
 - Cliffhanger freeze: tape-stop the music (slow + low-pass) through the slow-mo, then silence on the freeze. Save the next drop for the payoff.
 - Colton is fine either way: pick the song first and cut clips to its beats/drops, or cut clips first. For long-form, song first is simpler.
+
+## CUTTING TO THE BEAT (Colton, Dec 9: "timing of the songs with the edits is most important")
+- Find BPM + beat phase of the track (comb filter on <120Hz onsets). ElevenLabs dubstep comes out at 140 BPM, beat 0.4286s.
+- Every clip is a whole number of beats long, so every cut is on a beat. Clip starts 2 beats before the first shot, so shots land on beats.
+- Triples / collaterals: put the drop on the exact muzzle-flash frame. Build plays under the kills before it.
+- Generated tracks without clear breakdowns: build your own drop by cutting a riser + drop section in, at a clip cut on a beat.
+- Ignore XP "10 XP" pop-ups (objective points) and enemy killcams ("KILLED BY") when picking kills.
+- clipper/beatcut.py = the body builder used for the first full test.
