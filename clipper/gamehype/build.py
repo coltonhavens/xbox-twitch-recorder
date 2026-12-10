@@ -21,9 +21,9 @@ FX=lambda T0:(f",crop=w=1840:h=1035:x='40+28*sin(n*9)*between(t\\,{T0:.3f}\\,{T0
     f",drawbox=x=0:y=0:w=iw:h=ih:color=white@0.85:t=fill:enable='between(t,{T0:.3f},{T0+0.07:.3f})'")
 def dt(txt,y=56,col="0xFFCD00",en=""): return f",drawtext=fontfile={FONT}:text='{txt}':x=(w-tw)/2:y={y}:fontsize=92:fontcolor={col}:borderw=9:bordercolor=black"+(f":enable='{en}'" if en else "")
 # tease: slow-mo walk into the third shot of the finish, cut on the flash
-t0,nf=place(6); s3=295.07; a=s3-nf/FPS*0.35
-seg2("tz.mp4",a,nf,speed=0.35,extra=dt("4 KILLS. 6 SECONDS.")+f",drawbox=x=0:y=0:w=iw:h=ih:color=white@0.9:t=fill:enable='gte(t,{nf/FPS-0.07:.3f})'",SRC=G)
-add("tz.mp4",t0,nf,"TEASE",[(0,"IMPACT")])
+t0,nf=place(6); s3=295.13; a=s3-nf/FPS*0.35
+seg2("tz.mp4",a,nf,speed=0.35,extra=f",drawbox=x=0:y=0:w=iw:h=ih:color=white@0.9:t=fill:enable='gte(t,{nf/FPS-0.07:.3f})'",SRC=G)
+add("tz.mp4",t0,nf,"TEASE",[(0,"IMPACT"),(0.45,"BITE:DROP0")])
 t0,nf=place(6); seg2("o.mp4",318.0,nf,SRC=G); add("o.mp4",t0,nf,"Best Play banner",[(0,"IMPACT")])
 # clips: name, feed kill times, labels, lead beats (before first SHOT), n beats, extra marks, streak no. of first kill
 C=[("db",[121.4,123.1],["ONE","DOUBLE!"],3,9,[],0),
@@ -47,16 +47,25 @@ for nm,K,labs,lead,nb,ex,sk in C:
     seg2(nm+".mp4",a,nf,extra=extra,mag=mag,SRC=G)
     mk=[(k-SH-a,"KILL:"+l) for k,l in zip(K,labs)]+[(t-a,l) for t,l in ex]
     print(nm,"G",round(a,2),"->",round(a+d,2),"t",round(t0,2)); add(nm+".mp4",t0,nf,nm,mk)
-# finish: real time from just before shot 1 into slow-mo shot 3 (drop), then FOUR
-sl0=295.07-0.35*2*BL
+# stakes: score panel push-in (98-146, LOSING, they need 4 to win)
+def still(out,img,nf,z1,cx,cy):
+    fc=(f"[0:v]scale=3840:2160,zoompan=z='1+{z1-1}*on/{nf}':x='max(0,min(iw-iw/zoom,{cx*2}-iw/zoom/2))*min(1,on/{nf}*1.6)+(iw/2-iw/zoom/2)*max(0,1-on/{nf}*1.6)':"
+        f"y='max(0,min(ih-ih/zoom,{cy*2}-ih/zoom/2))*min(1,on/{nf}*1.6)+(ih/2-ih/zoom/2)*max(0,1-on/{nf}*1.6)':d={nf}:s=1920x1080:fps=30[v]")
+    run(["-loop","1","-t",f"{nf/FPS+1:.3f}","-i",img,"-f","lavfi","-t",f"{nf/FPS:.3f}","-i","anullsrc=r=48000:cl=stereo","-filter_complex",fc,"-map","[v]","-map","1:a","-frames:v",str(nf),*ENC,out])
+import os
+if not os.path.exists("scf.png"): run(["-ss","289.9","-i",G,"-frames:v","1","-vf","scale=1920:1080:flags=lanczos","scf.png"])
+t0,nf=place(5); still("sc.mp4","scf.png",nf,3.0,150,360); add("sc.mp4",t0,nf,"STAKES score",[(0.9,"STAKES")])
+sF=295.13; SHOT=295.17; sl0=sF-0.35*2*BL
 t0,nf=place(11); a=sl0-nf/FPS; seg2("t1.mp4",a,nf,SRC=G)
 add("t1.mp4",t0,nf,"finish 1,2",[(291.6-SH-a,"KILL:ONE"),(293.3-SH-a,"KILL:TWO")])
-t0,nf=place(7); TH=2*BL
-seg2("t2.mp4",sl0,nf,speed=0.35,mag=(1.45,2.75),extra=FX(TH),SRC=G)
+t0,nf=place(2); seg2("t2a.mp4",sl0,nf,speed=0.35,SRC=G); add("t2a.mp4",t0,nf,"slow-mo into lock")
+t0,nf=place(4); still("fz.mp4","frz_lock.png",nf,1.10,815,555); add("fz.mp4",t0,nf,"FREEZE lock-on")
+t0,nf=place(5); TH=0.0
+seg2("t2.mp4",SHOT,nf,speed=0.35,mag=(0.4,2.1),extra=FX(TH),SRC=G)
 add("t2.mp4",t0,nf,"slow-mo THREE",[(TH,"BIG:THREE")])
-a3=sl0+nf/FPS*0.35; t0,nf=place(6); seg2("t3.mp4",a3,nf,mag=(297.3-a3+0.1,nf/FPS-0.05),SRC=G)
+a3=SHOT+nf/FPS*0.35; t0,nf=place(6); seg2("t3.mp4",a3,nf,mag=(297.3-a3+0.1,nf/FPS-0.05),SRC=G)
 add("t3.mp4",t0,nf,"FOUR",[(297.3-SH-a3,"KILL:FOUR!")])
-print("THREE at",round(T[-2]["t"]+TH,3))
+print("THREE at",[m for x in T for m in x["marks"] if m[1]=="BIG:THREE"])
 t0,nf=place(25); seg2("r.mp4",323.0,nf,SRC=G); add("r.mp4",t0,nf,"BEST PLAY replay",[(0,"IMPACT")])
 from PIL import Image, ImageDraw, ImageFont
 W_,H_=1920,1080; im=Image.new("RGBA",(W_,H_),(0,0,0,0)); dr=ImageDraw.Draw(im)
