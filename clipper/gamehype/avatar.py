@@ -1,7 +1,7 @@
 import subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 K="/home/claude/xbox-twitch-recorder/clipper/kit/k{}.png"; FONT="/home/claude/xbox-twitch-recorder/clipper/fonts/Inter-ExtraBold.otf"
-FPS=30; DUR=82.321029; NF=int(DUR*FPS); BW,BH=420,470; S=360
+FPS=30; DUR=69.288000; NF=int(DUR*FPS); BW,BH=420,470; S=360
 faces={i:Image.open(K.format(i)).convert("RGBA").resize((S,S),Image.LANCZOS) for i in range(9)}
 nf=ImageFont.truetype(FONT,30); sf=ImageFont.truetype(FONT,44)
 # (t0,t1,face,label)
@@ -10,13 +10,13 @@ EV=[(2.69,4.20,"talk",None),(4.29,5.45,3,None),(7.95,9.25,6,"SMOKED"),(10.30,11.
     (26.20,27.45,6,"SMOKED"),(28.72,29.58,3,None),(29.60,31.45,2,None),(33.70,36.00,8,None),(36.00,38.55,4,None),
     (41.30,42.40,6,"SMOKED"),(42.40,43.70,8,None),(43.70,45.00,4,None),(45.00,48.43,8,None),(48.43,49.60,3,None),(49.60,50.7,2,None)]
 import json
-EV=[tuple(e) for e in json.load(open("/tmp/g3c/ev.json"))]
+EV=[tuple(e) for e in json.load(open("/tmp/sw/ev.json"))]
 def state(t):
     out=(0,None,None)
     for t0,t1,f,lab in EV:
         if t0<=t<t1: out=(f,lab,t0)
     return out
-p=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgba","-s",f"{BW}x{BH}","-r","30","-i","-","-c:v","qtrle","/tmp/g3c/avatar.mov"],stdin=subprocess.PIPE)
+p=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgba","-s",f"{BW}x{BH}","-r","30","-i","-","-c:v","qtrle","/tmp/sw/avatar.mov"],stdin=subprocess.PIPE)
 for n in range(NF):
     t=n/FPS; fid,lab,t0=state(t); sc=1.0
     if t0 is not None:

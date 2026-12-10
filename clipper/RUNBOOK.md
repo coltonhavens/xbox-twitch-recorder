@@ -437,3 +437,8 @@ Viewer must feel like they're in the match. NO narration/explaining. Per game:
   - The shot fires ~0.35 s before the kill-feed line: beats and callouts go on the SHOT, the feed magnifier on the feed line.
 - (Dec 10, v5) Added: hook line over the tease ("You can feel that drop."), STAKES score push-in before the finish (98-146 LOSING -> "THEY NEED 4 TO WIN"), lock-on FREEZE on the real enemy (dark/desaturated frame, red ring + gold brackets, no AI-invented outlines) with the music faded to silence, the line playing in the silence and a reversed swell into the drop on the shot. No on-screen stat text in the tease (Colton: "we don't need that 4 kills in 6 seconds").
 - Vertical v1: full 16:9 frame scaled to 1080 wide over a blurred fill. Small on phones; a tighter crop needs the cartoon/magnifier re-placed for 9:16.
+
+## DAILY GAMING EDITS (Colton, Dec 10 2026)
+- Runs daily ~noon MT as a scheduled task. Each run: newest VOD(s) not yet in clipper/gamehype/done.json -> one Hype Sniper Video (hype-sniper-videos skill) if there are sniper kills, and one Full Game Hype Edit (cod-full-game-hype-edit skill) of the best game, both 16:9 + vertical, fresh soundbites from that stream.
+- Files: rawfetch.py (whole-VOD 720p .ts), music/N2_dubstep_140bpm.mp3 (drops at 13.73 s and 96.05 s), gamehype/avatar.py.
+- Posting: Colton chose "videos + one Mac command": the run sends the videos and copy, puts them in his Mac folder "Colton Havens Content Bot/MrHype420 Clips To Post" if his Mac is reachable, and gives ONE Claude Code command he pastes to post (TikTok @mrhype4208 vertical, Instagram @mrhype_420 vertical Reel, YouTube MRHYPE 420 16:9 with title). The cloud run never posts.
