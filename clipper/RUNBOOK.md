@@ -360,3 +360,9 @@ Colton: "the best clips is when i can do this faster unless i do this like 4 or 
 - Teammate: cyan words with a "TEAMMATE <gamertag>" tag above.
 - Enemy: red words with an "ENEMY <gamertag>" tag above. Enemy trash talk is a great hook, so use it.
 - depthcap.py chunks take "role": "me" | "team" | "enemy" and "name".
+
+## MUSIC (Colton, Dec 9)
+- Dubstep with drops. Triple kills and collaterals land ON the drop. Find the drop by low-pass (<150Hz) energy jump, then offset the track so the drop hits the kill frame.
+- Music sits under game audio (~0.4 build, ~0.75 on the drop), ducks to ~0.13 under any talking, then comes back up.
+- Cliffhanger freeze: tape-stop the music (slow + low-pass) through the slow-mo, then silence on the freeze. Save the next drop for the payoff.
+- Colton is fine either way: pick the song first and cut clips to its beats/drops, or cut clips first. For long-form, song first is simpler.
