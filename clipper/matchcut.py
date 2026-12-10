@@ -9,7 +9,7 @@ import cv2
 W, H, FPS = 320, 180, 30
 
 def frames(src, t0, t1):
-    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-ss", str(max(0, t0)), "-to", str(t1), "-i", src,
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-ss", str(max(0, t0)), "-i", src, "-t", str(t1 - max(0, t0)),
                           "-vf", f"fps={FPS},scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
     return np.frombuffer(raw, np.uint8).reshape(-1, H, W)
 

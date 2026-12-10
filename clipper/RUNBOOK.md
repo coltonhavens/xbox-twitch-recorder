@@ -419,3 +419,8 @@ Viewer must feel like they're in the match. NO narration/explaining. Per game:
   - Every kill: 3 s before (see the aim) and 3 s after. No speed-ups; streaks play real time, uncut.
   - Magnifier from kill+0.1 to kill+2.6; callouts at the kill frame.
   - Check the tail for a killcam/death right after a kill (Game 3: died ~0.7 s after the triple) and end before it.
+- (Dec 10, v3) "Did we lose the match-cut rule? Is this really all my kills?"
+  - MATCH CUTS ARE ALWAYS ON: every cut between clips goes through matchcut.best_cut, searching +-0.5 s around the planned cut (never shortening below 2.5 s after the last kill, never past a death).
+  - matchcut.py fix: on .ts sources, put -t AFTER -i (input-side -to/-t read ~2.4x too many frames and returned cut times outside the window).
+  - COUNT KILLS FROM THE KILL FEED, not XP pop-ups: gamertag template match + line tracking (gamehighlights/feedtrack.py). Game 3: XP scan found 10, feed found 16 of 17 (5-kill streak, a double, second Luna kill, an early trade). Always compare with the scoreboard kill count.
+  - Check for a death right after a clip's last kill inside the rendered clip (red-screen onset), not with single-frame seeks (single-frame -ss on .ts can be ~0.5-1 s off).
