@@ -392,3 +392,8 @@ Colton: "the best clips is when i can do this faster unless i do this like 4 or 
 - Mouth (k0 closed / k1 open) flaps only on Colton's own lines, from his voice loudness gated to word times.
 - Reacts to every big moment with a pop-in bounce: k3 shocked on drops/triples/collateral, k6 smoking + yellow "SMOKED" on clean doubles and one-shots, k8 blank stare during slow-mo/freeze suspense, k2 laughing at teammate/enemy soundbites, k4 hype-yell on slow-mo triple shots.
 - Renderer: clipper/montage2/avatar.py (event list -> qtrle overlay, then overlay=W-w-6:H-h+18).
+
+## HYPE SNIPER VIDEOS = the saved skill (Colton, Dec 9)
+Colton named this format "Hype Sniper Videos" and saved it as the `hype-sniper-videos` skill. First posted: Collateral Montage v2
+(YouTube 16:9 + vertical 1080x1920 for TikTok/IG, files in Mac: Colton Havens Content Bot/MrHype420 Clips To Post/).
+YouTube title used: "MW4 Sniper Montage: Triple Kills, Quickscopes and a Collateral | COD Multiplayer".
