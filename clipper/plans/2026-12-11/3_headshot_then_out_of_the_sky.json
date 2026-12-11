@@ -1,0 +1,95 @@
+{
+ "vod": "2954745284",
+ "start": 2045.8,
+ "end": 2063.4,
+ "title": "One-shot HEADSHOT\nthen one out of the SKY",
+ "setup": "sniping from the hill...",
+ "meaning": "Warzone Resurgence: he one-shots WEHEATIVAND from long range (ENEMY DOWNED 2047.5, ONE SHOT ONE KILL + LONGSHOT + HEADSHOT ELIMINATION popups), then snipes BIGEDGE out of his parachute (ENEMY DOWNED 2055.5) and hypes himself up: 'Nice, nice shot.'",
+ "type": "gameplay",
+ "fix": {},
+ "words": [
+  {
+   "w": "ONE",
+   "s": 2047.1,
+   "e": 2047.6,
+   "spk": "callout"
+  },
+  {
+   "w": "SHOT!",
+   "s": 2047.6,
+   "e": 2048.3,
+   "spk": "callout"
+  },
+  {
+   "w": "HEADSHOT!",
+   "s": 2049.0,
+   "e": 2050.6,
+   "spk": "callout"
+  },
+  {
+   "w": "MID-AIR",
+   "s": 2055.1,
+   "e": 2055.7,
+   "spk": "callout"
+  },
+  {
+   "w": "DOWN!",
+   "s": 2055.7,
+   "e": 2056.6,
+   "spk": "callout"
+  },
+  {
+   "w": "Nice,",
+   "s": 2058.54,
+   "e": 2059.94,
+   "spk": "me"
+  },
+  {
+   "w": "nice",
+   "s": 2060.24,
+   "e": 2061.24,
+   "spk": "me"
+  },
+  {
+   "w": "shot.",
+   "s": 2061.24,
+   "e": 2062.28,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   2045.8,
+   2047.4,
+   "calm"
+  ],
+  [
+   2047.4,
+   2051.0,
+   "shocked"
+  ],
+  [
+   2051.0,
+   2055.0,
+   "calm"
+  ],
+  [
+   2055.0,
+   2058.0,
+   "shocked"
+  ],
+  [
+   2058.0,
+   2063.4,
+   "laugh"
+  ]
+ ],
+ "memes": [
+  {
+   "t": 2047.6,
+   "kind": "smoked"
+  }
+ ],
+ "name": "2026-12-11_headshot_then_out_of_the_sky",
+ "caption": "One-shot headshot, then one out of the sky. #callofduty #warzone #mrhype420 #codclips #gaming"
+}

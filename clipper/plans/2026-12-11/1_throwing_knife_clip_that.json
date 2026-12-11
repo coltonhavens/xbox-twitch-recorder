@@ -1,0 +1,125 @@
+{
+ "vod": "2955228694",
+ "start": 602.0,
+ "end": 616.2,
+ "title": "THROWING KNIFE kill\nthen \"clip that\"",
+ "meaning": "In Domination he lands a point-blank throwing knife kill (feed: MrHype4202325 knife icon ~605.4), says 'that was sick', gets shot walking toward his knife (~610.5) and still calls for the clip.",
+ "type": "gameplay",
+ "fix": {},
+ "words": [
+  {
+   "w": "THROWING",
+   "s": 605.3,
+   "e": 605.9,
+   "spk": "callout"
+  },
+  {
+   "w": "KNIFE!",
+   "s": 605.9,
+   "e": 606.6,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh,",
+   "s": 606.72,
+   "e": 607.34,
+   "spk": "me"
+  },
+  {
+   "w": "yeah,",
+   "s": 607.34,
+   "e": 607.96,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 607.96,
+   "e": 608.28,
+   "spk": "me"
+  },
+  {
+   "w": "was",
+   "s": 608.28,
+   "e": 608.46,
+   "spk": "me"
+  },
+  {
+   "w": "sick",
+   "s": 608.46,
+   "e": 608.77,
+   "spk": "me"
+  },
+  {
+   "w": "Make",
+   "s": 612.87,
+   "e": 613.18,
+   "spk": "me"
+  },
+  {
+   "w": "sure",
+   "s": 613.18,
+   "e": 613.8,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 613.8,
+   "e": 613.86,
+   "spk": "me"
+  },
+  {
+   "w": "get",
+   "s": 613.86,
+   "e": 613.98,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 613.98,
+   "e": 614.14,
+   "spk": "me"
+  },
+  {
+   "w": "throwing",
+   "s": 614.14,
+   "e": 614.32,
+   "spk": "me"
+  },
+  {
+   "w": "clip",
+   "s": 614.76,
+   "e": 615.06,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 615.06,
+   "e": 615.68,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   602.0,
+   605.2,
+   "calm"
+  ],
+  [
+   605.2,
+   609.5,
+   "shocked"
+  ],
+  [
+   609.5,
+   612.5,
+   "sad"
+  ],
+  [
+   612.5,
+   616.2,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-11_throwing_knife_clip_that",
+ "caption": "Throwing knife kill, then clip that. #callofduty #mw3 #mrhype420 #codclips #gaming"
+}
