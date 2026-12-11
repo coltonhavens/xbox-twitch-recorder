@@ -448,3 +448,12 @@ Viewer must feel like they're in the match. NO narration/explaining. Per game:
 - HOUSE EDITING FRAMEWORK for ALL CoD/Warzone edits (clips, montages, full games): see skills cod-full-game-hype-edit + hype-sniper-videos and the FULL GAME HYPE EDIT section. Colton: "they are just so much better."
 - NO RECYCLING: no second-chance reposts, no re-cuts of posted clips, no old TikToks (the "N-day-XXk" weekly repeats). Old videos aren't getting views. Every post is a new moment.
 - ACCOUNT FIREWALL: gaming accounts (TikTok @mrhype4208, Instagram @mrhype_420, YouTube MRHYPE 420) get ONLY Call of Duty content. Business / podcast / coaching posts must never include them. Any poster that "posts to all connected accounts" must exclude these three IDs: 6afa6587056a1e58e0327c12_..., 6b19e1a86c4e0bea266cb980_..., 6b19da1a52c3a19e51e0d182_... (a business podcast clip went to @mrhype_420 on Dec 10 because a poster targeted every connected account).
+
+## DAILY GAMING EDIT Dec 11 (VOD 2955678543, Game 1 Domination on Ministry, WON 200-187)
+- Built: Full Game Hype Edit "collateral finish" (gamehype/dec11_ministry/: build.py, post.py, compose.py). Finish = collateral double at G 381.03 (Hollow Boomajj + Surface Hoar), Colton on mic: "double kill" 382.24, "Collat" 384.9; hook line "Let's go get a quad feed" 51.4.
+- rawfetch.py needs a number for the end (use 99999), not END.
+- Hugging Face can 429 the faster-whisper model download: wait ~20 s and retry.
+- Feed tracker: the gamertag template from another stream missed most kills on this one (beige walls pass the old hue 15-35 mask; his name pixels are hue 8-28). Faster path that worked: shot onsets from the game audio (10 ms RMS jump > 6 dB) + one frame at shot+0.6 s to read the XP pop-up/medal, plus 0.25 s feed strips around multi-kills. Shot times go straight on the beat (no -0.35 shift).
+- Red-screen death detection gave 0 on this stream (hit screen is dark, not red). Find deaths by eye on 0.2 s strips.
+- Colton's reaction lines inside the game mix were ~10 dB under the drop: cut them from G as their own compressed soundbites (r_*.wav) and duck game to 0.12 under them.
+- compose.py is the missing last stage (concat, depthcap, cartoon, mix, 8M-capped 16:9 + vertical); both finals ~40 MB.

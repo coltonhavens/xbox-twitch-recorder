@@ -1,0 +1,192 @@
+[
+ {
+  "f": "tz.mp4",
+  "t": 0.0,
+  "d": 2.567,
+  "tag": "TEASE",
+  "src": null,
+  "marks": [
+   [
+    0.0,
+    "IMPACT"
+   ],
+   [
+    0.35,
+    "BITE:HOOK0"
+   ]
+  ]
+ },
+ {
+  "f": "o.mp4",
+  "t": 2.571,
+  "d": 2.567,
+  "tag": "VICTORY banner",
+  "src": null,
+  "marks": [
+   [
+    2.571,
+    "IMPACT"
+   ]
+  ]
+ },
+ {
+  "f": "d1.mp4",
+  "t": 5.143,
+  "d": 4.733,
+  "tag": "d1",
+  "src": 447.2442857142857,
+  "marks": [
+   [
+    6.429,
+    "KILL:ONE"
+   ],
+   [
+    8.889,
+    "KILL:HEADSHOT!"
+   ]
+  ]
+ },
+ {
+  "f": "d2.mp4",
+  "t": 9.857,
+  "d": 3.833,
+  "tag": "d2",
+  "src": 544.5342857142857,
+  "marks": [
+   [
+    11.143,
+    "KILL:ONE"
+   ],
+   [
+    12.473,
+    "KILL:QUICK SCOPE!"
+   ]
+  ]
+ },
+ {
+  "f": "s1.mp4",
+  "t": 13.714,
+  "d": 2.167,
+  "tag": "s1",
+  "src": 70.9342857142857,
+  "marks": [
+   [
+    15.0,
+    "KILL:ONE SHOT"
+   ]
+  ]
+ },
+ {
+  "f": "k2.mp4",
+  "t": 15.857,
+  "d": 5.133,
+  "tag": "k2",
+  "src": 140.25428571428571,
+  "marks": [
+   [
+    17.143,
+    "KILL:ONE"
+   ],
+   [
+    18.763,
+    "KILL:KINGSLAYER!"
+   ],
+   [
+    20.603,
+    "DEATH"
+   ]
+  ]
+ },
+ {
+  "f": "s2.mp4",
+  "t": 21.0,
+  "d": 2.133,
+  "tag": "s2",
+  "src": 243.79428571428573,
+  "marks": [
+   [
+    22.286,
+    "KILL:GOT HIM"
+   ]
+  ]
+ },
+ {
+  "f": "s3.mp4",
+  "t": 23.143,
+  "d": 2.167,
+  "tag": "s3",
+  "src": 318.3442857142857,
+  "marks": [
+   [
+    24.429,
+    "KILL:HEADSHOT"
+   ]
+  ]
+ },
+ {
+  "f": "sc.mp4",
+  "t": 25.286,
+  "d": 2.133,
+  "tag": "STAKES score",
+  "src": null,
+  "marks": [
+   [
+    25.786,
+    "IMPACT"
+   ]
+  ]
+ },
+ {
+  "f": "t1.mp4",
+  "t": 27.429,
+  "d": 4.7,
+  "tag": "finish walk-in",
+  "src": 376.03,
+  "marks": []
+ },
+ {
+  "f": "t2a.mp4",
+  "t": 32.143,
+  "d": 0.867,
+  "tag": "slow-mo into lock",
+  "src": null,
+  "marks": []
+ },
+ {
+  "f": "fz.mp4",
+  "t": 33.0,
+  "d": 1.7,
+  "tag": "FREEZE lock-on",
+  "src": null,
+  "marks": []
+ },
+ {
+  "f": "t2.mp4",
+  "t": 34.714,
+  "d": 2.167,
+  "tag": "slow-mo COLLAT",
+  "src": null,
+  "marks": [
+   [
+    34.744,
+    "BIG:COLLAT"
+   ]
+  ]
+ },
+ {
+  "f": "t3.mp4",
+  "t": 36.857,
+  "d": 3.833,
+  "tag": "tail with real reaction",
+  "src": 381.7683333333333,
+  "marks": []
+ },
+ {
+  "f": "a.mp4",
+  "t": 40.714,
+  "d": 5.167,
+  "tag": "MY GAME stats",
+  "src": null,
+  "marks": []
+ }
+]
