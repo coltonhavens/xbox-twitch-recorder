@@ -16,5 +16,13 @@
     "beats_per_kill": 2,
     "end": 43.0,
     "source": "ElevenLabs Music v2.5 via Higgsfield, generated 2026-11-21 for Colton (commercial use)"
+  },
+  "sneaky_1": {
+    "file": "sneaky_1.mp3",
+    "bpm": 100,
+    "end": 44.5,
+    "style": "playful sneaky pizzicato/stealth bed, no drop",
+    "use": "quiet bed under hide/sneak/defuse plays (bed_vol ~0.3), game sounds on top",
+    "source": "ElevenLabs Music v2.5 via Higgsfield, generated 2026-12-12 for Colton (commercial use)"
   }
 }

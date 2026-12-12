@@ -8,8 +8,11 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 CL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONT = CL + "/fonts/Inter-ExtraBold.otf"; KIT = CL + "/kit/k2.png"; MUS = CL + "/music/N2_dubstep_140bpm.mp3"
 CARD = 2.5
-def run(a): subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", *a], check=True)
-def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
+import shutil
+FFMPEG = shutil.which("ffmpeg") or os.path.expanduser("~/bin/ffmpeg")
+FFPROBE = shutil.which("ffprobe") or os.path.expanduser("~/bin/ffprobe")
+def run(a): subprocess.run([FFMPEG, "-nostdin", "-v", "error", "-y", *a], check=True)
+def dur(f): return float(subprocess.run([FFPROBE, "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 
 def card_png(last, W, H, out):
     bg = Image.open(last).convert("RGB").resize((W, H)).filter(ImageFilter.GaussianBlur(18))
@@ -34,7 +37,7 @@ def card_png(last, W, H, out):
     bg.paste(k, ((W - cs) // 2, cy), k)
     bg.save(out)
 
-def do(src, vertical):
+def do(src, vertical, add_tag=True):
     W, H = (1080, 1920) if vertical else (1920, 1080)
     base = os.path.splitext(src)[0]; D = dur(src)
     last = base + "_last.png"; card = base + "_card.png"
@@ -44,6 +47,7 @@ def do(src, vertical):
     else:
         tag = (f"drawbox=x=1500:y=1052:w=380:h=28:color=black@0.55:t=fill,"
                f"drawtext=fontfile={FONT}:text='PLAY WITH ME\\: MRHYPE420.COM':x=1690-tw/2:y=1055:fontsize=21:fontcolor=white")
+    if not add_tag: tag = "null"   # caller already drew the tag line in its own layout (render_clip.py)
     n = round(CARD * 30)
     fc = (f"[0:v]{tag},fps=30,format=yuv420p[m];"
           f"[1:v]loop=loop={n}:size=1:start=0,fps=30,trim=end_frame={n},zoompan=z='1+0.04*on/{n}':d=1:s={W}x{H}:fps=30,"

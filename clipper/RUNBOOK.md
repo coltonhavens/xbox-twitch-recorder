@@ -467,3 +467,6 @@ It writes final_16x9_cta.mp4 and final_vertical_cta.mp4. Those are the files to 
 - A 2.5 s end card plays AFTER the video (never cuts the last reaction): WANT TO PLAY WITH ME? /
   MRHYPE420.COM (green) / rasta stripe / GET MY GAMERTAG / laughing cartoon (kit k2).
 - Both outputs must stay under 90 MB (the script checks).
+- Nightly clips (render-clips workflow -> render_plan.py -> render_clip.py) get it automatically: render_clip.py
+  draws the tag line under the game and appends the same card via `cta.do(out, True, add_tag=False)`.
+- New track: music/sneaky_1.mp3 (playful sneaky bed, no drop) for hide/sneak/defuse plays; keep it quiet so game sounds lead.

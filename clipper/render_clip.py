@@ -65,6 +65,7 @@ for i in range(NF):
 title_font = ImageFont.truetype(os.path.join(HERE, "fonts", "Inter-ExtraBold.otf"), 58)
 cap_font = ImageFont.truetype(os.path.join(HERE, "fonts", "Poppins-Bold.ttf"), 92)
 name_font = ImageFont.truetype(os.path.join(HERE, "fonts", "Inter-ExtraBold.otf"), 34)
+cta_font = ImageFont.truetype(os.path.join(HERE, "fonts", "Inter-ExtraBold.otf"), 40)
 need = {i for pair in MOODS.values() for i in pair}
 faces = {i: Image.open(KIT.format(i)).convert("RGBA").resize((470, 470), Image.LANCZOS) for i in need}
 
@@ -180,8 +181,14 @@ for f in range(n):
     d = ImageDraw.Draw(layer)
     d.text((W - 245 - d.textlength("MrHype420", font=name_font) / 2, GAME_Y + 1080 + 105), "MrHype420",
            font=name_font, fill=(57, 255, 20, 255), stroke_width=5, stroke_fill=(0, 0, 0, 255))
+    cta_t = "PLAY WITH ME: MRHYPE420.COM"   # standing rule Dec 12 2026: every gaming video points to mrhype420.com
+    d.text(((W - d.textlength(cta_t, font=cta_font)) / 2, GAME_Y + 1080 + 185), cta_t, font=cta_font,
+           fill=(255, 255, 255, 255), stroke_width=5, stroke_fill=(0, 0, 0, 255))
     draw_caption(layer, START + f / FPS)
     draw_memes(layer, START + f / FPS)
     ff.stdin.write(layer.tobytes())
 ff.stdin.close(); ff.wait()
-print("done", n, "frames ->", OUT)
+# mrhype420.com end card (2.5 s, appended after the clip; same card as every other gaming edit)
+sys.path.insert(0, os.path.join(HERE, "gamehype")); import cta
+os.replace(cta.do(OUT, True, add_tag=False), OUT)
+print("done", n, "frames + mrhype420.com card ->", OUT)
