@@ -470,3 +470,19 @@ It writes final_16x9_cta.mp4 and final_vertical_cta.mp4. Those are the files to 
 - Nightly clips (render-clips workflow -> render_plan.py -> render_clip.py) get it automatically: render_clip.py
   draws the tag line under the game and appends the same card via `cta.do(out, True, add_tag=False)`.
 - New track: music/sneaky_1.mp3 (playful sneaky bed, no drop) for hide/sneak/defuse plays; keep it quiet so game sounds lead.
+
+
+## SOUNDBITE VAULT (Colton, Dec 12 2026)
+Every line other players say (teammates, enemies, lobby) gets saved so any line can go on any clip
+(Colton: a line does NOT have to match the clip it came from; it's fine if it sounds like it's about that kill).
+Speaker = the in-game voice-chat tag (speaker icon + gamertag, found anywhere on the right of the screen with
+vault/tpl.png template + tesseract). MrHype4202325 shows up there too when Colton talks, so that tag = Colton.
+The resemblyzer voice score is NOT reliable (no clean split); use the on-screen tag.
+Pipeline per stream (run ONE heavy step at a time: 8 GB memory limit, whisper on a 2 h file OOMs):
+  python3 vault/trc.py a_VOD.wav trn_VOD.jsonl        # chunked base.en, quiet voices boosted
+  python3 vault/classify.py VOD trn_VOD.jsonl          # lines + mood tags
+  python3 vault/speaker2.py VOD v_VOD.ts               # gamertag per line from the screen
+  python3 vault/canon.py; python3 vault/build_vault.py; python3 vault/retext.py   # clean tags, cut mp3s, small.en text
+(paths inside the scripts point at /tmp/vault; adjust if you move them). Vault lives on Colton's Mac in
+"Colton Havens Content Bot/MrHype420 Soundbite Vault" (vault.csv + clips/). Note: the Shotgun Night line
+"Get the f*ck outta here" (VOD 2956101972 ~1182 s) was said by Butch coolidge, not Colton.
