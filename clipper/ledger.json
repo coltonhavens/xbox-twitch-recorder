@@ -98,7 +98,7 @@
      "triple_clip_that"
     ]
    ],
-   "note": "Nov 16 stream; nightly run. Skipped 2096-2132 (sarcastic 'I'm so good' after a 12th place — an 'I suck' clip, no meme sounds yet) and 6150-6195 (single down)."
+   "note": "Nov 16 stream; nightly run. Skipped 2096-2132 (sarcastic 'I'm so good' after a 12th place \u2014 an 'I suck' clip, no meme sounds yet) and 6150-6195 (single down)."
   },
   "2930581958": {
    "transcribed": true,
@@ -180,7 +180,7 @@
      "bot_pistol_rant"
     ]
    ],
-   "note": "Nov 17-18 stream (2h8m); nightly run 2026-11-18. Unused for later: 44-152 bot-lobby downs (many); 1651-1678 only a double (KAPALOT banner twice, MOTIONWARRIOR12) then dies, no real voice lines — checked 2026-11-20; 1743-1753 double; 2090-2126 downs; 2940-2981 triple over 40s; 3243-3271 3-4 downs in 28s; 4896-4922 downs; 2002-2033 'bot killed me with a pistol' rant (I-suck clip, skipped). No longshots/knives found (medal_scan)."
+   "note": "Nov 17-18 stream (2h8m); nightly run 2026-11-18. Unused for later: 44-152 bot-lobby downs (many); 1651-1678 only a double (KAPALOT banner twice, MOTIONWARRIOR12) then dies, no real voice lines \u2014 checked 2026-11-20; 1743-1753 double; 2090-2126 downs; 2940-2981 triple over 40s; 3243-3271 3-4 downs in 28s; 4896-4922 downs; 2002-2033 'bot killed me with a pistol' rant (I-suck clip, skipped). No longshots/knives found (medal_scan)."
   },
   "2931853788": {
    "transcribed": true,
@@ -275,7 +275,7 @@
   "2935586660": {
    "transcribed": true,
    "clipped": [],
-   "note": "Nov 20 stream (64m): MW3 Search & Destroy, no Warzone kill banner; audio goes silent after ~1150s. Checked 115-180 'did you see my 360 bro' — on-screen moment unclear (killcam not clearly his), ends with him dying; skipped."
+   "note": "Nov 20 stream (64m): MW3 Search & Destroy, no Warzone kill banner; audio goes silent after ~1150s. Checked 115-180 'did you see my 360 bro' \u2014 on-screen moment unclear (killcam not clearly his), ends with him dying; skipped."
   },
   "2935372195": {
    "transcribed": true,
@@ -562,7 +562,7 @@
      "hit_him_with_one_bullet"
     ]
    ],
-   "note": "Nov 24-25 night stream (3h52m) Warzone Resurgence with randoms Drewjackson70 / unknown96db / packers6912 (later Panda, Richard). Nightly run 2026-11-25. TIMING: Twitch muted fragments 6486-6666 (18 x 10s); the Audio_Only fetch decoded them to nothing, so transcripts/2939971395.json was shifted +180s for every line at/after wav 6486 (cross-correlated video vs wav: offset exactly 180s). The VAD base.en timestamps also drift late in the stream (water-tower line was ~180s later still at ~12620) — always confirm with a medium.en window. 20-kill VICTORY game ends ~1603 (his personal best). Banner downs: 1011, 1047, 1066, 1080, 1115, 1239, 1304, 1310, 1383.4 GETEMJEL (clipped), 1406, 1439, 1449, 1480, 1487, 1543, 1558, 2075, 2092, 2198, 2304, 2507, 3450, 4114, 4471, 4538, 5184, 5930, 5952, 5964, 5984, 6012, 6909, 6942, 7061, 7221, 7590, 7725, 7883, 7908, 7971/7974 (double), 8203, 8260, 8523, 8594, 8835, 9114, 9138, 9180, 9782, 9816, 10574, 10826, 10852, 11062, 11085, 11461, 11848, 11948, 12013, 12054, 12191, 12207 ('DOUBLED'?), 12588, 12641.5+12647.1 (double, clipped), 12899, 12929, 13454, 13556. headshot_scan not finished on this VOD (too slow on this box) — scan these for the headshot pool next run. Unused talk (wav times, add 180 after 6486 and check): 199 'getting groceries for your grandma?' roast; 1141-1165 grenade through the window 'he says I'm clear'; 2514-2554 'how do you go from 20 kills to 5, where's my consistency'; 3183 'didn't get a single kill that game'; 7364-7380 'did you see the little juke I did'; 9765-9990 talk about the AI clipper/TikTok (non-gaming); 10917 'clip it, the last two minutes'. 2026-11-26: checked 1120-1172 grenade-through-window (he dies, teammate story; skipped); 11040-11105 VICTORY + 'clip it the last two minutes' (he's downed at ~11067 and a teammate seems to finish the win; who got the last kills unclear, skipped for now); 5980-5987 'Hey Ninja Turtle, what's up? Where's April?' roast after a down ~5984 (medium.en confirms the line; couldn't confirm the turtle skin on a frame, good candidate if checked closer). 2026-11-27: medium.en confirmed 12196-12211 'You like that? Do you like that, Splinter?... you kinda missed, dumbass... forgot I had a grenade instead of a throwing knife' (sniper fight, then he dies and squad is wiped; unused, messy). 10588 'why make it so weak, why can't I just drop somebody' rant unchecked. headshot_scan partial (2075-9816): Mosin downs at 4471, 5930 (popup ~LONGSHOT/one-shot?), 5952, 7908, 8203, 8523 - none confirmed by mag test, none have a sound bite; rest of the stream is mostly the WZ.55 Striga (AR). 2026-11-28: 12994-13001 'you like that green laser' is while SPECTATING (not his fight, skipped); 8260-8280 'finish them both' team callouts (skipped); 7175-7205 nothing usable. 2026-11-29: checked 7185-7235 bounty/'that's embarrassing' (he's hunted, downs one, dies; too confusing for a stranger, skipped); 7860-7990 roof callouts then revive (skipped); 12890-12965 no talk; 11995-12025 downed/pick me up; 7590-7630 team callouts; 8885-8960 'started shooting you instead' while dying (messy); 985-1022 'Sit down' at 1011 down (weak visuals, unused). Medium.en: 5926.5 shot/5927 down BOBSUXD 'That's right you sit down'; 4348-4357 'take your time but also hurry'; 2829-2836 'hit him with at least one bullet'. Downs: 1304.5 RYOMEN SUKUNA, 1311.0 BIGGUNOPS74 (exact)."
+   "note": "Nov 24-25 night stream (3h52m) Warzone Resurgence with randoms Drewjackson70 / unknown96db / packers6912 (later Panda, Richard). Nightly run 2026-11-25. TIMING: Twitch muted fragments 6486-6666 (18 x 10s); the Audio_Only fetch decoded them to nothing, so transcripts/2939971395.json was shifted +180s for every line at/after wav 6486 (cross-correlated video vs wav: offset exactly 180s). The VAD base.en timestamps also drift late in the stream (water-tower line was ~180s later still at ~12620) \u2014 always confirm with a medium.en window. 20-kill VICTORY game ends ~1603 (his personal best). Banner downs: 1011, 1047, 1066, 1080, 1115, 1239, 1304, 1310, 1383.4 GETEMJEL (clipped), 1406, 1439, 1449, 1480, 1487, 1543, 1558, 2075, 2092, 2198, 2304, 2507, 3450, 4114, 4471, 4538, 5184, 5930, 5952, 5964, 5984, 6012, 6909, 6942, 7061, 7221, 7590, 7725, 7883, 7908, 7971/7974 (double), 8203, 8260, 8523, 8594, 8835, 9114, 9138, 9180, 9782, 9816, 10574, 10826, 10852, 11062, 11085, 11461, 11848, 11948, 12013, 12054, 12191, 12207 ('DOUBLED'?), 12588, 12641.5+12647.1 (double, clipped), 12899, 12929, 13454, 13556. headshot_scan not finished on this VOD (too slow on this box) \u2014 scan these for the headshot pool next run. Unused talk (wav times, add 180 after 6486 and check): 199 'getting groceries for your grandma?' roast; 1141-1165 grenade through the window 'he says I'm clear'; 2514-2554 'how do you go from 20 kills to 5, where's my consistency'; 3183 'didn't get a single kill that game'; 7364-7380 'did you see the little juke I did'; 9765-9990 talk about the AI clipper/TikTok (non-gaming); 10917 'clip it, the last two minutes'. 2026-11-26: checked 1120-1172 grenade-through-window (he dies, teammate story; skipped); 11040-11105 VICTORY + 'clip it the last two minutes' (he's downed at ~11067 and a teammate seems to finish the win; who got the last kills unclear, skipped for now); 5980-5987 'Hey Ninja Turtle, what's up? Where's April?' roast after a down ~5984 (medium.en confirms the line; couldn't confirm the turtle skin on a frame, good candidate if checked closer). 2026-11-27: medium.en confirmed 12196-12211 'You like that? Do you like that, Splinter?... you kinda missed, dumbass... forgot I had a grenade instead of a throwing knife' (sniper fight, then he dies and squad is wiped; unused, messy). 10588 'why make it so weak, why can't I just drop somebody' rant unchecked. headshot_scan partial (2075-9816): Mosin downs at 4471, 5930 (popup ~LONGSHOT/one-shot?), 5952, 7908, 8203, 8523 - none confirmed by mag test, none have a sound bite; rest of the stream is mostly the WZ.55 Striga (AR). 2026-11-28: 12994-13001 'you like that green laser' is while SPECTATING (not his fight, skipped); 8260-8280 'finish them both' team callouts (skipped); 7175-7205 nothing usable. 2026-11-29: checked 7185-7235 bounty/'that's embarrassing' (he's hunted, downs one, dies; too confusing for a stranger, skipped); 7860-7990 roof callouts then revive (skipped); 12890-12965 no talk; 11995-12025 downed/pick me up; 7590-7630 team callouts; 8885-8960 'started shooting you instead' while dying (messy); 985-1022 'Sit down' at 1011 down (weak visuals, unused). Medium.en: 5926.5 shot/5927 down BOBSUXD 'That's right you sit down'; 4348-4357 'take your time but also hurry'; 2829-2836 'hit him with at least one bullet'. Downs: 1304.5 RYOMEN SUKUNA, 1311.0 BIGGUNOPS74 (exact)."
   },
   "2944595531": {
    "transcribed": true,
@@ -779,6 +779,59 @@
     ]
    ],
    "note": "Dec 10 morning stream (112m). Warzone Resurgence (snowball event). 720p 3.03/2.64/3.01 Mbps. Used by the daily hype edit (gamehype/done.json, snowball edit: ~2563-2731 and ~4189-4275, don't reuse). Transcribed (base.en) 2026-12-11. Clipped 2045.8-2063.4: ENEMY DOWNED WEHEATIVAND 2047.5 (ONE SHOT ONE KILL + LONGSHOT + HEADSHOT ELIMINATION), parachuter BIGEDGE downed 2055.5, 'nice, nice shot' 2058.5 (his speaker icon lit). Checked/skipped: 3160-3215 'got his ass with the snowball' 3170.8 but the feed credits teammate HAVENS07 for Headtap716 (not his kill), then 2nd place (15 kills) + 'trying to make all my kills that game snowball' 3204 (unused, could be a talk clip over the 2nd place screen); 895-1015 messy (terrible shots, broke legs, dies, '360' while spectating); 1652-1722 sniping talk 'watch those easy shots... terrible shots... snipes a little off... there we go' (downs not confirmed yet, candidate); 1738-1800 'good shots good shots' 1765, 'I just got smacked' 1787; 1100-1195 'that was a good kill there... finished him' 1182-1192 (kill not verified yet; earlier part is talk to a teammate); 2733-2770 'watch this, take that' (snowball, next to the hype edit window, skipped)."
+  },
+  "2956388876": {
+   "transcribed": true,
+   "clipped": [],
+   "note": "Dec 11/12 stream (101m). MW3 multiplayer (Domination, then Search & Destroy), party chat on stream. 720p 2.70/2.79/2.96 Mbps on 25/50/75% pieces; frames clean. Transcribed (base.en, VAD) 2026-12-12: only 62 lines. Checked/skipped: 4595-4665 'say it again... slam' is him spectating after dying (teammate clutch), 1300-1350 'I'm friendly I promise' is over spectating + round loss (small.en/medium heard nothing clear). A no-VAD full pass was OOM-killed in the cloud run; redo it before giving up on this stream."
+  },
+  "2956337061": {
+   "transcribed": true,
+   "clipped": [
+    [
+     4825.0,
+     4846.2,
+     "stopped_listening_did_it_myself"
+    ]
+   ],
+   "note": "Dec 11/12 stream (93m). MW3 multiplayer, mostly Search & Destroy, party chat (several voices, lots of crude banter). 720p 2.72/3.03/2.79 Mbps. Transcribed (base.en) 2026-12-12. Clipped 4825-4846.2: 'I feel like you guys aren't listening anymore' 4826-4829.8, his kills (feed) 4832.7, 4836.8, 4840.2, 4843.3 (DOUBLE KILL medal 4843.75, 4th kill during a stun, not visible), 'GG's' chant; he then loses the 1v1 and the match (DEFEAT 4-6 at 4863). Checked/skipped: 2315-2405 throwing-knife kill 2338.9 (feed knife icon -> [T#]Uphill_OnBetter) but base.en's 'make sure you clip that throwing knife' could not be confirmed by medium/small (nothing there); 3875-3940 'quickest round' + 'get out of your mom's basement' over round-win screens (teammates' round); 4025-4060 'you had five kills, I'm your daddy' over DEFEAT/menus (unclear who speaks); 330-405 S&D sniper double ~380.3/~384 but only party jokes on mic (dark joke about mom), no reaction; 3655-3690 bomb plant + round win, mic line is insults; 5090-5125 spectating."
+  },
+  "2956280074": {
+   "transcribed": true,
+   "clipped": [],
+   "note": "Dec 11 stream (32m). Warzone Casual Resurgence + non-gaming talk (editing/business). 720p 2.18/2.14/2.98 Mbps (low). Transcribed 2026-12-12: nothing gameplay-related with his voice."
+  },
+  "2955990978": {
+   "transcribed": true,
+   "clipped": [
+    [
+     3498.0,
+     3531.2,
+     "didnt_need_to_reload"
+    ],
+    [
+     4300.0,
+     4325.0,
+     "called_my_own_best_play"
+    ]
+   ],
+   "note": "Dec 11 stream (2h11m). MW3 multiplayer (Domination on the ship map, later S&D). Used by the daily hype edits (dec11_shotgun / dec11_sniper_shotgun: 3418-3430, 3948-3999, 4158-4178, 4239-4249, 4781-4792, 4883-4899, 5297-5390, 5847-5857; don't reuse). Long stretch 1350-3000 is a business call (not gaming). Transcribed (base.en) 2026-12-12. Clipped: 3498-3531.2 kills 3499.3/3506.3/3516.3 (BLOODTHIRSTY)/3519.8, dies ~3524.5, 'I didn't need to reload' 3526.9-3530.8; 4300-4325 'close game... I think I got best play though, come on best play' 4308.9-4315.8, VICTORY 200-155 at 4306, 'Yeah let's go' 4317.4-4319.2, BEST PLAY banner 4321.5 (replay after it = the 4158-4178 triple, used). Other candidates (not checked yet): 898 '360 shot' (medium: 'hit marker hit marker', skip), 3588 flashlight rant ('I can't even breathe' only on medium), 4895-4899 'I needed one more kill for a UAV' (next to used 4883-4899), 5044-5068 'I call bullshit', 5912-5927 'no way you got best play', 7059-7071 'ain't no way he got tapped with a shotgun' (killcam of a teammate, skip)."
+  },
+  "2956101972": {
+   "transcribed": true,
+   "clipped": [],
+   "note": "Dec 11 stream (57m). S&D with party chat (mostly other voices). Used by the daily hype edit (1166-1188, 1647-1657, 1772-1782, 2788-2826). Transcribed 2026-12-12; not mined yet."
+  },
+  "2955678543": {
+   "transcribed": true,
+   "clipped": [
+    [
+     1185.5,
+     1199.2,
+     "bouncing_betties"
+    ]
+   ],
+   "note": "Dec 11 stream (33m). Game 1 (0-592) used by the daily hype edit (dec11_ministry). Transcribed 2026-12-12. Clipped 1185.5-1199.2: sniper kill ~1186, blown up ~1192, 'F*cking bouncing betties are kicking my ass this game, dude' 1194.1-1198.6. Also 1092 another death with an explosion (possibly a Betty) and 'I've never been in that room before' 1084."
   }
  },
  "headshots": {

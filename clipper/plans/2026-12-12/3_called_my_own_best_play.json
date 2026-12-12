@@ -1,0 +1,260 @@
+{
+ "vod": "2955990978",
+ "start": 4300.0,
+ "end": 4325.0,
+ "title": "Called my own\nBEST PLAY",
+ "meaning": "End of a close Domination win (VICTORY 200-155 at ~4306): he says 'close game everybody... I think I got best play though, come on best play', the Best Play intro starts with his operator, he yells 'Yeah, let's go!' and the BEST PLAY banner shows his name (4321.5). Ends before the replay (that triple was used in the Dec 11 shotgun edit).",
+ "type": "gameplay",
+ "fix": {
+  "motherfucker,": "m*therf*cker,"
+ },
+ "words": [
+  {
+   "w": "Not",
+   "s": 4300.66,
+   "e": 4301.18,
+   "spk": "me"
+  },
+  {
+   "w": "for",
+   "s": 4301.18,
+   "e": 4301.7,
+   "spk": "me"
+  },
+  {
+   "w": "long",
+   "s": 4301.7,
+   "e": 4301.94,
+   "spk": "me"
+  },
+  {
+   "w": "motherfucker,",
+   "s": 4301.94,
+   "e": 4302.48,
+   "spk": "me"
+  },
+  {
+   "w": "where",
+   "s": 4302.48,
+   "e": 4302.68,
+   "spk": "me"
+  },
+  {
+   "w": "are",
+   "s": 4302.68,
+   "e": 4302.8,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 4302.8,
+   "e": 4302.9,
+   "spk": "me"
+  },
+  {
+   "w": "at?",
+   "s": 4302.9,
+   "e": 4303.24,
+   "spk": "me"
+  },
+  {
+   "w": "VICTORY",
+   "s": 4306.0,
+   "e": 4306.5,
+   "spk": "callout"
+  },
+  {
+   "w": "Got",
+   "s": 4306.58,
+   "e": 4307.1,
+   "spk": "me"
+  },
+  {
+   "w": "it",
+   "s": 4307.1,
+   "e": 4307.5,
+   "spk": "me"
+  },
+  {
+   "w": "That",
+   "s": 4308.9,
+   "e": 4309.42,
+   "spk": "me"
+  },
+  {
+   "w": "was",
+   "s": 4309.42,
+   "e": 4309.52,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 4309.52,
+   "e": 4309.66,
+   "spk": "me"
+  },
+  {
+   "w": "close",
+   "s": 4309.66,
+   "e": 4309.84,
+   "spk": "me"
+  },
+  {
+   "w": "game",
+   "s": 4309.84,
+   "e": 4310.12,
+   "spk": "me"
+  },
+  {
+   "w": "close",
+   "s": 4310.12,
+   "e": 4310.36,
+   "spk": "me"
+  },
+  {
+   "w": "game",
+   "s": 4310.36,
+   "e": 4310.62,
+   "spk": "me"
+  },
+  {
+   "w": "everybody",
+   "s": 4310.62,
+   "e": 4311.0,
+   "spk": "me"
+  },
+  {
+   "w": "close",
+   "s": 4311.0,
+   "e": 4311.28,
+   "spk": "me"
+  },
+  {
+   "w": "game.",
+   "s": 4311.28,
+   "e": 4311.66,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 4312.94,
+   "e": 4313.46,
+   "spk": "me"
+  },
+  {
+   "w": "think",
+   "s": 4313.46,
+   "e": 4313.56,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 4313.56,
+   "e": 4313.68,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 4313.68,
+   "e": 4313.8,
+   "spk": "me"
+  },
+  {
+   "w": "best",
+   "s": 4313.8,
+   "e": 4314.0,
+   "spk": "me"
+  },
+  {
+   "w": "play",
+   "s": 4314.0,
+   "e": 4314.24,
+   "spk": "me"
+  },
+  {
+   "w": "though.",
+   "s": 4314.24,
+   "e": 4314.44,
+   "spk": "me"
+  },
+  {
+   "w": "Come",
+   "s": 4314.44,
+   "e": 4314.62,
+   "spk": "me"
+  },
+  {
+   "w": "on.",
+   "s": 4314.62,
+   "e": 4314.8,
+   "spk": "me"
+  },
+  {
+   "w": "Come",
+   "s": 4314.8,
+   "e": 4314.9,
+   "spk": "me"
+  },
+  {
+   "w": "on",
+   "s": 4314.9,
+   "e": 4315.22,
+   "spk": "me"
+  },
+  {
+   "w": "best",
+   "s": 4315.22,
+   "e": 4315.38,
+   "spk": "me"
+  },
+  {
+   "w": "play",
+   "s": 4315.38,
+   "e": 4315.8,
+   "spk": "me"
+  },
+  {
+   "w": "Yeah,",
+   "s": 4317.4,
+   "e": 4318.02,
+   "spk": "me"
+  },
+  {
+   "w": "let's",
+   "s": 4318.22,
+   "e": 4318.44,
+   "spk": "me"
+  },
+  {
+   "w": "go!",
+   "s": 4318.44,
+   "e": 4319.16,
+   "spk": "me"
+  },
+  {
+   "w": "BEST PLAY!",
+   "s": 4321.6,
+   "e": 4322.6,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   4300.0,
+   4306.0,
+   "rage"
+  ],
+  [
+   4306.0,
+   4316.0,
+   "calm"
+  ],
+  [
+   4316.0,
+   4325.0,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-12_called_my_own_best_play",
+ "caption": "Called my own best play. #callofduty #mw3 #mrhype420 #codclips #gaming"
+}

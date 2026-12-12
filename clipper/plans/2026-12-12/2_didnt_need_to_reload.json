@@ -1,0 +1,121 @@
+{
+ "vod": "2955990978",
+ "start": 3498.0,
+ "end": 3531.2,
+ "title": "On a killstreak...\nthen I RELOADED",
+ "setup": "Domination, on a killstreak...",
+ "meaning": "Domination on the ship: four kills in one life from one corner (feed 3499.3, 3506.3, 3516.3 with the BLOODTHIRSTY medal, 3519.8), then he dies at ~3524.5 and says 'I didn't need to reload, I didn't need to reload, dude.'",
+ "type": "gameplay",
+ "fix": {},
+ "words": [
+  {
+   "w": "SNIPED!",
+   "s": 3498.95,
+   "e": 3499.6,
+   "spk": "callout"
+  },
+  {
+   "w": "DOWN!",
+   "s": 3505.95,
+   "e": 3506.6,
+   "spk": "callout"
+  },
+  {
+   "w": "BLOODTHIRSTY!",
+   "s": 3515.95,
+   "e": 3517.0,
+   "spk": "callout"
+  },
+  {
+   "w": "DOWN!",
+   "s": 3519.45,
+   "e": 3520.1,
+   "spk": "callout"
+  },
+  {
+   "w": "I",
+   "s": 3526.94,
+   "e": 3527.58,
+   "spk": "me"
+  },
+  {
+   "w": "didn't",
+   "s": 3527.58,
+   "e": 3528.22,
+   "spk": "me"
+  },
+  {
+   "w": "need",
+   "s": 3528.22,
+   "e": 3528.32,
+   "spk": "me"
+  },
+  {
+   "w": "to",
+   "s": 3528.32,
+   "e": 3528.42,
+   "spk": "me"
+  },
+  {
+   "w": "reload,",
+   "s": 3528.42,
+   "e": 3528.74,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 3528.96,
+   "e": 3528.96,
+   "spk": "me"
+  },
+  {
+   "w": "didn't",
+   "s": 3528.96,
+   "e": 3529.18,
+   "spk": "me"
+  },
+  {
+   "w": "need",
+   "s": 3529.18,
+   "e": 3529.34,
+   "spk": "me"
+  },
+  {
+   "w": "to",
+   "s": 3529.34,
+   "e": 3529.5,
+   "spk": "me"
+  },
+  {
+   "w": "reload,",
+   "s": 3529.5,
+   "e": 3530.0,
+   "spk": "me"
+  },
+  {
+   "w": "dude.",
+   "s": 3530.38,
+   "e": 3530.84,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   3498.0,
+   3516.0,
+   "calm"
+  ],
+  [
+   3516.0,
+   3524.3,
+   "shocked"
+  ],
+  [
+   3524.3,
+   3531.2,
+   "rage"
+  ]
+ ],
+ "name": "2026-12-12_didnt_need_to_reload",
+ "caption": "I didn't need to reload. I did not need to reload. #callofduty #mw3 #mrhype420 #codclips #gaming"
+}

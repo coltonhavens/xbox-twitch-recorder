@@ -1,0 +1,99 @@
+{
+ "vod": "2955678543",
+ "start": 1185.5,
+ "end": 1199.2,
+ "title": "Bouncing Betties\nare kicking my ass",
+ "setup": "rounds the corner with the sniper...",
+ "meaning": "Multiplayer: right after a sniper kill (~1186) he rounds a corner and gets blown up (~1192), then: 'Bouncing betties are kicking my ass this game, dude.'",
+ "type": "gameplay",
+ "fix": {
+  "Fucking": "F*cking"
+ },
+ "words": [
+  {
+   "w": "BOOM.",
+   "s": 1191.95,
+   "e": 1192.6,
+   "spk": "callout"
+  },
+  {
+   "w": "Fucking",
+   "s": 1194.14,
+   "e": 1195.02,
+   "spk": "me"
+  },
+  {
+   "w": "bouncing",
+   "s": 1195.02,
+   "e": 1195.48,
+   "spk": "me"
+  },
+  {
+   "w": "betties",
+   "s": 1195.48,
+   "e": 1195.94,
+   "spk": "me"
+  },
+  {
+   "w": "are",
+   "s": 1195.94,
+   "e": 1196.12,
+   "spk": "me"
+  },
+  {
+   "w": "kicking",
+   "s": 1196.12,
+   "e": 1196.56,
+   "spk": "me"
+  },
+  {
+   "w": "my",
+   "s": 1196.56,
+   "e": 1196.84,
+   "spk": "me"
+  },
+  {
+   "w": "ass",
+   "s": 1196.84,
+   "e": 1197.24,
+   "spk": "me"
+  },
+  {
+   "w": "this",
+   "s": 1197.24,
+   "e": 1197.48,
+   "spk": "me"
+  },
+  {
+   "w": "game",
+   "s": 1197.48,
+   "e": 1197.88,
+   "spk": "me"
+  },
+  {
+   "w": "dude.",
+   "s": 1197.88,
+   "e": 1198.58,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   1185.5,
+   1191.9,
+   "calm"
+  ],
+  [
+   1191.9,
+   1194.0,
+   "shocked"
+  ],
+  [
+   1194.0,
+   1199.2,
+   "rage"
+  ]
+ ],
+ "name": "2026-12-12_bouncing_betties",
+ "caption": "Bouncing Betties are kicking my ass this game. #callofduty #mw3 #mrhype420 #codclips #gaming"
+}

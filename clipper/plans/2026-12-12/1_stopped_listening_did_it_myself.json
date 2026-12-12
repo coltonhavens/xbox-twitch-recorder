@@ -1,0 +1,196 @@
+{
+ "vod": "2956337061",
+ "start": 4825.0,
+ "end": 4846.2,
+ "title": "\"You guys aren't listening\"\nso I did it MYSELF",
+ "setup": "Search & Destroy, team not listening...",
+ "meaning": "Search & Destroy: he tells his team they're not listening anymore, then snipes three from the window (kill-feed 4832.7, 4836.8, 4840.2, chanting GG's) and gets a 4th through a stun for a DOUBLE KILL medal (4843.3), all in one life.",
+ "type": "gameplay",
+ "fix": {
+  "shit!": "sh*t!"
+ },
+ "words": [
+  {
+   "w": "I",
+   "s": 4826.32,
+   "e": 4826.88,
+   "spk": "me"
+  },
+  {
+   "w": "feel",
+   "s": 4826.88,
+   "e": 4827.06,
+   "spk": "me"
+  },
+  {
+   "w": "like",
+   "s": 4826.88,
+   "e": 4827.06,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 4826.94,
+   "e": 4827.12,
+   "spk": "me"
+  },
+  {
+   "w": "guys",
+   "s": 4827.08,
+   "e": 4827.26,
+   "spk": "me"
+  },
+  {
+   "w": "aren't,",
+   "s": 4827.24,
+   "e": 4827.58,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 4827.58,
+   "e": 4827.76,
+   "spk": "me"
+  },
+  {
+   "w": "feel",
+   "s": 4827.76,
+   "e": 4827.94,
+   "spk": "me"
+  },
+  {
+   "w": "like",
+   "s": 4827.9,
+   "e": 4828.08,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 4828.02,
+   "e": 4828.2,
+   "spk": "me"
+  },
+  {
+   "w": "guys",
+   "s": 4828.16,
+   "e": 4828.36,
+   "spk": "me"
+  },
+  {
+   "w": "aren't",
+   "s": 4828.36,
+   "e": 4828.6,
+   "spk": "me"
+  },
+  {
+   "w": "listening",
+   "s": 4828.6,
+   "e": 4828.98,
+   "spk": "me"
+  },
+  {
+   "w": "anymore.",
+   "s": 4828.98,
+   "e": 4829.76,
+   "spk": "me"
+  },
+  {
+   "w": "Oh",
+   "s": 4831.42,
+   "e": 4831.98,
+   "spk": "me"
+  },
+  {
+   "w": "shit!",
+   "s": 4831.98,
+   "e": 4832.52,
+   "spk": "me"
+  },
+  {
+   "w": "ONE!",
+   "s": 4832.35,
+   "e": 4832.9,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh",
+   "s": 4833.32,
+   "e": 4833.88,
+   "spk": "me"
+  },
+  {
+   "w": "shit!",
+   "s": 4833.88,
+   "e": 4834.32,
+   "spk": "me"
+  },
+  {
+   "w": "Hey!",
+   "s": 4835.4,
+   "e": 4835.58,
+   "spk": "me"
+  },
+  {
+   "w": "GG's!",
+   "s": 4835.8,
+   "e": 4836.24,
+   "spk": "me"
+  },
+  {
+   "w": "TWO!",
+   "s": 4836.45,
+   "e": 4837.0,
+   "spk": "callout"
+  },
+  {
+   "w": "GG's!",
+   "s": 4837.88,
+   "e": 4838.06,
+   "spk": "me"
+  },
+  {
+   "w": "GG's!",
+   "s": 4838.86,
+   "e": 4839.42,
+   "spk": "me"
+  },
+  {
+   "w": "GG's!",
+   "s": 4839.52,
+   "e": 4840.08,
+   "spk": "me"
+  },
+  {
+   "w": "THREE!",
+   "s": 4839.9,
+   "e": 4840.5,
+   "spk": "callout"
+  },
+  {
+   "w": "GG's!",
+   "s": 4840.7,
+   "e": 4841.0,
+   "spk": "me"
+  },
+  {
+   "w": "DOUBLE KILL!",
+   "s": 4843.6,
+   "e": 4844.4,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   4825.0,
+   4831.0,
+   "sad"
+  ],
+  [
+   4831.0,
+   4846.2,
+   "shocked"
+  ]
+ ],
+ "name": "2026-12-12_stopped_listening_did_it_myself",
+ "caption": "They stopped listening, so I did it myself. #callofduty #mw3 #mrhype420 #codclips #gaming"
+}
