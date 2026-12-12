@@ -1,0 +1,204 @@
+[
+ {
+  "f": "tz.mp4",
+  "t": 0.0,
+  "d": 2.567,
+  "tag": "TEASE",
+  "src": null,
+  "marks": [
+   [
+    0.0,
+    "IMPACT"
+   ],
+   [
+    0.3,
+    "BITE:HOOK0"
+   ]
+  ]
+ },
+ {
+  "f": "o.mp4",
+  "t": 2.571,
+  "d": 2.567,
+  "tag": "VICTORY banner",
+  "src": null,
+  "marks": [
+   [
+    2.571,
+    "IMPACT"
+   ]
+  ]
+ },
+ {
+  "f": "e.mp4",
+  "t": 5.143,
+  "d": 8.567,
+  "tag": "e",
+  "src": 603.8942857142856,
+  "marks": [
+   [
+    6.429,
+    "KILL:DOWN"
+   ],
+   [
+    9.129,
+    "KILL:SQUAD"
+   ],
+   [
+    9.319,
+    "KILL:WIPED!"
+   ]
+  ]
+ },
+ {
+  "f": "c.mp4",
+  "t": 13.714,
+  "d": 9.0,
+  "tag": "c",
+  "src": 468.18428571428575,
+  "marks": [
+   [
+    15.0,
+    "KILL:DOWN"
+   ],
+   [
+    18.03,
+    "KILL:SQUAD"
+   ],
+   [
+    19.24,
+    "KILL:WIPED!"
+   ]
+  ]
+ },
+ {
+  "f": "p.mp4",
+  "t": 22.714,
+  "d": 5.167,
+  "tag": "p",
+  "src": 227.45428571428573,
+  "marks": [
+   [
+    24.0,
+    "KILL:PISTOL"
+   ],
+   [
+    25.61,
+    "KILL:3 SKULLS"
+   ]
+  ]
+ },
+ {
+  "f": "d.mp4",
+  "t": 27.857,
+  "d": 4.267,
+  "tag": "death",
+  "src": 520.9,
+  "marks": [
+   [
+    30.957,
+    "DEATH"
+   ]
+  ]
+ },
+ {
+  "f": "b.mp4",
+  "t": 32.143,
+  "d": 4.733,
+  "tag": "b",
+  "src": 395.88428571428574,
+  "marks": [
+   [
+    33.429,
+    "KILL:ONE"
+   ],
+   [
+    35.189,
+    "KILL:TWO"
+   ]
+  ]
+ },
+ {
+  "f": "b2.mp4",
+  "t": 36.857,
+  "d": 5.567,
+  "tag": "b2",
+  "src": 401.06428571428575,
+  "marks": [
+   [
+    38.143,
+    "KILL:DOUBLE"
+   ],
+   [
+    40.203,
+    "KILL:KILL!"
+   ]
+  ]
+ },
+ {
+  "f": "sc.mp4",
+  "t": 42.429,
+  "d": 2.133,
+  "tag": "STAKES",
+  "src": null,
+  "marks": [
+   [
+    42.829,
+    "IMPACT"
+   ]
+  ]
+ },
+ {
+  "f": "t1.mp4",
+  "t": 44.571,
+  "d": 4.733,
+  "tag": "finish walk-in",
+  "src": 781.9166666666667,
+  "marks": []
+ },
+ {
+  "f": "t2a.mp4",
+  "t": 49.286,
+  "d": 0.833,
+  "tag": "slow-mo into lock",
+  "src": null,
+  "marks": []
+ },
+ {
+  "f": "fz.mp4",
+  "t": 50.143,
+  "d": 1.733,
+  "tag": "FREEZE lock-on",
+  "src": null,
+  "marks": []
+ },
+ {
+  "f": "t2.mp4",
+  "t": 51.857,
+  "d": 2.133,
+  "tag": "slow-mo HEADSHOT",
+  "src": null,
+  "marks": [
+   [
+    51.887,
+    "BIG:HEADSHOT"
+   ]
+  ]
+ },
+ {
+  "f": "t3.mp4",
+  "t": 54.0,
+  "d": 6.433,
+  "tag": "tail to Squad Wiped + VICTORY",
+  "src": 787.6766666666667,
+  "marks": []
+ },
+ {
+  "f": "a.mp4",
+  "t": 60.429,
+  "d": 5.133,
+  "tag": "MY GAME stats",
+  "src": null,
+  "marks": []
+ }
+]

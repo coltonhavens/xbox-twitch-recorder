@@ -486,3 +486,12 @@ Pipeline per stream (run ONE heavy step at a time: 8 GB memory limit, whisper on
 (paths inside the scripts point at /tmp/vault; adjust if you move them). Vault lives on Colton's Mac in
 "Colton Havens Content Bot/MrHype420 Soundbite Vault" (vault.csv + clips/). Note: the Shotgun Night line
 "Get the f*ck outta here" (VOD 2956101972 ~1182 s) was said by Butch coolidge, not Colton.
+## DAILY GAMING EDIT Dec 12 (VOD 2956703804, Warzone Resurgence on Zodiac, VICTORY, 22 kills, 7.67 K/D, 9,528 damage)
+- Built: Full Game Hype Edit "22 kill win" (gamehype/dec12_resurgence_win/: build.py, post.py, compose.py, feed.py). G = VOD 945-1745.
+- Finish = HEADSHOT ELIMINATION on AERIALZ1337 at G 786.95 (120 XP pop 787.2), final squad wiped ~792 by the team, VICTORY 793.8. Colton's kill was the headshot, not the very last elimination: never caption it as "game-winning kill".
+- Warzone kill feed: his name is TEAL on the LEFT (x 18-106, y ~400-470 at 720p). Template match (feed.py, 10 fps, score>0.65) finds the fight clusters; shoe icon = down, skull = elimination. Read lines by eye on 2x feed crops (sheet.sh style: full frame over feed zoom).
+- Top-right "10" under the people icon is squads/players left, not his kills. VICTORY screen row = his own KILLS / K/D / DAMAGE / CONTRACTS / WINSTREAKS.
+- Speaker check in Warzone: a speaker icon appears right of the name in the squad list (bottom-left). HAVENS07's headset icon is static, ignore it.
+- Colton talked mostly to family off-mic this stream; usable real lines: "Oh, what a great day." (G 435.8), "That's great. I like that." (413.9), "Oh, what happened?" (542.4). Whisper base.en with VAD merged the whole stream into giant segments: use small.en in 30 s chunks on G.
+- Don't name a timeline clip a.mp4 (the stats card uses a.mp4 and overwrote it). Soundbites needed extra gain (x1.4-2.6) to sit ~8 dB over the game here.
+- Stream bitrate ~2.8 Mbps (Warzone, looks clean).
