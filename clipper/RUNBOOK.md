@@ -457,3 +457,13 @@ Viewer must feel like they're in the match. NO narration/explaining. Per game:
 - Red-screen death detection gave 0 on this stream (hit screen is dark, not red). Find deaths by eye on 0.2 s strips.
 - Colton's reaction lines inside the game mix were ~10 dB under the drop: cut them from G as their own compressed soundbites (r_*.wav) and duck game to 0.12 under them.
 - compose.py is the missing last stage (concat, depthcap, cartoon, mix, 8M-capped 16:9 + vertical); both finals ~40 MB.
+
+## DEC 12 STANDING RULE: mrhype420.com CALL TO ACTION ON EVERY GAMING EDIT
+Every finished MrHype420 edit (Hype Sniper, Full Game hype edit, daily clips/shorts, any CoD video) gets the
+mrhype420.com call to action before it is delivered or posted. Run as the LAST step, after compose:
+    python3 clipper/gamehype/cta.py final_16x9.mp4 final_vertical.mp4
+It writes final_16x9_cta.mp4 and final_vertical_cta.mp4. Those are the files to deliver and post.
+- "PLAY WITH ME: MRHYPE420.COM" sits under the green MrHype420 tag for the whole video.
+- A 2.5 s end card plays AFTER the video (never cuts the last reaction): WANT TO PLAY WITH ME? /
+  MRHYPE420.COM (green) / rasta stripe / GET MY GAMERTAG / laughing cartoon (kit k2).
+- Both outputs must stay under 90 MB (the script checks).
