@@ -1,0 +1,158 @@
+[
+ {
+  "f": "tz.mp4",
+  "t": 0.0,
+  "d": 4.3,
+  "tag": "TEASE",
+  "src": null,
+  "R": null,
+  "marks": [
+   [
+    0.0,
+    "IMPACT"
+   ],
+   [
+    0.15,
+    "BITE:sacked"
+   ]
+  ]
+ },
+ {
+  "f": "c1.mp4",
+  "t": 4.286,
+  "d": 5.133,
+  "tag": "c1",
+  "src": 302.4642857142857,
+  "R": "D2",
+  "marks": [
+   [
+    5.571,
+    "KILL:SNIPED"
+   ],
+   [
+    8.521,
+    "KILL:AGAIN"
+   ],
+   [
+    8.871,
+    "BITE:shooting"
+   ]
+  ]
+ },
+ {
+  "f": "c2.mp4",
+  "t": 9.429,
+  "d": 4.7,
+  "tag": "c2",
+  "src": 2189.4142857142856,
+  "R": "D1",
+  "marks": [
+   [
+    10.714,
+    "KILL:SNIPED"
+   ],
+   [
+    12.564,
+    "KILL:POINT BLANK"
+   ],
+   [
+    12.914,
+    "BITE:whatwas"
+   ]
+  ]
+ },
+ {
+  "f": "c3.mp4",
+  "t": 14.143,
+  "d": 6.0,
+  "tag": "c3",
+  "src": 2914.4142857142856,
+  "R": "D4",
+  "marks": [
+   [
+    15.429,
+    "KILL:SNIPED"
+   ],
+   [
+    17.279,
+    "KILL:SHOTTY"
+   ],
+   [
+    19.229,
+    "KILL:SHOTTY"
+   ],
+   [
+    19.529,
+    "BITE:thermite"
+   ]
+  ]
+ },
+ {
+  "f": "t1.mp4",
+  "t": 20.143,
+  "d": 4.3,
+  "tag": "walk-in",
+  "src": 2175.0199999999995,
+  "R": "TRI",
+  "marks": [
+   [
+    21.423,
+    "KILL:ONE"
+   ],
+   [
+    22.423,
+    "KILL:TWO"
+   ]
+  ]
+ },
+ {
+  "f": "t2a.mp4",
+  "t": 24.429,
+  "d": 0.867,
+  "tag": "slow-mo into lock",
+  "src": null,
+  "R": null,
+  "marks": []
+ },
+ {
+  "f": "fz.mp4",
+  "t": 25.286,
+  "d": 1.7,
+  "tag": "FREEZE lock-on",
+  "src": null,
+  "R": null,
+  "marks": []
+ },
+ {
+  "f": "t2.mp4",
+  "t": 27.0,
+  "d": 2.133,
+  "tag": "slow-mo kill 3",
+  "src": null,
+  "R": null,
+  "marks": [
+   [
+    27.03,
+    "BIG:TRIPLE"
+   ]
+  ]
+ },
+ {
+  "f": "t3.mp4",
+  "t": 29.143,
+  "d": 3.867,
+  "tag": "tail",
+  "src": 2180.3466666666664,
+  "R": "TRI",
+  "marks": [
+   [
+    29.443,
+    "BITE:letsgo"
+   ],
+   [
+    30.943,
+    "BITE:crazy"
+   ]
+  ]
+ }
+]

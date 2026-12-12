@@ -20,7 +20,7 @@ ENEMY = (235, 35, 35)      # game's enemy red
 tagfont = ImageFont.truetype(font.path, 54)
 
 def word_color(role, i):
-    if role == "team": return TEAM
+    if role in ("team", "voice"): return TEAM
     if role == "enemy": return ENEMY
     return RASTA[i % 3]          # Colton
 
@@ -34,8 +34,8 @@ def render_chunk(words, now, role="me", name=None):
     im = Image.new("RGBA", (tw, th), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     x = 20
     top = 30
-    if role in ("team", "enemy"):   # speaker tag so viewers know it isn't Colton
-        tag = ("ENEMY  " if role == "enemy" else "TEAMMATE  ") + (name or "")
+    if role in ("team", "enemy", "voice"):   # speaker tag so viewers know it isn't Colton
+        tag = (name or "") if role == "voice" else ("ENEMY  " if role == "enemy" else "TEAMMATE  ") + (name or "")
         tc = word_color(role, 0)
         tw = max(tw, int(d0.textlength(tag, font=tagfont)) + 110)
         top = 100; th += 70
