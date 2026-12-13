@@ -509,3 +509,20 @@ clip-only days got under 1. GHL per-post numbers were not syncing, so this is a 
   Dec 13 + Dec 14 at 10:00 MT by the poster account (createdBy 6a0bbc6c...). Colton (Dec 12): leave those two queued
   posts alone, just don't repost old TikToks after that. Never schedule an "N-day-XXk" file, and don't delete
   already-queued ones.
+
+## THE MOMENT MUST BE IN THE CLIP (Colton, Dec 13 2026 — overrides anything above)
+Why: 2026-12-12_called_my_own_best_play posted with ~25 s of "I think I got best play... come on best play" buildup
+and ended on the BEST PLAY banner, before the replay (the replay had been used in the hype edit). Colton: "you need
+the moment in the clip, not just the sound bite... I wanna avoid clips like that."
+- If his line is ABOUT a moment (best play, a shot, a kill, a clutch, "clip that"), the clip must SHOW that moment.
+  Never end a clip before the thing he's talking about. Banners/announcements (BEST PLAY, VICTORY, medal) are not the
+  moment; the replay / the shot is.
+- Max ~5 s from the clip start to the first real action. No long buildup, waiting screens, menus or walking.
+- Lines and moments are often far apart (the line comes way before or way after: "clip that" 20 s later, best-play
+  talk over the scoreboard, a replay shown a minute later). Then JOIN them: cut out the dead time and put the line
+  right next to the moment (line just before as the setup, or just after as the reaction). Both pieces from the same
+  stream, each piece real time, each piece still starts just before the shot. Use the no-music montage format
+  (kill montage v2: pieces with "words" + "post", "music": false) and test-render it before pushing.
+- If the moment can't be shown (already used in a hype edit, not on screen, cut off), skip the clip. Never post the
+  line or the buildup alone.
+- Check before every plan: "Does the clip contain the payoff the line promises, within ~5 s of starting?" If no, fix or skip.
