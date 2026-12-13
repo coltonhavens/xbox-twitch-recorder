@@ -526,3 +526,15 @@ the moment in the clip, not just the sound bite... I wanna avoid clips like that
 - If the moment can't be shown (already used in a hype edit, not on screen, cut off), skip the clip. Never post the
   line or the buildup alone.
 - Check before every plan: "Does the clip contain the payoff the line promises, within ~5 s of starting?" If no, fix or skip.
+
+## SOUNDBITES MUST ADD TO THE CLIP (Colton, Dec 13 2026, after the snowball + "You're in my lobby" join)
+"Make the soundbite related to or enhance the clip." The lobby line was really him talking to his brother, so it
+didn't go with the snowball kill (clip was still fine).
+- A joined soundbite has to fit what's on screen: a hype line, a reaction, or someone reacting to that kind of play
+  ("Geez, you killed me too fast", "Dang it", "Let's go", trash talk at the enemy). If it doesn't add to the moment,
+  pick a different line or no line.
+- Do NOT skip party / brother / lobby talk in general. Sometimes it's the best part: a back-and-forth between him and
+  his brother, or people talking crap in the lobby, can be the WHOLE clip on its own (when their voices are on the
+  stream audio and it lands for a stranger).
+- This replaces any older rule that skips two-sided conversations just because they're conversations: judge by
+  whether it's good and whether the viewer can follow it.
