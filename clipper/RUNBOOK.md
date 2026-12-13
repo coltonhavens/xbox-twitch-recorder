@@ -495,3 +495,16 @@ Pipeline per stream (run ONE heavy step at a time: 8 GB memory limit, whisper on
 - Colton talked mostly to family off-mic this stream; usable real lines: "Oh, what a great day." (G 435.8), "That's great. I like that." (413.9), "Oh, what happened?" (542.4). Whisper base.en with VAD merged the whole stream into giant segments: use small.en in 30 s chunks on G.
 - Don't name a timeline clip a.mp4 (the stats card uses a.mp4 and overwrote it). Soundbites needed extra gain (x1.4-2.6) to sit ~8 dB over the game here.
 - Stream bitrate ~2.8 Mbps (Warzone, looks clean).
+
+## DEC 12 MIX SHIFT (Colton, Dec 12 weekly review: "Ok sounds good")
+Why: week ending Dec 12, Dec 10 (collateral sniper montage + snowball Full Game Hype Edit) got ~5 likes per post;
+clip-only days got under 1. GHL per-post numbers were not syncing, so this is a day-level read: recheck each week.
+- **Nightly 5 clips = 3 sniper / multi-kill gameplay + 2 personality.** Sniper/multi-kill = confirmed sniper downs,
+  collaterals, doubles, triples, quads (SMOKED meme where it fits). Plain single-kill gameplay is last pick.
+  Personality stays at exactly 2 (best rant/roast/hype of the night). Stranger test still applies.
+- **Daily montage:** themed days stay as locked Dec 4. When a day's theme has no fresh material, fall back to a
+  sniper montage (one-shots or headshots), not another style.
+- **Daily gaming edits task:** the Full Game Hype Edit / Hype Sniper vertical goes to TikTok every day one is built.
+- **Weekly repeats are OFF (Dec 10 rule)** but "N-day-XXk" old TikToks were still posted Dec 10-12 and queued for
+  Dec 13 + Dec 14 at 10:00 MT by the poster account (createdBy 6a0bbc6c...). Whatever makes them (likely the Mac
+  poster's 10:00 slot) must stop. Never schedule an "N-day-XXk" file.
