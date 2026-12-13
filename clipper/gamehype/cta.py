@@ -49,7 +49,7 @@ def do(src, vertical, add_tag=True):
                f"drawtext=fontfile={FONT}:text='PLAY WITH ME\\: MRHYPE420.COM':x=1690-tw/2:y=1055:fontsize=21:fontcolor=white")
     if not add_tag: tag = "null"   # caller already drew the tag line in its own layout (render_clip.py)
     n = round(CARD * 30)
-    fc = (f"[0:v]{tag},fps=30,format=yuv420p[m];"
+    fc = (f"[0:v]{tag},fps=30,format=yuv420p,setsar=1[m];"
           f"[1:v]loop=loop={n}:size=1:start=0,fps=30,trim=end_frame={n},zoompan=z='1+0.04*on/{n}':d=1:s={W}x{H}:fps=30,"
           f"fade=t=in:st=0:d=0.12:color=white,fade=t=out:st={CARD-0.3}:d=0.3,format=yuv420p,setsar=1[c];"
           f"[0:a]aresample=48000,aformat=channel_layouts=stereo[a0];"

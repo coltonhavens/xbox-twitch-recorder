@@ -1,0 +1,79 @@
+{
+ "type": "montage",
+ "style": "personality_join",
+ "music": false,
+ "vod": "2956703804",
+ "title": "SNOWBALL KILL\n\"You're in my lobby\"",
+ "setup": "Warzone snowball event...",
+ "meaning": "Warzone Resurgence snowball event: Fierros_JFS420 walks down the prison stairs and he takes him out with SNOWBALLS (feed: MrHype4202325 [snowball] Fierros down ~2958.3, second snowball line = the finish ~2959.4), then the trash talk he said ~50 s later, joined right after the kill (Dec 13 'moment must be in the clip' rule): 'You hear me now? You're in my lobby.'",
+ "name": "2026-12-13_snowball_kill_youre_in_my_lobby",
+ "caption": "Took him out with a snowball. You hear me now? You're in my lobby. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming",
+ "kills": [
+  {
+   "vod": "2956703804",
+   "hit": 2958.25,
+   "label": "SNOWBALL!",
+   "refined": true,
+   "pre": 2.3,
+   "post": 1.0
+  },
+  {
+   "vod": "2956703804",
+   "hit": 2959.4,
+   "label": "FINISHED!",
+   "refined": true,
+   "pre": 0.5,
+   "post": 1.9
+  },
+  {
+   "vod": "2956703804",
+   "hit": 3007.5,
+   "label": "",
+   "refined": true,
+   "pre": 0.0,
+   "post": 3.0,
+   "words": [
+    [
+     "You",
+     3008.0,
+     3008.3
+    ],
+    [
+     "hear",
+     3008.3,
+     3008.42
+    ],
+    [
+     "me",
+     3008.42,
+     3008.58
+    ],
+    [
+     "now?",
+     3008.58,
+     3008.84
+    ],
+    [
+     "You're",
+     3008.84,
+     3008.92
+    ],
+    [
+     "in",
+     3008.92,
+     3009.02
+    ],
+    [
+     "my",
+     3009.02,
+     3009.16
+    ],
+    [
+     "lobby.",
+     3009.16,
+     3009.52
+    ]
+   ]
+  }
+ ]
+}

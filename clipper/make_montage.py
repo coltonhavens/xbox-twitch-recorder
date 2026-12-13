@@ -111,12 +111,15 @@ def no_music(plan, outdir):
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "192k", f)
             parts.append(f)
             for k in kk:
-                t = round(cum + k["hit"] - a, 2); downs.append(t)
-                words.append({"w": k.get("label", "DOWN!"), "s": t, "e": round(t + 0.8, 2), "spk": "callout"})
-                moods.append([t, round(t + 1.5, 2), "shocked"])
+                t = round(cum + k["hit"] - a, 2)
+                lab = k.get("label", "DOWN!")
+                if lab:      # "label": "" = a soundbite-only piece (line joined to its moment, Dec 13): no callout
+                    downs.append(t)
+                    words.append({"w": lab, "s": t, "e": round(t + 0.8, 2), "spk": "callout"})
+                    moods.append([t, round(t + 1.5, 2), "shocked"])
                 kw = [(w, cum + ws - a, cum + we - a) for w, ws, we in k.get("words", []) if a <= ws < b]
                 words += [{"w": w, "s": round(ws, 2), "e": round(we, 2), "spk": "me"} for w, ws, we in kw
-                          if not (t - 0.1 <= ws <= t + 0.8)]
+                          if not (lab and t - 0.1 <= ws <= t + 0.8)]
                 if kw: moods.append([round(kw[0][1], 2), round(kw[-1][2] + 0.3, 2), "laugh"])
             cum += b - a
         L = cum
