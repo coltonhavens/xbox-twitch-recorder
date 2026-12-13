@@ -538,3 +538,11 @@ didn't go with the snowball kill (clip was still fine).
   stream audio and it lands for a stranger).
 - This replaces any older rule that skips two-sided conversations just because they're conversations: judge by
   whether it's good and whether the viewer can follow it.
+
+## MUTED VOD STRETCHES (Dec 13 2026)
+Twitch mutes stretches of a VOD (copyright audio): those HLS pieces are named `NNN-muted.ts` and have NO sound at all
+(no game, no voice). The Drive backup comes from the same VOD, so it's silent too. A Dec 13 clip
+(close_range_double_haha_nice, VOD 2956703804 ~3450) went out with no sound for its first 5 s because of this.
+- `twitch_fetch.py window` now refuses any window that touches a muted piece (set ALLOW_MUTED=1 only to inspect it).
+  So previews and renders fail loudly instead of making silent clips: pick another moment.
+- Before planning a stretch, a quick check: `python3 -c "import twitch_fetch as tf; print([f['start'] for f in tf.playlist('VOD','720p')[1] if 'muted' in f['name']])"`.

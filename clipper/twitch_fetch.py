@@ -6,7 +6,7 @@
   twitch_fetch.py window VOD START END OUT.mp4  -> exact 720p video window, START/END in VOD seconds
 
 Missing fragments are filled with silence/black of the same length, so timestamps stay true."""
-import os, json, os, subprocess, sys, tempfile, urllib.request
+import json, os, subprocess, sys, tempfile, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 CHANNEL = "mrhype420"
@@ -194,6 +194,11 @@ def window(vod, start, end, out):
     sel = [f for f in frags if f["start"] + f["dur"] > start and f["start"] < end]
     if not sel:
         raise SystemExit("window outside VOD")
+    muted = [f for f in sel if "muted" in f["name"]]
+    if muted and not os.environ.get("ALLOW_MUTED"):
+        # Twitch muted these pieces (copyright audio): no game sound, no voice. Dec 13: a clip went out silent.
+        raise SystemExit(f"VOD {vod} {start:.1f}-{end:.1f}: Twitch MUTED the audio here "
+                         f"({muted[0]['start']:.0f}-{muted[-1]['start'] + muted[-1]['dur']:.0f} s). Pick another moment.")
     with tempfile.TemporaryDirectory() as d:
         lst, missing = fetch(base, sel, d, video=True)
         offset = start - sel[0]["start"]
