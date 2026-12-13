@@ -1,0 +1,102 @@
+{
+ "vod": "2956703804",
+ "start": 5280.0,
+ "end": 5306.0,
+ "title": "Sniped him OUT OF THE SKY\n\"Clip that shot\"",
+ "setup": "Warzone, sniper on the hill...",
+ "meaning": "Warzone Resurgence: he downs LEOXVI by the house (shot 5284.55, ENEMY DOWNED 5285), then scopes straight up and needs three shots to drop a parachuting [TOXIC]-MassOfSmoke out of the sky (shots 5297.4/5299.2/5300.95, ENEMY DOWNED 5302), then: 'Oh yeah, clip that shot.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "Yeah,",
+   "s": 5280.36,
+   "e": 5281.2,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 5281.28,
+   "e": 5281.7,
+   "spk": "me"
+  },
+  {
+   "w": "tagged",
+   "s": 5281.74,
+   "e": 5282.1,
+   "spk": "me"
+  },
+  {
+   "w": "him",
+   "s": 5282.14,
+   "e": 5282.4,
+   "spk": "me"
+  },
+  {
+   "w": "DOWN!",
+   "s": 5284.55,
+   "e": 5285.3,
+   "spk": "callout"
+  },
+  {
+   "w": "OUT THE",
+   "s": 5300.95,
+   "e": 5301.6,
+   "spk": "callout"
+  },
+  {
+   "w": "SKY!",
+   "s": 5301.6,
+   "e": 5302.0,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh",
+   "s": 5301.96,
+   "e": 5302.6,
+   "spk": "me"
+  },
+  {
+   "w": "yeah,",
+   "s": 5302.64,
+   "e": 5303.1,
+   "spk": "me"
+  },
+  {
+   "w": "clip",
+   "s": 5303.16,
+   "e": 5303.3,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 5303.32,
+   "e": 5303.55,
+   "spk": "me"
+  },
+  {
+   "w": "shot.",
+   "s": 5303.58,
+   "e": 5304.1,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   5280.0,
+   5294.0,
+   "calm"
+  ],
+  [
+   5294.0,
+   5301.0,
+   "shocked"
+  ],
+  [
+   5301.0,
+   5306.0,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-13_clip_that_shot_out_of_the_sky",
+ "caption": "Parachuter thought he was safe. Oh yeah, clip that shot. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}

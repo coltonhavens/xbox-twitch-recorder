@@ -1,0 +1,204 @@
+{
+ "vod": "2954745284",
+ "start": 1650.5,
+ "end": 1683.0,
+ "title": "\"Those are EASY shots\"\n...then I missed all of them",
+ "setup": "Warzone, sniping from the roof...",
+ "meaning": "Warzone Resurgence (snowball event): he snipes MinnowTitan_123 from a rooftop (ENEMY DOWNED 1655.3) and brags 'there we go, that's those easy shots', then whiffs every shot at the fight by the buy station (1670-1678, no downs): 'oh my gosh... terrible shots, terrible shots.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 1653.77,
+   "e": 1654.6,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh",
+   "s": 1653.1,
+   "e": 1653.6,
+   "spk": "me"
+  },
+  {
+   "w": "my",
+   "s": 1653.64,
+   "e": 1653.78,
+   "spk": "me"
+  },
+  {
+   "w": "gosh,",
+   "s": 1653.78,
+   "e": 1654.2,
+   "spk": "me"
+  },
+  {
+   "w": "there",
+   "s": 1656.98,
+   "e": 1657.1,
+   "spk": "me"
+  },
+  {
+   "w": "we",
+   "s": 1657.1,
+   "e": 1657.14,
+   "spk": "me"
+  },
+  {
+   "w": "go,",
+   "s": 1657.14,
+   "e": 1657.4,
+   "spk": "me"
+  },
+  {
+   "w": "there",
+   "s": 1657.44,
+   "e": 1657.6,
+   "spk": "me"
+  },
+  {
+   "w": "we",
+   "s": 1657.6,
+   "e": 1657.74,
+   "spk": "me"
+  },
+  {
+   "w": "go,",
+   "s": 1657.74,
+   "e": 1658.1,
+   "spk": "me"
+  },
+  {
+   "w": "that's",
+   "s": 1659.2,
+   "e": 1659.9,
+   "spk": "me"
+  },
+  {
+   "w": "those",
+   "s": 1659.92,
+   "e": 1660.04,
+   "spk": "me"
+  },
+  {
+   "w": "easy",
+   "s": 1660.04,
+   "e": 1660.32,
+   "spk": "me"
+  },
+  {
+   "w": "shots.",
+   "s": 1660.32,
+   "e": 1660.9,
+   "spk": "me"
+  },
+  {
+   "w": "Oh,",
+   "s": 1667.06,
+   "e": 1667.8,
+   "spk": "me"
+  },
+  {
+   "w": "we",
+   "s": 1667.82,
+   "e": 1667.96,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 1667.96,
+   "e": 1668.06,
+   "spk": "me"
+  },
+  {
+   "w": "some",
+   "s": 1668.06,
+   "e": 1668.26,
+   "spk": "me"
+  },
+  {
+   "w": "people",
+   "s": 1668.26,
+   "e": 1668.5,
+   "spk": "me"
+  },
+  {
+   "w": "fighting",
+   "s": 1668.5,
+   "e": 1668.82,
+   "spk": "me"
+  },
+  {
+   "w": "over",
+   "s": 1668.82,
+   "e": 1669.08,
+   "spk": "me"
+  },
+  {
+   "w": "here.",
+   "s": 1669.08,
+   "e": 1669.6,
+   "spk": "me"
+  },
+  {
+   "w": "Oh",
+   "s": 1674.8,
+   "e": 1675.5,
+   "spk": "me"
+  },
+  {
+   "w": "my",
+   "s": 1675.56,
+   "e": 1676.0,
+   "spk": "me"
+  },
+  {
+   "w": "gosh,",
+   "s": 1678.2,
+   "e": 1679.2,
+   "spk": "me"
+  },
+  {
+   "w": "terrible",
+   "s": 1680.0,
+   "e": 1680.38,
+   "spk": "me"
+  },
+  {
+   "w": "shots,",
+   "s": 1680.38,
+   "e": 1680.76,
+   "spk": "me"
+  },
+  {
+   "w": "terrible",
+   "s": 1680.76,
+   "e": 1681.14,
+   "spk": "me"
+  },
+  {
+   "w": "shots.",
+   "s": 1681.14,
+   "e": 1681.8,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   1650.5,
+   1661.0,
+   "laugh"
+  ],
+  [
+   1661.0,
+   1673.0,
+   "calm"
+  ],
+  [
+   1673.0,
+   1683.0,
+   "sad"
+  ]
+ ],
+ "name": "2026-12-13_easy_shots_then_terrible_shots",
+ "caption": "Called them easy shots. Then missed every single one. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}

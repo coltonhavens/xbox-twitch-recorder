@@ -1,0 +1,156 @@
+{
+ "vod": "2956703804",
+ "start": 6499.5,
+ "end": 6523.3,
+ "title": "\"I'm gonna be BATMAN\"\nthen actually did it",
+ "setup": "Warzone, top of a wind turbine...",
+ "meaning": "Warzone Resurgence: he says he's going to fly over and kill a guy ('I'm gonna be... Batman!'), wingsuits off the high point, crashes through the office window and downs SamuelVictor_22 (shots 6518-6520.9, ENEMY DOWNED 6521.5).",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "I'm",
+   "s": 6500.1,
+   "e": 6500.28,
+   "spk": "me"
+  },
+  {
+   "w": "gonna",
+   "s": 6500.28,
+   "e": 6500.38,
+   "spk": "me"
+  },
+  {
+   "w": "go",
+   "s": 6500.38,
+   "e": 6500.5,
+   "spk": "me"
+  },
+  {
+   "w": "get",
+   "s": 6500.5,
+   "e": 6500.64,
+   "spk": "me"
+  },
+  {
+   "w": "this",
+   "s": 6500.64,
+   "e": 6500.86,
+   "spk": "me"
+  },
+  {
+   "w": "guy.",
+   "s": 6500.86,
+   "e": 6501.4,
+   "spk": "me"
+  },
+  {
+   "w": "I'm",
+   "s": 6501.52,
+   "e": 6502.1,
+   "spk": "me"
+  },
+  {
+   "w": "gonna",
+   "s": 6502.1,
+   "e": 6502.2,
+   "spk": "me"
+  },
+  {
+   "w": "go",
+   "s": 6502.2,
+   "e": 6502.32,
+   "spk": "me"
+  },
+  {
+   "w": "fly",
+   "s": 6502.32,
+   "e": 6502.68,
+   "spk": "me"
+  },
+  {
+   "w": "and",
+   "s": 6502.68,
+   "e": 6502.9,
+   "spk": "me"
+  },
+  {
+   "w": "kill",
+   "s": 6502.9,
+   "e": 6503.16,
+   "spk": "me"
+  },
+  {
+   "w": "this",
+   "s": 6503.16,
+   "e": 6503.44,
+   "spk": "me"
+  },
+  {
+   "w": "guy",
+   "s": 6503.44,
+   "e": 6503.62,
+   "spk": "me"
+  },
+  {
+   "w": "over",
+   "s": 6503.62,
+   "e": 6503.8,
+   "spk": "me"
+  },
+  {
+   "w": "here.",
+   "s": 6503.8,
+   "e": 6504.2,
+   "spk": "me"
+  },
+  {
+   "w": "I'm",
+   "s": 6507.74,
+   "e": 6508.1,
+   "spk": "me"
+  },
+  {
+   "w": "gonna",
+   "s": 6508.1,
+   "e": 6508.46,
+   "spk": "me"
+  },
+  {
+   "w": "be...",
+   "s": 6508.46,
+   "e": 6508.9,
+   "spk": "me"
+  },
+  {
+   "w": "BATMAN!",
+   "s": 6512.84,
+   "e": 6513.6,
+   "spk": "me"
+  },
+  {
+   "w": "DOWN!",
+   "s": 6520.9,
+   "e": 6521.8,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   6499.5,
+   6512.5,
+   "calm"
+  ],
+  [
+   6512.5,
+   6520.5,
+   "laugh"
+  ],
+  [
+   6520.5,
+   6523.3,
+   "shocked"
+  ]
+ ],
+ "name": "2026-12-13_im_gonna_be_batman",
+ "caption": "Said I was gonna be Batman. Then I was Batman. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}

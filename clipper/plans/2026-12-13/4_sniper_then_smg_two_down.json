@@ -1,0 +1,66 @@
+{
+ "vod": "2954745284",
+ "start": 1759.8,
+ "end": 1771.0,
+ "title": "Sniper, then SMG\nTWO DOWN in 6 seconds",
+ "setup": "Warzone, two in the parking lot...",
+ "meaning": "Warzone Resurgence (snowball event): he snipes one enemy in the lot (sniper shot ~1762.4, ENEMY DOWNED), says 'Good shots, good shots', swaps to the SMG and drops TinyOvOvOy by the truck (ENEMY DOWNED ~1768.7). Two downs, one life, real time.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 1762.4,
+   "e": 1763.1,
+   "spk": "callout"
+  },
+  {
+   "w": "Good",
+   "s": 1765.36,
+   "e": 1766.1,
+   "spk": "me"
+  },
+  {
+   "w": "shots,",
+   "s": 1766.12,
+   "e": 1766.6,
+   "spk": "me"
+  },
+  {
+   "w": "good",
+   "s": 1766.62,
+   "e": 1766.74,
+   "spk": "me"
+  },
+  {
+   "w": "shots.",
+   "s": 1766.74,
+   "e": 1767.4,
+   "spk": "me"
+  },
+  {
+   "w": "TWO!",
+   "s": 1768.6,
+   "e": 1769.3,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   1759.8,
+   1765.0,
+   "calm"
+  ],
+  [
+   1765.0,
+   1768.5,
+   "laugh"
+  ],
+  [
+   1768.5,
+   1771.0,
+   "shocked"
+  ]
+ ],
+ "name": "2026-12-13_sniper_then_smg_two_down",
+ "caption": "Sniper for the first, SMG for the second. Good shots, good shots. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}
