@@ -546,3 +546,11 @@ Twitch mutes stretches of a VOD (copyright audio): those HLS pieces are named `N
 - `twitch_fetch.py window` now refuses any window that touches a muted piece (set ALLOW_MUTED=1 only to inspect it).
   So previews and renders fail loudly instead of making silent clips: pick another moment.
 - Before planning a stretch, a quick check: `python3 -c "import twitch_fetch as tf; print([f['start'] for f in tf.playlist('VOD','720p')[1] if 'muted' in f['name']])"`.
+
+## DAILY GAMING EDIT Dec 13 (VOD 2957740272, Search and Destroy night, theme edit "ninja defuse + game winner")
+- Stream = 4 finished S&D games (Cachette W 6-2, Shoothouse W 6-5 with 11 kills, Game 3 L 3-6, Game 4 W 6-4) + an unfinished 5th. MW4 HUD.
+- Built: gamehype/dec13_snd_clutch/ (build.py, post.py, compose.py, xpscan.py). Regions cut ONCE from full.ts into R/<name>.mkv (30 fps) and every cut taken from those, not separate .ts seeks.
+- Moments: Shoothouse quick scope + 3 kills in ~5 s at critical health (DOUBLE KILL medal); Game 3 NINJA DEFUSE (1000 XP, 2 vs 2, BOMB DEFUSED) with Colton on mic "Let's go buddy" / "Let's go clip that" (tag MrHype4202325 lit); Game 4 match point, game-winning one-shot on TexasSniper (on a 5 kill streak), VICTORY, teammate EJ-ordan "Let's go", Colton "Let me check this kill out, it's pretty sick".
+- MW4 kill finder that worked: yellow XP pop-up in the center crop (x560-860, y280-360 at 720p; hue 15-38, sat>90, val>190, >150 px) -> candidate list -> confirm each by eye on feed+center crops (snowy/yellow maps give many false hits). Kill feed = left side, y ~380-450 at 720p.
+- Dropped the Game 3 1v5 one-shot: the enemy drop is not clearly on screen (KILLS MUST BE SEEN rule).
+- Unused but strong for the nightly clips: Colton "Make sure you clip that ninja defuse" (VOD ~2291) is about the defuse already used here, so skip it.

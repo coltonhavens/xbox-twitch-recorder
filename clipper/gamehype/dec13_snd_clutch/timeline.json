@@ -1,0 +1,188 @@
+[
+ {
+  "f": "tz.mp4",
+  "t": 0.0,
+  "d": 2.567,
+  "tag": "TEASE",
+  "src": null,
+  "reg": null,
+  "marks": [
+   [
+    0.0,
+    "IMPACT"
+   ],
+   [
+    0.3,
+    "BITE:HOOK0"
+   ]
+  ]
+ },
+ {
+  "f": "vb.mp4",
+  "t": 2.571,
+  "d": 2.567,
+  "tag": "VICTORY banner",
+  "src": null,
+  "reg": null,
+  "marks": [
+   [
+    2.571,
+    "IMPACT"
+   ],
+   [
+    2.921,
+    "BITE:LETSGO"
+   ]
+  ]
+ },
+ {
+  "f": "q.mp4",
+  "t": 5.143,
+  "d": 3.0,
+  "tag": "q",
+  "src": 6.014285714285714,
+  "reg": "q.mkv",
+  "marks": [
+   [
+    6.429,
+    "KILL:QUICK SCOPE"
+   ]
+  ]
+ },
+ {
+  "f": "d.mp4",
+  "t": 8.143,
+  "d": 9.433,
+  "tag": "d",
+  "src": 8.334285714285713,
+  "reg": "d.mkv",
+  "marks": [
+   [
+    9.429,
+    "KILL:ONE"
+   ],
+   [
+    12.909,
+    "KILL:TWO"
+   ],
+   [
+    14.609,
+    "KILL:THREE!"
+   ]
+  ]
+ },
+ {
+  "f": "nd.mp4",
+  "t": 17.571,
+  "d": 14.567,
+  "tag": "NINJA DEFUSE",
+  "src": 46.8,
+  "reg": "n.mkv",
+  "marks": [
+   [
+    26.571,
+    "NINJA"
+   ],
+   [
+    26.591,
+    "BITE:BUDDY"
+   ],
+   [
+    28.771,
+    "IMPACT"
+   ],
+   [
+    29.371,
+    "BITE:CLIP"
+   ]
+  ]
+ },
+ {
+  "f": "mp.mkv.mp4",
+  "t": 32.143,
+  "d": 2.167,
+  "tag": "MATCH POINT",
+  "src": null,
+  "reg": null,
+  "marks": [
+   [
+    32.143,
+    "IMPACT"
+   ]
+  ]
+ },
+ {
+  "f": "t1.mp4",
+  "t": 34.286,
+  "d": 9.833,
+  "tag": "finish walk-in",
+  "src": 49.306666666666665,
+  "reg": "f.mkv",
+  "marks": [
+   [
+    35.729,
+    "KILL:ONE"
+   ]
+  ]
+ },
+ {
+  "f": "t2a.mp4",
+  "t": 44.143,
+  "d": 0.867,
+  "tag": "slow-mo into lock",
+  "src": null,
+  "reg": null,
+  "marks": []
+ },
+ {
+  "f": "fz.mp4",
+  "t": 45.0,
+  "d": 1.7,
+  "tag": "FREEZE lock-on",
+  "src": null,
+  "reg": null,
+  "marks": [
+   [
+    45.3,
+    "BITE:OMG"
+   ]
+  ]
+ },
+ {
+  "f": "t2.mp4",
+  "t": 46.714,
+  "d": 2.167,
+  "tag": "slow-mo GAME WINNER",
+  "src": null,
+  "reg": null,
+  "marks": [
+   [
+    46.744,
+    "BIG:GAME WINNER"
+   ]
+  ]
+ },
+ {
+  "f": "t3.mp4",
+  "t": 48.857,
+  "d": 2.567,
+  "tag": "tail to VICTORY",
+  "src": 60.17833333333333,
+  "reg": "f.mkv",
+  "marks": []
+ },
+ {
+  "f": "card.mp4",
+  "t": 51.429,
+  "d": 5.133,
+  "tag": "MY NIGHT stats",
+  "src": null,
+  "reg": null,
+  "marks": [
+   [
+    51.829,
+    "BITE:SICK"
+   ]
+  ]
+ }
+]
