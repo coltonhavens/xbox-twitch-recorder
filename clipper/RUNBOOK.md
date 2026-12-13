@@ -506,5 +506,6 @@ clip-only days got under 1. GHL per-post numbers were not syncing, so this is a 
   sniper montage (one-shots or headshots), not another style.
 - **Daily gaming edits task:** the Full Game Hype Edit / Hype Sniper vertical goes to TikTok every day one is built.
 - **Weekly repeats are OFF (Dec 10 rule)** but "N-day-XXk" old TikToks were still posted Dec 10-12 and queued for
-  Dec 13 + Dec 14 at 10:00 MT by the poster account (createdBy 6a0bbc6c...). Whatever makes them (likely the Mac
-  poster's 10:00 slot) must stop. Never schedule an "N-day-XXk" file.
+  Dec 13 + Dec 14 at 10:00 MT by the poster account (createdBy 6a0bbc6c...). Colton (Dec 12): leave those two queued
+  posts alone, just don't repost old TikToks after that. Never schedule an "N-day-XXk" file, and don't delete
+  already-queued ones.
