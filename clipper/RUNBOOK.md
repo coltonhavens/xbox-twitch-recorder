@@ -554,3 +554,14 @@ Twitch mutes stretches of a VOD (copyright audio): those HLS pieces are named `N
 - MW4 kill finder that worked: yellow XP pop-up in the center crop (x560-860, y280-360 at 720p; hue 15-38, sat>90, val>190, >150 px) -> candidate list -> confirm each by eye on feed+center crops (snowy/yellow maps give many false hits). Kill feed = left side, y ~380-450 at 720p.
 - Dropped the Game 3 1v5 one-shot: the enemy drop is not clearly on screen (KILLS MUST BE SEEN rule).
 - Unused but strong for the nightly clips: Colton "Make sure you clip that ninja defuse" (VOD ~2291) is about the defuse already used here, so skip it.
+
+## DAILY GAMING EDIT Dec 14 (VOD 2958577219, Game 3 Domination on Kill Block, VICTORY 200-155, 33 kills, BEST PLAY)
+- Built: gamehype/dec14_killblock_bestplay/ (build.py, post.py, compose.py, xpscan.py). G = VOD 1000-1745, extracted once.
+- Best play = one 6-kill life. The game prints its own kill counter under the MW4 card (bottom center, "1ST KILL" ..
+  "6TH KILL"): use it to count a life's kills instead of guessing from XP pops (two XP pops here were not kills).
+- Colton spent most of this stream talking to his AI about business (off-topic), so only short game lines are usable:
+  "Oh no, I sneezed right when I got that kill, that's crazy" (G 285.5), "Oh my god!" (589.5, death),
+  "Play the game, baby!" (695.1), "Then I got one more." (718.9), "Yeah!" (704.4). All with MrHype4202325 tag lit.
+- small.en without VAD hallucinates "death of death" over game noise: use medium.en with vad_filter on short windows.
+- Same day: VOD 2958701826 (2 Domination defeats) and 2958722806 (S&D defeat 3-6) were skimmed only, nothing strong; marked done.
+- Ran in ~35 min: 1 edit (not a big day: other games were defeats, game 2/4 BEST PLAY went to enemies).

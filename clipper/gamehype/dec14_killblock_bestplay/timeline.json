@@ -1,0 +1,222 @@
+[
+ {
+  "f": "tz.mp4",
+  "t": 0.0,
+  "d": 3.433,
+  "tag": "TEASE",
+  "src": null,
+  "reg": null,
+  "marks": [
+   [
+    0.0,
+    "IMPACT"
+   ],
+   [
+    0.3,
+    "BITE:HOOK0"
+   ]
+  ]
+ },
+ {
+  "f": "vb.mp4",
+  "t": 3.429,
+  "d": 2.567,
+  "tag": "VICTORY banner",
+  "src": null,
+  "reg": null,
+  "marks": [
+   [
+    3.429,
+    "IMPACT"
+   ]
+  ]
+ },
+ {
+  "f": "bp.mp4",
+  "t": 6.0,
+  "d": 2.567,
+  "tag": "BEST PLAY card",
+  "src": null,
+  "reg": null,
+  "marks": [
+   [
+    6.0,
+    "IMPACT"
+   ]
+  ]
+ },
+ {
+  "f": "dbl.mp4",
+  "t": 8.571,
+  "d": 5.133,
+  "tag": "dbl",
+  "src": 258.4142857142857,
+  "reg": "G.mkv",
+  "marks": [
+   [
+    9.857,
+    "KILL:ONE"
+   ],
+   [
+    11.207,
+    "KILL:QUICK SCOPE"
+   ]
+  ]
+ },
+ {
+  "f": "os.mp4",
+  "t": 13.714,
+  "d": 3.433,
+  "tag": "os",
+  "src": 167.36428571428573,
+  "reg": "G.mkv",
+  "marks": [
+   [
+    15.0,
+    "KILL:ONE SHOT"
+   ]
+  ]
+ },
+ {
+  "f": "hs.mp4",
+  "t": 17.143,
+  "d": 3.0,
+  "tag": "hs",
+  "src": 658.9142857142857,
+  "reg": "G.mkv",
+  "marks": [
+   [
+    18.429,
+    "KILL:HEADSHOT"
+   ]
+  ]
+ },
+ {
+  "f": "dth.mp4",
+  "t": 20.143,
+  "d": 4.733,
+  "tag": "death",
+  "src": 586.9,
+  "reg": "G.mkv",
+  "marks": [
+   [
+    22.713,
+    "BITE:OMG"
+   ]
+  ]
+ },
+ {
+  "f": "snz.mp4",
+  "t": 24.857,
+  "d": 6.433,
+  "tag": "sneeze kill",
+  "src": 282.1642857142857,
+  "reg": "G.mkv",
+  "marks": [
+   [
+    26.143,
+    "KILL:ONE"
+   ],
+   [
+    28.193,
+    "BITE:SNEEZE"
+   ]
+  ]
+ },
+ {
+  "f": "f1.mp4",
+  "t": 31.286,
+  "d": 4.267,
+  "tag": "close 2+3",
+  "src": 291.81428571428575,
+  "reg": "G.mkv",
+  "marks": [
+   [
+    32.571,
+    "KILL:TWO"
+   ],
+   [
+    34.321,
+    "KILL:THREE"
+   ]
+  ]
+ },
+ {
+  "f": "t1.mp4",
+  "t": 35.571,
+  "d": 4.733,
+  "tag": "scope 4+5",
+  "src": 303.08666666666664,
+  "reg": "G.mkv",
+  "marks": [
+   [
+    37.205,
+    "KILL:FOUR"
+   ],
+   [
+    38.505,
+    "KILL:FIVE"
+   ]
+  ]
+ },
+ {
+  "f": "t2a.mp4",
+  "t": 40.286,
+  "d": 0.833,
+  "tag": "slow-mo into lock",
+  "src": null,
+  "reg": null,
+  "marks": []
+ },
+ {
+  "f": "fz.mp4",
+  "t": 41.143,
+  "d": 1.733,
+  "tag": "FREEZE lock-on",
+  "src": null,
+  "reg": null,
+  "marks": [
+   [
+    41.443,
+    "BITE:ONEMORE"
+   ]
+  ]
+ },
+ {
+  "f": "t2.mp4",
+  "t": 42.857,
+  "d": 2.133,
+  "tag": "slow-mo SIX",
+  "src": null,
+  "reg": null,
+  "marks": [
+   [
+    42.887,
+    "BIG:SIX"
+   ]
+  ]
+ },
+ {
+  "f": "t3.mp4",
+  "t": 45.0,
+  "d": 3.867,
+  "tag": "tail, TRIPLE KILL medal",
+  "src": 308.8466666666667,
+  "reg": "G.mkv",
+  "marks": []
+ },
+ {
+  "f": "card.mp4",
+  "t": 48.857,
+  "d": 5.133,
+  "tag": "MY GAME stats",
+  "src": null,
+  "reg": null,
+  "marks": [
+   [
+    49.257,
+    "BITE:YEAH"
+   ]
+  ]
+ }
+]
