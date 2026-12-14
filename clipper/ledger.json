@@ -931,6 +931,16 @@
    "transcribed": true,
    "clipped": [],
    "note": "Dec 13 S&D stream, used by daily hype edit gamehype/dec13_snd_clutch (Game 2 ~1243 + 1475-1483, Game 3 ninja defuse 2247-2291, 1v5 ~2748, Game 4 final round). Transcribed 2026-12-14, not clipped yet. 1135-1165 + 403-411 business/AI talk: never use."
+  },
+  "2958802160": {
+   "clipped": [
+    [
+     1893.0,
+     2536.0,
+     "FULL GAME YouTube video (19-kill Rebirth Resurgence, 4th place) - whole game used, do not clip"
+    ]
+   ],
+   "note": "Dec 14 stream. Game 2 (Rebirth Island Resurgence Quads, 4TH PLACE, 19 kills, 6.67 K/D, 8605 damage): drop ~1900, end screen ~2527-2532, 'I had 19 kills that game' ~2530. Colton asked (Dec 14) for the whole game as a YouTube video with dead stretches fast-forwarded: built in gamehype/dec14_rebirth_19kill/ (G = VOD 1893-2545). 1815-1892 lobby talk about PowerPoint/a person: never use. ~2683 after the game: not for posting."
   }
  },
  "headshots": {
