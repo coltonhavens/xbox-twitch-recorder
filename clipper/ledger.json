@@ -883,6 +883,54 @@
     ]
    ],
    "note": "Dec 12 morning stream (Warzone). Used by daily hype edit dec12_resurgence_win (VOD 945-1745). Dec 12 chat: FINN LMG 4-enemy fight 2840.8-2868.7 + lines to 2878.2 made into clipper/finished/2026-12-12_lmg_downed_them_all (don't reuse). Transcribed (base.en, VAD) 2026-12-13; 720p 2.65/2.76/2.81 Mbps. Clipped 5280-5306 (LEOXVI down 5285, parachuter [TOXIC]-MassOfSmoke sniped out of the sky, shots 5297.4/5299.2/5300.95, down 5302, 'Oh yeah, clip that shot' 5302-5304.1) and 6499.5-6523.3 ('I'm gonna go fly and kill this guy... I'm gonna be... Batman!' 6500-6513, wingsuit into the office, SamuelVictor_22 down 6521.5; recap 'third partied that team, we did a little Batman' 6595-6602 after a 2nd down Poppa_Coins 6581.5). Banner scan 1742-7087: doubles at ~3453/3456 (Emiliano Zapata + ItsYaBoy_Chase2) and ~4427/4437 (Phloss + Obsidian Skinn47) have no voice on them (skipped, montage pool); 3008 'You hear me now? You're in my lobby' then LMG down BestInClashToxik 3017.3 far away + he dies ~3019.7 (skipped: long walk-up, tiny victim). 4883 'that was sick' is over menus; 4831 'rough game' over 6th place. 2026-12-13 (2nd pass, Colton's new 'moment must be in the clip' rule): the 2958 Fierros_JFS420 down on the prison stairs was a SNOWBALL kill (feed: MrHype4202325 [snowball] Fierros, down 2958.3 + snowball finish ~2959.4); joined it to 'You hear me now? You're in my lobby' (3008.0-3009.5) as a 2-piece no-music clip. The 3041 'Fierros downed again' banner is while he flies a drone: not his kill on screen, not used. 2026-12-13 (3rd pass): double 3453.0 Emiliano Zapata + 3455.5 ItsYaBoy_Chase2 (SMG, he goes down ~3456.6, cut before) joined to 'Haha, nice.' 5275.7-5277.5. Unused reaction: 'Oh, yeah.' 3393.4-3395.5 (after the LichOP down ~3389.7). MUTED: Twitch muted 3423-3603 s of this VOD (pieces 342-muted..359-muted; the Drive backup is made from the VOD, same silence). The close_range_double clip (3450-3456) rendered silent and was pulled; nothing in that stretch is usable."
+  },
+  "2957978413": {
+   "transcribed": true,
+   "clipped": [
+    [
+     5192.6,
+     5211.4,
+     "walked_right_past_me_finisher"
+    ],
+    [
+     5270.4,
+     5282.4,
+     "why_would_you_challenge_me"
+    ]
+   ],
+   "note": "Dec 13 stream (Warzone Resurgence, Zodiac + extreme 100-player resurgence). 720p 2.97/2.59/2.96 Mbps. Transcribed (base.en VAD) 2026-12-14. Clipped finisher on FRUG0_0 after he killed teammate tater139963 (5195-5199, 'don't know how he didn't see me... clip that' 5201-5210) and post-redeploy pistol double GlockKid+1 (~5276/5277.5, 'Why would you challenge me? So hurt' 5278.3). Skipped: sniper down ~3158 + 'Let's go, you see that shot dude' 3243.6 (said 85 s later after a death/redeploy, unclear whose shot). 4442-4452 business-meeting talk: never use on gaming accounts."
+  },
+  "2957874938": {
+   "transcribed": true,
+   "clipped": [
+    [
+     3911.6,
+     3948.6,
+     "dont_let_me_die"
+    ],
+    [
+     6366.4,
+     6391.4,
+     "killed_under_truck_tryhard"
+    ]
+   ],
+   "note": "Dec 13 stream (Warzone). 720p 2.95/2.98/2.91 Mbps. Transcribed 2026-12-14. Clipped downed-and-begging revive ('Yellow... come get me... don't let me die' 3913-3928, revive ~3930-3933, 'thank you, I was so scared' 3940-3947) and truck death + 'what a tryhard... on his last bullet' 6372-6391. Unused: 1641-1661 landing fight + 'haha clip that kill, that's a funny kill' (kill unclear on screen, brother HAVENS07 downed at 1651; skipped); 3980 'That's right, you're dead' snipe (sniping 3966-3980, banner ~3975, not confirmed); 1196-1259 lag rant; 737-830 business talk (never use)."
+  },
+  "2958328566": {
+   "transcribed": true,
+   "clipped": [
+    [
+     2641.4,
+     2682.2,
+     "run_by_no_scope_plan_hitmarker"
+    ]
+   ],
+   "note": "Dec 13/14 short stream (S&D multiplayer, snow map). 720p 2.97/3.03 Mbps (one piece 1.04). Transcribed 2026-12-14. Clipped run-by no scope plan -> hitmarker -> death (2641-2682). Unused, likely for the daily hype edit: 1242-1352 'first time I've ever got this... that's my best game yet... make a video out of that entire game' (leave for gamehype); 79-88 'looking for a clip... one on my second shot'; 333-345 'sick clip right there'; 1978 'it's best play'. 552-610 + 1435-1460 private talk with his partner: never use."
+  },
+  "2957740272": {
+   "transcribed": true,
+   "clipped": [],
+   "note": "Dec 13 S&D stream, used by daily hype edit gamehype/dec13_snd_clutch (Game 2 ~1243 + 1475-1483, Game 3 ninja defuse 2247-2291, 1v5 ~2748, Game 4 final round). Transcribed 2026-12-14, not clipped yet. 1135-1165 + 403-411 business/AI talk: never use."
   }
  },
  "headshots": {

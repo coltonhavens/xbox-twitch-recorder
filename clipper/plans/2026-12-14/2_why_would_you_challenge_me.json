@@ -1,0 +1,84 @@
+{
+ "vod": "2957978413",
+ "start": 5270.4,
+ "end": 5282.4,
+ "title": "\"Why would you\nCHALLENGE ME?\"",
+ "setup": "Just redeployed into this hallway...",
+ "meaning": "Warzone Resurgence: right after redeploying he pistols two enemies in the office hallway, GlockKid then a second one ~1.5 s later (two MrHype4202325 feed lines ~5276/5277.5), then: 'Why would you challenge me? So hurt.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 5275.9,
+   "e": 5276.8,
+   "spk": "callout"
+  },
+  {
+   "w": "DOUBLE!",
+   "s": 5277.4,
+   "e": 5278.3,
+   "spk": "callout"
+  },
+  {
+   "w": "Why",
+   "s": 5278.34,
+   "e": 5278.94,
+   "spk": "me"
+  },
+  {
+   "w": "would",
+   "s": 5278.94,
+   "e": 5279.18,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 5279.18,
+   "e": 5279.3,
+   "spk": "me"
+  },
+  {
+   "w": "challenge",
+   "s": 5279.3,
+   "e": 5279.64,
+   "spk": "me"
+  },
+  {
+   "w": "me?",
+   "s": 5279.64,
+   "e": 5279.88,
+   "spk": "me"
+  },
+  {
+   "w": "So",
+   "s": 5279.88,
+   "e": 5280.18,
+   "spk": "me"
+  },
+  {
+   "w": "hurt.",
+   "s": 5280.18,
+   "e": 5280.7,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   5270.4,
+   5275.5,
+   "calm"
+  ],
+  [
+   5275.5,
+   5278.2,
+   "shocked"
+  ],
+  [
+   5278.2,
+   5282.4,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-14_why_would_you_challenge_me",
+ "caption": "Two of them pushed me with full plates. Why would you challenge me? Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}

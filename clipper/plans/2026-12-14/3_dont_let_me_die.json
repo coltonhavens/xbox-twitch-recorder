@@ -1,0 +1,240 @@
+{
+ "vod": "2957874938",
+ "start": 3911.6,
+ "end": 3948.6,
+ "title": "Downed. Begging my teammate\n\"DON'T LET ME DIE\"",
+ "setup": "I'm down. One teammate left...",
+ "meaning": "Warzone: Colton is downed and crawling, his last teammate (Yellow) is the only one up; he begs 'Yellow, you think you can come get me? Come get me! Don't let me die!', the teammate gets the revive (~3930-3933), and he melts: 'Oh my god... thank you, I was so scared, I was so scared dude.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "Yellow,",
+   "s": 3913.24,
+   "e": 3913.68,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 3913.68,
+   "e": 3913.88,
+   "spk": "me"
+  },
+  {
+   "w": "think",
+   "s": 3913.88,
+   "e": 3914.02,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 3914.02,
+   "e": 3914.12,
+   "spk": "me"
+  },
+  {
+   "w": "can",
+   "s": 3914.12,
+   "e": 3914.32,
+   "spk": "me"
+  },
+  {
+   "w": "come",
+   "s": 3914.32,
+   "e": 3914.5,
+   "spk": "me"
+  },
+  {
+   "w": "get",
+   "s": 3914.5,
+   "e": 3914.68,
+   "spk": "me"
+  },
+  {
+   "w": "me,",
+   "s": 3914.68,
+   "e": 3914.84,
+   "spk": "me"
+  },
+  {
+   "w": "Yellow?",
+   "s": 3914.84,
+   "e": 3915.6,
+   "spk": "me"
+  },
+  {
+   "w": "Come",
+   "s": 3920.8,
+   "e": 3921.24,
+   "spk": "me"
+  },
+  {
+   "w": "get",
+   "s": 3921.24,
+   "e": 3921.46,
+   "spk": "me"
+  },
+  {
+   "w": "me!",
+   "s": 3921.46,
+   "e": 3921.98,
+   "spk": "me"
+  },
+  {
+   "w": "Come",
+   "s": 3921.98,
+   "e": 3922.34,
+   "spk": "me"
+  },
+  {
+   "w": "get",
+   "s": 3922.34,
+   "e": 3922.56,
+   "spk": "me"
+  },
+  {
+   "w": "me!",
+   "s": 3922.56,
+   "e": 3922.9,
+   "spk": "me"
+  },
+  {
+   "w": "Don't",
+   "s": 3926.92,
+   "e": 3927.36,
+   "spk": "me"
+  },
+  {
+   "w": "let",
+   "s": 3927.36,
+   "e": 3927.46,
+   "spk": "me"
+  },
+  {
+   "w": "me",
+   "s": 3927.46,
+   "e": 3927.62,
+   "spk": "me"
+  },
+  {
+   "w": "die!",
+   "s": 3927.62,
+   "e": 3928.1,
+   "spk": "me"
+  },
+  {
+   "w": "Get",
+   "s": 3933.6,
+   "e": 3933.9,
+   "spk": "me"
+  },
+  {
+   "w": "me!",
+   "s": 3933.9,
+   "e": 3934.5,
+   "spk": "me"
+  },
+  {
+   "w": "Oh",
+   "s": 3935.0,
+   "e": 3935.84,
+   "spk": "me"
+  },
+  {
+   "w": "my",
+   "s": 3935.84,
+   "e": 3936.1,
+   "spk": "me"
+  },
+  {
+   "w": "god.",
+   "s": 3936.1,
+   "e": 3936.64,
+   "spk": "me"
+  },
+  {
+   "w": "Thank",
+   "s": 3940.52,
+   "e": 3941.22,
+   "spk": "me"
+  },
+  {
+   "w": "you.",
+   "s": 3941.22,
+   "e": 3942.0,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 3943.3,
+   "e": 3943.7,
+   "spk": "me"
+  },
+  {
+   "w": "was",
+   "s": 3943.7,
+   "e": 3943.94,
+   "spk": "me"
+  },
+  {
+   "w": "so",
+   "s": 3943.94,
+   "e": 3944.38,
+   "spk": "me"
+  },
+  {
+   "w": "scared.",
+   "s": 3944.38,
+   "e": 3944.9,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 3945.6,
+   "e": 3945.88,
+   "spk": "me"
+  },
+  {
+   "w": "was",
+   "s": 3945.88,
+   "e": 3946.06,
+   "spk": "me"
+  },
+  {
+   "w": "so",
+   "s": 3946.06,
+   "e": 3946.18,
+   "spk": "me"
+  },
+  {
+   "w": "scared,",
+   "s": 3946.18,
+   "e": 3946.6,
+   "spk": "me"
+  },
+  {
+   "w": "dude.",
+   "s": 3946.6,
+   "e": 3947.2,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   3911.6,
+   3926.5,
+   "sad"
+  ],
+  [
+   3926.5,
+   3936.8,
+   "shocked"
+  ],
+  [
+   3936.8,
+   3948.6,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-14_dont_let_me_die",
+ "caption": "Downed and begging my last teammate. I was so scared. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}

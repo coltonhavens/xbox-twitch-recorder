@@ -1,0 +1,120 @@
+{
+ "vod": "2957978413",
+ "start": 5192.6,
+ "end": 5211.4,
+ "title": "He walked RIGHT past me\nso I finished him",
+ "setup": "He just killed my teammate...",
+ "meaning": "Warzone Resurgence: enemy FRUG0_0 kills his teammate tater139963 and runs right past Colton, who grabs him for a finishing move (feed: MrHype4202325 finisher icon FRUG0_0 ~5198.5), then: 'Whoa, don't know how he didn't see me... clip that.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "Whoa,",
+   "s": 5201.3,
+   "e": 5202.02,
+   "spk": "me"
+  },
+  {
+   "w": "don't",
+   "s": 5202.2,
+   "e": 5202.6,
+   "spk": "me"
+  },
+  {
+   "w": "know",
+   "s": 5202.6,
+   "e": 5202.72,
+   "spk": "me"
+  },
+  {
+   "w": "how",
+   "s": 5202.72,
+   "e": 5202.94,
+   "spk": "me"
+  },
+  {
+   "w": "he",
+   "s": 5202.94,
+   "e": 5203.14,
+   "spk": "me"
+  },
+  {
+   "w": "didn't",
+   "s": 5203.14,
+   "e": 5203.38,
+   "spk": "me"
+  },
+  {
+   "w": "see",
+   "s": 5203.38,
+   "e": 5203.62,
+   "spk": "me"
+  },
+  {
+   "w": "me,",
+   "s": 5203.62,
+   "e": 5204.2,
+   "spk": "me"
+  },
+  {
+   "w": "but",
+   "s": 5206.0,
+   "e": 5206.28,
+   "spk": "me"
+  },
+  {
+   "w": "he",
+   "s": 5206.28,
+   "e": 5206.7,
+   "spk": "me"
+  },
+  {
+   "w": "didn't.",
+   "s": 5207.28,
+   "e": 5208.0,
+   "spk": "me"
+  },
+  {
+   "w": "Hey,",
+   "s": 5208.36,
+   "e": 5208.9,
+   "spk": "me"
+  },
+  {
+   "w": "clip",
+   "s": 5209.62,
+   "e": 5209.94,
+   "spk": "me"
+  },
+  {
+   "w": "that.",
+   "s": 5209.94,
+   "e": 5210.4,
+   "spk": "me"
+  },
+  {
+   "w": "FINISHED!",
+   "s": 5198.4,
+   "e": 5199.6,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   5192.6,
+   5195.4,
+   "calm"
+  ],
+  [
+   5195.4,
+   5199.6,
+   "shocked"
+  ],
+  [
+   5199.6,
+   5211.4,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-14_walked_right_past_me_finisher",
+ "caption": "He walked right past me. Didn't see me at all. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}
