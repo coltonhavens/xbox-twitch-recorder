@@ -565,3 +565,34 @@ Twitch mutes stretches of a VOD (copyright audio): those HLS pieces are named `N
 - small.en without VAD hallucinates "death of death" over game noise: use medium.en with vad_filter on short windows.
 - Same day: VOD 2958701826 (2 Domination defeats) and 2958722806 (S&D defeat 3-6) were skimmed only, nothing strong; marked done.
 - Ran in ~35 min: 1 edit (not a big day: other games were defeats, game 2/4 BEST PLAY went to enemies).
+
+## FULL GAME KILL REEL (Colton Dec 15 2026: "Love it!! When I have games that have 10 kills or more let's do this")
+Standing format for EVERY game where the end screen (placement / VICTORY / After Action) shows 10+ kills for him.
+Approved example: VOD 2958802160 Rebirth Resurgence, 19 kills, 4TH PLACE -> gamehype/dec14_rebirth_19kill/
+(build2.py = pieces/captions/cartoon/audio, build3.py = kill windows + counter + slow-mo, build4.py = hard cuts + drop,
+build5.py = airstrike + music; FINAL = v5, 3:57). 16:9 for YouTube MRHYPE 420 only (not TikTok/IG).
+Order and rules (from Colton's 5 rounds of notes on that video):
+1. HOOK ~15-20 s: 3 of the best moments of the game, real time, best last (multi-kill, sniper down + his hype line,
+   snowball/odd-weapon down + his line). Title on the first piece: "MY <N> KILL <MAP/MODE> GAME" / "THE FULL GAME".
+   Never put a weak/messy kill in the hook. Never open on the placement/stats screen.
+2. THE DROP ~10 s real time (so viewers know the game started). Skip the lobby/plane talk.
+3. Then ONLY the fights: each kill window = ~3 s before the first shot -> ~2 s after the last down/kill; windows less
+   than 3 s apart merge. Everything else is CUT (hard cut, no fast-forward). His real lines play whole.
+4. KILL COUNTER top-right ("KILLS" + big yellow number) ticking on each of HIS eliminations from the kill feed
+   (his gamertag on the LEFT, no down/shoe icon after the weapon icon = elimination; shoe icon = down). Read every
+   kill by eye on feed crops (feedscan.py + 1 fps crops). If fewer kills are visible than the end screen says, the
+   counter stays honest and jumps to the game's total on the stats screen; tell Colton the visible count.
+5. SLOW-MO (0.5x) on multi-kill finishes (doubles/triples) and standout finishes (e.g. snowball triple).
+6. Killstreaks he calls in (airstrike / bombing run banner with his name): show the call-in + an "AIRSTRIKE!" callout,
+   and kill-feed magnifier on the killstreak downs/kills ("AIRSTRIKE KILL!").
+7. House framework throughout: his lines boosted ~7-11 dB over the game, 3D rasta captions (swears starred),
+   DOWN!/DOUBLE! callouts on the shot, kill-feed magnifier on multi-kills, MrHype420 cartoon reacting (SMOKED on
+   sniper downs), PLAY WITH ME tag + mrhype420.com end card.
+8. MUSIC: N2 dubstep bed under everything (~0.30), ducked to ~0.04 under his lines, first drop on a hook kill,
+   fade out before the end card.
+9. End: his last fight -> death/placement screen with his own line about the game -> end card.
+Deliver: 1080p master under 400 MB (chat upload limit; ~5-6 Mbps) for direct YouTube upload + 720p 2-pass copy
+under 90 MB for GoHighLevel. Drive connector can't upload files over ~7 MB, so deliver in chat.
+Detection kit: scan.py (yellow banner onsets = ENEMY DOWNED / TEAMMATE / killstreak banners), feedscan.py (his
+gamertag lines + shoe-icon white-pixel test), medium.en word timings in short windows (small.en drifts).
+Mark the game in ledger.json (vods.<id>.clipped) so the nightly clipper never re-cuts it.
