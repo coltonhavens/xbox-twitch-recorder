@@ -5152,7 +5152,7 @@
 "sheet": "2958962421_715.jpg",
 "vod": "2958962421",
 "used_clip": [],
-"verified": false
+"verified": true
 },
 {
 "t_first": 1176.67,
@@ -5166,7 +5166,7 @@
 "source": "banner",
 "vod": "2958962421",
 "used_clip": [],
-"verified": false
+"verified": true
 },
 {
 "t_first": 1547.67,
@@ -5180,7 +5180,7 @@
 "source": "banner",
 "vod": "2958962421",
 "used_clip": [],
-"verified": false
+"verified": true
 },
 {
 "t_first": 3390.67,
@@ -5195,7 +5195,9 @@
 "sheet": "2958962421_3390.jpg",
 "vod": "2958962421",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": "2026-12-15_four_sniper_downs_then_in_trouble",
+"note": "2 real downs; same life as 3406 entry = 4 sniper downs"
 },
 {
 "t_first": 3406.0,
@@ -5211,7 +5213,9 @@
 "sheet": "2958962421_3406.jpg",
 "vod": "2958962421",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": "2026-12-15_four_sniper_downs_then_in_trouble",
+"note": "2 real downs (3rd line was TEAMMATE DOWN)"
 },
 {
 "t_first": 4175.0,
@@ -5225,7 +5229,8 @@
 "source": "banner",
 "vod": "2958962421",
 "used_clip": [],
-"verified": false
+"verified": true,
+"note": "2 real downs"
 }
 ],
 "oneshots": [
@@ -9027,7 +9032,7 @@
 "banner": "\u2014\u2014_\u2014\u2014\u2014\u2014\u2014 EOS | @ ENEMY, DOWNED : fF BOOM",
 "source": "sniper banner",
 "vod": "2958962421",
-"verified": false
+"verified": true
 },
 {
 "t": 1186.0,
@@ -9035,7 +9040,8 @@
 "banner": "@ INEM DowneD Ge) barkcossack .",
 "source": "sniper banner",
 "vod": "2958962421",
-"verified": false
+"verified": false,
+"rejected": "not a confirmed one-shot"
 },
 {
 "t": 1500.0,
@@ -9043,7 +9049,8 @@
 "banner": ", 2: ae (y) ENEMY SDOWNED i ZZ y Uone PA",
 "source": "sniper banner",
 "vod": "2958962421",
-"verified": false
+"verified": false,
+"rejected": "not a confirmed one-shot"
 },
 {
 "t": 1724.33,
@@ -9051,7 +9058,7 @@
 "banner": "@) ENEMY DOWNED,\u00bb E cM ~FRESH-NU GGET420",
 "source": "sniper banner",
 "vod": "2958962421",
-"verified": false
+"verified": true
 },
 {
 "t": 1794.67,
@@ -9059,7 +9066,8 @@
 "banner": ": \u2014\u2014. ee oe) (a) El DOWNED _ \u2014$) wy",
 "source": "sniper banner",
 "vod": "2958962421",
-"verified": false
+"verified": false,
+"rejected": "not a confirmed one-shot"
 },
 {
 "t": 3390.67,
@@ -9067,7 +9075,8 @@
 "banner": "= 7 -_ | - : ee ae \u2018@) ENEMY, DOWNED = P",
 "source": "sniper banner",
 "vod": "2958962421",
-"verified": false
+"verified": false,
+"rejected": "not a confirmed one-shot"
 },
 {
 "t": 3416.0,
@@ -9075,7 +9084,8 @@
 "banner": "a | . ; \u2014\u2014 \u2014\u2014 AE Gp) ENEMY. DOWNED # S L",
 "source": "sniper banner",
 "vod": "2958962421",
-"verified": false
+"verified": true,
+"used_in": "2026-12-15_four_sniper_downs_then_in_trouble"
 },
 {
 "t": 3421.33,
@@ -9083,7 +9093,8 @@
 "banner": "1 7 ay AMMATE DOWN | * | | (aig) HAVEN a",
 "source": "sniper banner",
 "vod": "2958962421",
-"verified": false
+"verified": false,
+"rejected": "not a confirmed one-shot"
 },
 {
 "t": 4203.67,
@@ -9091,7 +9102,8 @@
 "banner": "(o> ENEMY DOWNED = BANANAPEEL Be",
 "source": "sniper banner",
 "vod": "2958962421",
-"verified": false
+"verified": false,
+"rejected": "not a confirmed one-shot"
 }
 ]
 }

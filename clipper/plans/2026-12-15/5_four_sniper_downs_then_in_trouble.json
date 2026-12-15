@@ -1,0 +1,154 @@
+{
+ "type": "montage",
+ "style": "personality_join",
+ "music": false,
+ "vod": "2958962421",
+ "title": "4 sniper downs in 25 sec\nthen \"I'm in TROUBLE\"",
+ "setup": "Just respawned with a sniper...",
+ "meaning": "Warzone Resurgence, Mosin-Nagant, one life: crazyrojo sniped out of his parachute (~3390.7), speedyZEUS down (~3394.8), SeatheMorn finished through the window (~3401.2), EmeraldEye down + squad wiped while almost dead (~3405.4), ZeroIvano one-shot + squad wiped (~3415.2). Joined to 27 s later in the same life: 'Oh, boys, I'm in trouble. Oh f***', he dies, then spectating: 'I like a challenge.'",
+ "name": "2026-12-15_four_sniper_downs_then_in_trouble",
+ "caption": "Four sniper downs in 25 seconds. Then I was in trouble. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming",
+ "kills": [
+  {
+   "vod": "2958962421",
+   "hit": 3390.7,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 2.3,
+   "post": 1.5
+  },
+  {
+   "vod": "2958962421",
+   "hit": 3394.8,
+   "label": "2 DOWN!",
+   "refined": true,
+   "pre": 2,
+   "post": 1.5
+  },
+  {
+   "vod": "2958962421",
+   "hit": 3401.2,
+   "label": "FINISHED!",
+   "refined": true,
+   "pre": 1.5,
+   "post": 1.5
+  },
+  {
+   "vod": "2958962421",
+   "hit": 3405.4,
+   "label": "3 DOWN!",
+   "refined": true,
+   "pre": 1.5,
+   "post": 1.5
+  },
+  {
+   "vod": "2958962421",
+   "hit": 3406.35,
+   "label": "SQUAD WIPED!",
+   "refined": true,
+   "pre": 0.5,
+   "post": 1.15
+  },
+  {
+   "vod": "2958962421",
+   "hit": 3415.2,
+   "label": "ONE SHOT!",
+   "refined": true,
+   "pre": 1.4,
+   "post": 1.0
+  },
+  {
+   "vod": "2958962421",
+   "hit": 3416.1,
+   "label": "4 DOWN!",
+   "refined": true,
+   "pre": 0.5,
+   "post": 1.3
+  },
+  {
+   "vod": "2958962421",
+   "hit": 3443.4,
+   "label": "",
+   "refined": true,
+   "pre": 0,
+   "post": 8.5,
+   "words": [
+    [
+     "Oh,",
+     3444.98,
+     3445.6
+    ],
+    [
+     "boys,",
+     3446.3,
+     3446.95
+    ],
+    [
+     "I'm",
+     3447.0,
+     3447.14
+    ],
+    [
+     "in",
+     3447.14,
+     3447.24
+    ],
+    [
+     "trouble.",
+     3447.24,
+     3447.8
+    ],
+    [
+     "Oh,",
+     3448.44,
+     3449.0
+    ],
+    [
+     "f***.",
+     3449.0,
+     3449.5
+    ],
+    [
+     "Oh,",
+     3450.58,
+     3451.3
+    ],
+    [
+     "f***.",
+     3451.3,
+     3451.85
+    ]
+   ]
+  },
+  {
+   "vod": "2958962421",
+   "hit": 3467.4,
+   "label": "",
+   "refined": true,
+   "pre": 0,
+   "post": 1.35,
+   "words": [
+    [
+     "I",
+     3467.7,
+     3467.87
+    ],
+    [
+     "like",
+     3467.87,
+     3468.1
+    ],
+    [
+     "a",
+     3468.11,
+     3468.25
+    ],
+    [
+     "challenge.",
+     3468.27,
+     3468.7
+    ]
+   ]
+  }
+ ]
+}

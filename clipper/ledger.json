@@ -974,6 +974,32 @@
   "2958722806": {
    "transcribed": true,
    "clipped": []
+  },
+  "2958962421": {
+   "transcribed": true,
+   "clipped": [
+    [
+     3388.4,
+     3407.5,
+     "four_sniper_downs_then_in_trouble (piece 1)"
+    ],
+    [
+     3413.8,
+     3417.4,
+     "four_sniper_downs_then_in_trouble (piece 2)"
+    ],
+    [
+     3443.4,
+     3451.9,
+     "four_sniper_downs_then_in_trouble (line: I'm in trouble)"
+    ],
+    [
+     3467.4,
+     3468.75,
+     "four_sniper_downs_then_in_trouble (line: I like a challenge)"
+    ]
+   ],
+   "note": "Dec 14 evening stream (85 min, Warzone Resurgence). 720p 2.86 Mbps average (still low). Muted 360-540. Transcribed (small.en VAD) 2026-12-15. Every scan candidate checked by eye. Unused: pistol triple 706/715.2/721.7 (silent; make it a clip next), snowball double 4175/4180 (teammate HAVENS07 also down), 1176.5/1186 double then 'You bought me back... show them what I did... but I got like three of them' 1205-1276. Not one-shots after mag check: 1500 (2 shots), 1794 + 4203 (snowball finished the down). 4708-4960 family/private talk: never use."
   }
  },
  "headshots": {
@@ -1428,6 +1454,85 @@
    "weapon": "SMG",
    "his_line": "Ahahaha! Snowball! (VOD 2177.9)",
    "used_in": "kill reel v5"
+  },
+  {
+   "vod": "2958962421",
+   "game": "Resurgence (green fence yard)",
+   "t_first": 3390.7,
+   "t_last": 3415.2,
+   "n": 4,
+   "kind": "4 sniper downs + 1 finish in one life, squads wiped",
+   "victims": [
+    "crazyrojo",
+    "speedyZEUS",
+    "EmeraldEye",
+    "ZeroIvano"
+   ],
+   "weapon": "Mosin-Nagant",
+   "his_line": "Oh, boys, I'm in trouble (VOD 3445) / I like a challenge (VOD 3467.7)",
+   "used_in": "2026-12-15_four_sniper_downs_then_in_trouble",
+   "note": "SeatheMorn finished 3401.2 (TorrienZ123 downed him)"
+  },
+  {
+   "vod": "2958962421",
+   "game": "Rebirth Resurgence",
+   "t_first": 705.8,
+   "t_last": 721.6,
+   "n": 3,
+   "kind": "pistol triple",
+   "victims": [
+    "rampant_plum",
+    "Fishing_Beaver",
+    "suPerwood"
+   ],
+   "weapon": "pistol",
+   "his_line": null,
+   "used_in": null
+  },
+  {
+   "vod": "2958962421",
+   "game": "Resurgence",
+   "t_first": 1176.5,
+   "t_last": 1186.0,
+   "n": 2,
+   "kind": "sniper double",
+   "victims": [
+    "boom_strawberry",
+    "barkcossack"
+   ],
+   "weapon": "Mosin-Nagant",
+   "his_line": "But I got like three of them (VOD 1273.5)",
+   "used_in": null
+  },
+  {
+   "vod": "2958962421",
+   "game": "Resurgence",
+   "t_first": 1547.3,
+   "t_last": 1557.2,
+   "n": 2,
+   "kind": "snowball double",
+   "victims": [
+    "Black_Armor",
+    "your_firstcabin"
+   ],
+   "weapon": "snowball",
+   "his_line": null,
+   "used_in": null
+  },
+  {
+   "vod": "2958962421",
+   "game": "Resurgence",
+   "t_first": 4175.0,
+   "t_last": 4180.0,
+   "n": 2,
+   "kind": "snowball double",
+   "victims": [
+    "xxPricedArryx",
+    "mustard_edward"
+   ],
+   "weapon": "snowball",
+   "his_line": null,
+   "used_in": null
   }
  ],
  "oneshots": [
@@ -1456,6 +1561,45 @@
    "his_line": null,
    "used_in": "kill reel v5",
    "note": "one-shot not yet confirmed by mag count"
+  },
+  {
+   "vod": "2958962421",
+   "game": "Resurgence",
+   "t_shot": 1017.6,
+   "t_down": 1018.0,
+   "victim": "boom_strawberry",
+   "weapon": "Mosin-Nagant",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": null,
+   "note": "mag count dropped once (checked by eye)"
+  },
+  {
+   "vod": "2958962421",
+   "game": "Resurgence",
+   "t_shot": 1724.0,
+   "t_down": 1724.3,
+   "victim": "Fresh-Nugget420",
+   "weapon": "Mosin-Nagant",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": null,
+   "note": "mag count dropped once (checked by eye)"
+  },
+  {
+   "vod": "2958962421",
+   "game": "Resurgence",
+   "t_shot": 3415.2,
+   "t_down": 3415.45,
+   "victim": "ZeroIvano",
+   "weapon": "Mosin-Nagant",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": "I like a challenge (VOD 3467.7)",
+   "used_in": "2026-12-15_four_sniper_downs_then_in_trouble",
+   "note": "mag count dropped once (checked by eye)"
   }
  ],
  "scan_pool": {
