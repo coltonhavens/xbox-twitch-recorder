@@ -58,9 +58,10 @@ ms=96.05-TH
 mv=(f"if(between(t,{FA:.3f},{FZ:.3f}),0.42*(1-(t-{FA:.3f})/{FZ-FA:.3f}),if(between(t,{FZ:.3f},{TH:.3f}),0,"
     f"if(gt({duck},0),0.03,if(lt(t,{TH:.3f}),0.42,if(lt(t,{TH+8*BL:.3f}),0.85,0.5)))))")
 gv=f"if(between(t,{B['dumb'][3]+0.68:.3f},{B['dumb'][3]+1.14:.3f}),0,if(gt({duck},0),0.03,if(between(t,{FZ:.3f},{TH:.3f}),0.3,0.8)))"
-fc=[f"[1:a]aresample=48000,atrim=start={max(0,ms):.3f},asetpts=PTS-STARTPTS,atrim=0:{int((107.9-ms)/BL)*BL:.4f}[mA]",
+NB=49  # first 21 s from the loud drop section (13.73), then the build into the 96.05 drop; N2 goes silent at 57-67 s and ends at ~104 s
+fc=[f"[1:a]aresample=48000,asplit=2[m1][m2];[m1]atrim=start=13.73,asetpts=PTS-STARTPTS,atrim=0:{NB*BL:.4f}[mP];[m2]atrim=start={ms+NB*BL:.3f},asetpts=PTS-STARTPTS,atrim=0:{TH+16*BL-NB*BL:.4f}[mA]",
     f"[2:a]aresample=48000,atrim=start=13.73,asetpts=PTS-STARTPTS[mB]",
-    f"[mA][mB]concat=n=2:v=0:a=1,volume='{mv}':eval=frame,afade=t=out:st={TOT-1.6:.2f}:d=1.6[mus]",
+    f"[mP][mA][mB]concat=n=3:v=0:a=1,volume='{mv}':eval=frame,afade=t=out:st={TOT-1.6:.2f}:d=1.6[mus]",
     f"[0:a]volume='{gv}':eval=frame[g]"]
 ins=["[g]","[mus]"]; args=["-i","game.mp4","-i",MUS,"-i",MUS]; k=3
 for n,(g,s,dd,at,ws) in B.items():

@@ -643,3 +643,6 @@ From the scan pool (ledger "scan_pool" -> scan_results/2026-12-15_backfill.json)
 - 2 CPUs: extract G with -preset ultrafast; run reels in the background with nohup (10 min command limit); do not run two
   encodes at once at the end. Whole run ~1.5 h for 3 videos.
 - Skipped by rule: VOD 2959549470 (593 s, under 10 minutes). VOD 2958962421 still owes 3 kill reels (see ledger note): not in done.json.
+- N2 music gaps: the track is near silent at 57-67 s and ends at ~104 s. With the finish on the 96.05 drop, play 13.73 s onward for
+  the first ~21 s, then jump to the build (see dec15_snowball_win/post.py, NB), and loop back to 13.73 about 16 beats after the drop.
+  Check with a 0.5 s RMS pass; swap.py replaces only the audio in finished files.
