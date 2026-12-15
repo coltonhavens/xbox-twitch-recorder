@@ -597,3 +597,17 @@ Detection kit: scan.py (yellow banner onsets = ENEMY DOWNED / TEAMMATE / killstr
 gamertag lines + shoe-icon white-pixel test), medium.en word timings in short windows (small.en drifts).
 Mark the game in ledger.json (vods.<id>.clipped) so the nightly clipper never re-cuts it.
 Before building one, check ledger.json vods.<id>.clipped: a game already marked "FULL GAME" is done (VOD 2958802160's 19-kill Rebirth game, VOD 1893-2545, is done: v5 delivered Dec 15). Never build it twice.
+
+## MULTI-KILL HUNT + POOL (Colton Dec 15: "you should always be looking for triple kills... every day, and organizing")
+Every nightly run, for EVERY new stream (not just the clip candidates):
+1. Scan the whole stream for multi-kills: yellow banner onsets top-right (gamehype/dec14_rebirth_19kill/scan.py on the
+   stream, 4 fps) + his kill-feed lines (feedscan.py: his gamertag on the LEFT; shoe icon = down, no shoe = kill).
+   Multiplayer: his gold/teal name in the feed + medals (DOUBLE KILL / TRIPLE KILL / KILLCHAIN). Check each by eye.
+2. Log every double, triple, quad, squad wipe, collateral and killstreak (airstrike/bombing run) multi-down into
+   ledger.json "multikills": {"vod","game","t_first","t_last","n","kind","victims":[..],"weapon","his_line":"text + VOD
+   time or null","used_in":null}. Fill used_in when a clip/montage/hype edit/kill reel uses it.
+3. Triples and better ALWAYS become a clip (they come first, ahead of the 3-clip quota's other picks): one continuous
+   window if he talks during/after it; otherwise join his best real line about it from the same stream (Dec 13
+   "moment must be in the clip" join format). No line at all -> still clip it with callouts, and say so in the report.
+   Doubles are clips when they are fast (<=10 s, SPEED RULE) or have a line; the rest stay in the pool for montages.
+4. Report a one-line tally per stream: "Multi-kills: X doubles, Y triples, Z quads (pool now N unused)".
