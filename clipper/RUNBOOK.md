@@ -619,3 +619,15 @@ Backfill (Dec 15): scan_multikills.py + .github/workflows/scan-multikills.yml sc
 copies) in parallel; candidates in scan_results/2026-12-15_backfill.json (ledger "scan_pool"). Nightly runs: pull
 unused verified-by-eye triples+ from that pool when a night has no fresh triple. New scans: push
 clipper/scanjobs/<name>.json {"vods": [...]} and download the scan-<vod> artifacts.
+
+## POOL CLIPS + POOL MONTAGES (Colton Dec 15: "these can be their own clips then montage clips of a few all together")
+From the scan pool (ledger "scan_pool" -> scan_results/2026-12-15_backfill.json) and ledger "multikills"/"oneshots":
+- OWN CLIPS: every night, if no fresh triple came from the new stream, make 1 clip from an unused pool triple-or-better
+  (best first: fastest span, most downs, has his voice). Check it by eye first (contact sheet in the scan-<vod>
+  artifact, or a preview window + kill feed): real downs, his downs, count right. Voice rule: use his line from that
+  fight if there is one, else join his best real line about it from the same stream, else callouts only (say so).
+- MONTAGES: on MULTI-KILL MONDAY and TRIPLE THREAT THURSDAY (post days, Mountain time) add 1 montage of 3-4 pool
+  triples (each one fight, played whole, real time, from different games; kill montage v2 format: no music, his line
+  at least every 3 kills; headline "<DAY NAME>\nTRIPLE KILL MONTAGE"). On SNIPER FRIDAY a montage of 4-6 verified
+  one-shot downs from "oneshots" (check the mag count drops once). Montages count toward the night's 3-5 clips.
+- Mark verified + used_in in the pool for everything used; never use the same multi-kill twice within 2 weeks.
