@@ -159,15 +159,25 @@ def draw_memes(img, T):
         d.text((x0 + 150 - tw / 2, y0 - 70), label, font=meme_font, fill=col[:3] + (int(255 * alpha),),
                stroke_width=8, stroke_fill=(0, 0, 0, int(255 * alpha)))
 
+# kill-feed / banner blow-ups (Colton Dec 15: "you didn't show the kill feed so it looks like I just got one kill"):
+# the square crop cuts off both screen edges, so show them as a big panel across the top of the gameplay.
+BOXES = {"feed": (8, 390, 290, 88, 1010, 306), "banner": (1026, 74, 240, 60, 840, 210)}   # x, y, w, h at 720p -> shown w, h
+ZOOMS = spec.get("zooms") or []
+zfc = ""; vsrc = "base"
+for i, z in enumerate(ZOOMS):
+    x, y, w_, h_, ow, oh = BOXES[z["box"]]
+    zfc += (f";[z{i}]crop={w_}:{h_}:{x}:{y},scale={ow}:{oh}:flags=lanczos,eq=contrast=1.25:saturation=1.3,unsharp=5:5:0.8,"
+            f"pad={ow + 12}:{oh + 12}:6:6:color=0x29B6D8[zz{i}];[{vsrc}][zz{i}]overlay=(W-w)/2:{GAME_Y + 14}:enable='between(t,{z['t0'] - START:.2f},{z['t1'] - START:.2f})'[zb{i}]")
+    vsrc = f"zb{i}"
 ff = subprocess.Popen([
     "ffmpeg", "-loglevel", "error", "-y", "-ss", str(START), "-t", str(END - START), "-i", SRC,
     "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
     *[a for m in MEMES for a in ("-i", os.path.join(HERE, "music", MEME_KINDS[m["kind"]][3]))],
     "-filter_complex",
-    f"[0:v]fps={FPS},scale=1280:720,split[a][b];"
+    f"[0:v]fps={FPS},scale=1280:720,split={2 + len(ZOOMS)}[a][b]" + "".join(f"[z{i}]" for i in range(len(ZOOMS))) + ";"
     f"[a]scale=-2:{H},crop={W}:{H},gblur=sigma=30,eq=brightness=-0.15[bg];"
     f"[b]crop=720:720:280:0,scale={W}:{W}:flags=lanczos,unsharp=5:5:0.8:3:3:0.0[fg];"
-    f"[bg][fg]overlay=0:{GAME_Y}[base];[base][1:v]overlay=0:0:format=auto[v]"
+    f"[bg][fg]overlay=0:{GAME_Y}[base]{zfc};[{vsrc}][1:v]overlay=0:0:format=auto[v]"
     + "".join(f";[{i + 2}:a]aresample=48000,adelay={int((m['t'] - START) * 1000)}|{int((m['t'] - START) * 1000)},volume=0.8[m{i}]" for i, m in enumerate(MEMES))
     + (f";[0:a]aresample=48000[g];[g]" + "".join(f"[m{i}]" for i in range(len(MEMES))) + f"amix=inputs={len(MEMES) + 1}:normalize=0:duration=first[aout]" if MEMES else ""),
     "-map", "[v]", "-map", "[aout]" if MEMES else "0:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",

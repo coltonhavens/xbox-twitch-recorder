@@ -646,3 +646,17 @@ From the scan pool (ledger "scan_pool" -> scan_results/2026-12-15_backfill.json)
 - N2 music gaps: the track is near silent at 57-67 s and ends at ~104 s. With the finish on the 96.05 drop, play 13.73 s onward for
   the first ~21 s, then jump to the build (see dec15_snowball_win/post.py, NB), and loop back to 13.73 about 16 beats after the drop.
   Check with a 0.5 s RMS pass; swap.py replaces only the audio in finished files.
+
+## SHOW THE WHOLE STORY (Colton, Dec 15 2026, overrides anything above) — every clip, nightly clips included
+About 2026-12-15_airstrike_look_at_me_wiping: "First of all you didn't show that I sent an airstrike and then you didn't show the
+kill feed so it looks like I just got one kill and then I celebrated. You have to put in the full context of the clip for the
+clips to make sense, not just me shouting and then I'm excited about things."
+1. CAUSE -> RESULT -> REACTION, all on screen. If the clip is about an airstrike / bombing run / killstreak / trap, it must SHOW him
+   calling it in (marker in hand + the game's "BOMBING RUN <his name>" banner), then the kills, then his line.
+2. The viewer must be able to COUNT the kills he's celebrating. Kills that happen off screen (airstrikes) or 2+ kills: blow up the
+   kill feed while the lines are there. The nightly 720 crop cuts off the kill feed AND the top-right banners, so nobody ever sees them
+   unless you add a "zooms" entry.
+3. Setup and kills far apart? Join them with "pieces" and cut the waiting. Never drop the setup to save seconds.
+4. Before rendering, watch it muted as a stranger: what did he do, how many did he get, why is he hyped? If any answer is missing, fix it.
+render_plan.py now takes "pieces" (joined windows), "zooms" (box "feed" or "banner") and "bleep". Example:
+gamehype/dec15_airstrike_fix/plan.json (the fixed airstrike clip). Not in plans/ on purpose: it is not queued to post.

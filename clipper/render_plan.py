@@ -9,7 +9,11 @@ plan JSON:
   "words": [{"w","s","e","spk"}],     # VOD seconds (small.en word timings); spk: me (default) | team | enemy
   "fix": {"wrong": "right"},
   "moods": [[from, to, "calm|rage|shocked|sad|laugh"]],     # VOD seconds
-  "name": "2026-11-16_tryhard_vs_bots" }
+  "name": "2026-11-16_tryhard_vs_bots",
+  # optional (Dec 15, Colton: "put in the full context"):
+  "pieces": [[a,b],[c,d]],            # VOD seconds, joined in order (setup, then payoff); replaces start/end
+  "zooms": [{"t0","t1","box":"feed"|"banner"}],   # VOD seconds: blow up the kill feed / top-right banner (the 720 crop hides both)
+  "bleep": [[s,e]] }                  # VOD seconds: tone over a swear
 usage: render_plan.py PLAN.json OUTDIR   -> OUTDIR/<name>.mp4 (TikTok-ready, ~3 Mbps)"""
 import json, os, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -21,18 +25,44 @@ if plan.get("type") == "streak":                       # sniper streak: one unbr
 if plan.get("type") == "montage":                      # beat-synced kill montage: its own renderer
     subprocess.run(["python3", os.path.join(HERE, "make_montage.py"), sys.argv[1], outdir], check=True)
     raise SystemExit(0)
-S, E = float(plan["start"]), float(plan["end"])
-if not [w for w in plan["words"] if S <= w["s"] < E]:
+PIECES = [[float(a), float(b)] for a, b in plan.get("pieces") or [[plan["start"], plan["end"]]]]
+TOTAL = sum(b - a for a, b in PIECES)
+def rel(t):
+    """VOD seconds -> seconds in the joined clip (None if that moment is not in any piece)"""
+    off = 0.0
+    for a, b in PIECES:
+        if a <= t <= b: return round(off + t - a, 2)
+        off += b - a
+if not [w for w in plan["words"] if rel(w["s"]) is not None]:
     raise SystemExit(f"{plan['name']}: no captions. Every clip needs on-screen captions (his words, or callouts like DOWN!/DOUBLE KILL!)")
 with tempfile.TemporaryDirectory() as d:
-    win = os.path.join(d, "window.mp4")
-    subprocess.run(["python3", os.path.join(HERE, "twitch_fetch.py"), "window", str(plan["vod"]), str(S), str(E), win], check=True)
+    win = os.path.join(d, "window.mp4"); parts = []
+    for i, (a, b) in enumerate(PIECES):
+        f = os.path.join(d, f"p{i}.mp4"); parts.append(f)
+        subprocess.run(["python3", os.path.join(HERE, "twitch_fetch.py"), "window", str(plan["vod"]), str(a), str(b), f], check=True)
+    bl = "+".join(f"between(t,{rel(x):.2f},{rel(y):.2f})" for x, y in plan.get("bleep", []))
+    if len(parts) == 1 and not bl:
+        os.replace(parts[0], win)
+    else:
+        n = len(parts)
+        fc = "".join(f"[{i}:v]fps=30,scale=1280:720,setsar=1,trim=0:{b - a:.3f},setpts=PTS-STARTPTS[v{i}];"
+                     f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{b - a:.3f},asetpts=PTS-STARTPTS[a{i}];" for i, (a, b) in enumerate(PIECES))
+        fc += "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][a]"
+        if bl:
+            fc += (f";[a]volume='if(gt({bl},0),0,1)':eval=frame[q];sine=f=1000:r=48000:d={TOTAL:.3f},volume='if(gt({bl},0),0.35,0)':eval=frame,"
+                   "aformat=channel_layouts=stereo[s];[q][s]amix=inputs=2:normalize=0:duration=first[a2]")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", *[x for f in parts for x in ("-i", f)], "-filter_complex", fc, "-map", "[v]",
+                        "-map", "[a2]" if bl else "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-c:a", "aac", "-b:a", "192k", win], check=True)
+    moods = []; off = 0.0
+    for a, b in PIECES:
+        moods += [[off + max(lo, a) - a, off + min(hi, b) - a, m] for lo, hi, m in plan["moods"] if hi > a and lo < b]; off += b - a
     cont = {
-        "vod": win, "a": 0.0, "b": E - S, "title": plan["title"], "fix": plan.get("fix", {}), "setup": plan.get("setup"),
+        "vod": win, "a": 0.0, "b": TOTAL, "title": plan["title"], "fix": plan.get("fix", {}), "setup": plan.get("setup"), "setup_until": plan.get("setup_until"),
         "realtime": plan.get("type", "gameplay") == "gameplay",
-        "words": [{"w": w["w"], "s": round(w["s"] - S, 2), "e": round(w["e"] - S, 2), "spk": w.get("spk", "me")} for w in plan["words"] if S <= w["s"] < E],
-        "moods": [[lo - S, hi - S, m] for lo, hi, m in plan["moods"]],
-        "memes": [{"t": round(m["t"] - S, 2), "kind": m["kind"]} for m in plan.get("memes", []) if S <= m["t"] < E],
+        "words": [{"w": w["w"], "s": rel(w["s"]), "e": round(rel(w["s"]) + w["e"] - w["s"], 2), "spk": w.get("spk", "me")} for w in plan["words"] if rel(w["s"]) is not None],
+        "moods": moods,
+        "memes": [{"t": rel(m["t"]), "kind": m["kind"]} for m in plan.get("memes", []) if rel(m["t"]) is not None],
+        "zooms": [{"t0": rel(z["t0"]), "t1": round(rel(z["t0"]) + z["t1"] - z["t0"], 2), "box": z["box"]} for z in plan.get("zooms", [])],
         "out": os.path.join(d, "full.mp4"), "tmp": os.path.join(d, "c"),
     }
     json.dump(cont, open(os.path.join(d, "cont.json"), "w"))

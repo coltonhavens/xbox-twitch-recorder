@@ -1,0 +1,172 @@
+{
+ "vod": "2958802160",
+ "title": "CALLED IN AN AIRSTRIKE\n3 DOWN IN 2 SECONDS",
+ "setup": "Calling in the airstrike...",
+ "meaning": "Rebirth Resurgence: his bombing run downs Moxle8569 and Big CERTIFIED (feed: jet icon, ~VOD 2062.5), he downs and finishes konix with the SMG (~2063.5), BLOODTHIRSTY 5th kill medal, then: 'Let's go, look at me f***ing wiping b*****s, dude.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "BOMBING",
+   "s": 2049.2,
+   "e": 2049.7,
+   "spk": "callout"
+  },
+  {
+   "w": "RUN",
+   "s": 2049.7,
+   "e": 2050.2,
+   "spk": "callout"
+  },
+  {
+   "w": "INCOMING!",
+   "s": 2050.2,
+   "e": 2051.0,
+   "spk": "callout"
+  },
+  {
+   "w": "AIRSTRIKE:",
+   "s": 2062.6,
+   "e": 2063.0,
+   "spk": "callout"
+  },
+  {
+   "w": "2",
+   "s": 2063.0,
+   "e": 2063.2,
+   "spk": "callout"
+  },
+  {
+   "w": "DOWN!",
+   "s": 2063.2,
+   "e": 2063.6,
+   "spk": "callout"
+  },
+  {
+   "w": "3",
+   "s": 2063.95,
+   "e": 2064.2,
+   "spk": "callout"
+  },
+  {
+   "w": "DOWN!",
+   "s": 2064.2,
+   "e": 2065.4,
+   "spk": "callout"
+  },
+  {
+   "w": "Let's",
+   "s": 2067.86,
+   "e": 2068.42,
+   "spk": "me"
+  },
+  {
+   "w": "go,",
+   "s": 2068.42,
+   "e": 2068.76,
+   "spk": "me"
+  },
+  {
+   "w": "look",
+   "s": 2068.88,
+   "e": 2068.92,
+   "spk": "me"
+  },
+  {
+   "w": "at",
+   "s": 2068.92,
+   "e": 2069.02,
+   "spk": "me"
+  },
+  {
+   "w": "me",
+   "s": 2069.02,
+   "e": 2069.16,
+   "spk": "me"
+  },
+  {
+   "w": "f***ing",
+   "s": 2069.16,
+   "e": 2069.48,
+   "spk": "me"
+  },
+  {
+   "w": "wiping",
+   "s": 2069.48,
+   "e": 2069.88,
+   "spk": "me"
+  },
+  {
+   "w": "b*****s,",
+   "s": 2069.88,
+   "e": 2070.34,
+   "spk": "me"
+  },
+  {
+   "w": "dude.",
+   "s": 2070.48,
+   "e": 2070.9,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   2047.0,
+   2062.5,
+   "calm"
+  ],
+  [
+   2062.5,
+   2067.5,
+   "shocked"
+  ],
+  [
+   2067.5,
+   2072.0,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-15_airstrike_full_context_v2",
+ "caption": "Called in the airstrike, cleaned up the rest. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming",
+ "pieces": [
+  [
+   2047.5,
+   2051.3
+  ],
+  [
+   2060.9,
+   2065.6
+  ],
+  [
+   2067.3,
+   2071.4
+  ]
+ ],
+ "setup_until": 1.6,
+ "zooms": [
+  {
+   "t0": 2049.2,
+   "t1": 2051.25,
+   "box": "banner"
+  },
+  {
+   "t0": 2062.75,
+   "t1": 2065.6,
+   "box": "feed"
+  },
+  {
+   "t0": 2067.35,
+   "t1": 2068.9,
+   "box": "feed"
+  }
+ ],
+ "bleep": [
+  [
+   2069.22,
+   2069.44
+  ],
+  [
+   2069.94,
+   2070.24
+  ]
+ ]
+}
