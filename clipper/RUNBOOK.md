@@ -596,3 +596,4 @@ under 90 MB for GoHighLevel. Drive connector can't upload files over ~7 MB, so d
 Detection kit: scan.py (yellow banner onsets = ENEMY DOWNED / TEAMMATE / killstreak banners), feedscan.py (his
 gamertag lines + shoe-icon white-pixel test), medium.en word timings in short windows (small.en drifts).
 Mark the game in ledger.json (vods.<id>.clipped) so the nightly clipper never re-cuts it.
+Before building one, check ledger.json vods.<id>.clipped: a game already marked "FULL GAME" is done (VOD 2958802160's 19-kill Rebirth game, VOD 1893-2545, is done: v5 delivered Dec 15). Never build it twice.
