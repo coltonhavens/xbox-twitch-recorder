@@ -1,0 +1,198 @@
+[
+ {
+  "f": "tz.mp4",
+  "t": 0.0,
+  "d": 2.567,
+  "tag": "TEASE",
+  "src": null,
+  "marks": [
+   [
+    0.0,
+    "IMPACT"
+   ],
+   [
+    0.45,
+    "BITE:HOOK0"
+   ]
+  ]
+ },
+ {
+  "f": "o.mp4",
+  "t": 2.571,
+  "d": 2.133,
+  "tag": "VICTORY banner",
+  "src": null,
+  "marks": [
+   [
+    2.571,
+    "IMPACT"
+   ]
+  ]
+ },
+ {
+  "f": "e.mp4",
+  "t": 4.714,
+  "d": 12.867,
+  "tag": "e",
+  "src": 613.4,
+  "marks": [
+   [
+    5.814,
+    "KILL:SNOWBALL!"
+   ],
+   [
+    9.964,
+    "KILL:SNOWBALL KILL!"
+   ]
+  ]
+ },
+ {
+  "f": "c.mp4",
+  "t": 17.571,
+  "d": 3.0,
+  "tag": "c",
+  "src": 445.1,
+  "marks": [
+   [
+    19.071,
+    "KILL:MID AIR!"
+   ]
+  ]
+ },
+ {
+  "f": "b.mp4",
+  "t": 20.571,
+  "d": 6.433,
+  "tag": "b",
+  "src": 380.45,
+  "marks": [
+   [
+    21.771,
+    "KILL:SNOWBALL!"
+   ],
+   [
+    24.971,
+    "KILL:SNOWBALL KILL!"
+   ]
+  ]
+ },
+ {
+  "f": "d.mp4",
+  "t": 27.0,
+  "d": 5.133,
+  "tag": "d",
+  "src": 457.75,
+  "marks": [
+   [
+    28.25,
+    "KILL:SNOWBALL!"
+   ],
+   [
+    30.5,
+    "KILL:SNOWBALL KILL!"
+   ]
+  ]
+ },
+ {
+  "f": "a1.mp4",
+  "t": 32.143,
+  "d": 3.0,
+  "tag": "a1",
+  "src": 192.5,
+  "marks": [
+   [
+    33.443,
+    "KILL:FINISHED!"
+   ]
+  ]
+ },
+ {
+  "f": "l.mp4",
+  "t": 35.143,
+  "d": 3.867,
+  "tag": "l",
+  "src": 926.55,
+  "marks": [
+   [
+    36.043,
+    "LOST"
+   ]
+  ]
+ },
+ {
+  "f": "sc.mp4",
+  "t": 39.0,
+  "d": 2.133,
+  "tag": "STAKES",
+  "src": null,
+  "marks": [
+   [
+    39.4,
+    "IMPACT"
+   ]
+  ]
+ },
+ {
+  "f": "t1.mp4",
+  "t": 41.143,
+  "d": 5.567,
+  "tag": "finish walk-in",
+  "src": 775.0533333333334,
+  "marks": [
+   [
+    42.14,
+    "KILL:ARMOR BREAK!"
+   ]
+  ]
+ },
+ {
+  "f": "t2a.mp4",
+  "t": 46.714,
+  "d": 0.867,
+  "tag": "slow-mo into lock",
+  "src": null,
+  "marks": []
+ },
+ {
+  "f": "fz.mp4",
+  "t": 47.571,
+  "d": 1.733,
+  "tag": "FREEZE lock-on",
+  "src": null,
+  "marks": []
+ },
+ {
+  "f": "t2.mp4",
+  "t": 49.286,
+  "d": 2.133,
+  "tag": "slow-mo SNOWBALL",
+  "src": null,
+  "marks": [
+   [
+    49.316,
+    "BIG:WIN"
+   ]
+  ]
+ },
+ {
+  "f": "t3.mp4",
+  "t": 51.429,
+  "d": 6.433,
+  "tag": "tail to VICTORY",
+  "src": 781.6766666666667,
+  "marks": [
+   [
+    56.252,
+    "BITE:YEAH"
+   ]
+  ]
+ },
+ {
+  "f": "card.mp4",
+  "t": 57.857,
+  "d": 4.7,
+  "tag": "MY GAME stats",
+  "src": null,
+  "marks": []
+ }
+]

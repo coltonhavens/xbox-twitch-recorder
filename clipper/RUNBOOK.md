@@ -631,3 +631,15 @@ From the scan pool (ledger "scan_pool" -> scan_results/2026-12-15_backfill.json)
   at least every 3 kills; headline "<DAY NAME>\nTRIPLE KILL MONTAGE"). On SNIPER FRIDAY a montage of 4-6 verified
   one-shot downs from "oneshots" (check the mag count drops once). Montages count toward the night's 3-5 clips.
 - Mark verified + used_in in the pool for everything used; never use the same multi-kill twice within 2 weeks.
+
+## DAILY GAMING EDIT Dec 15 (VOD 2959458530, Casual Resurgence on Zodiac: 2ND PLACE 17 kills, then VICTORY 11 kills)
+- Built: hype edit "won the game with a snowball" (gamehype/dec15_snowball_win/) + 2 Full Game Kill Reels (gamehype/killreel/).
+- NEW: killreel/reel.py is a config-driven kill reel builder: `python3 reel.py g1 plan` prints the windows, `python3 reel.py g1`
+  renders. cfg.py holds one dict per game (title, hook, calls, ticks, lines, bleep, mags, slow, stats). It replaces editing build2-5 by hand.
+- KILL COUNT RULE (matched the end screen exactly in both games, 17 and 11): the game's KILLS number counts enemies HE downed
+  (or killed outright). Finishing a teammate's down shows ELIMINATION XP and his name in the feed but is NOT in KILLS
+  (After Action: eliminations 12 = kills 10 + assists 2). Call those "FINISHED!" and do not tick the counter.
+- Magnifier goes bottom-left (overlay 24:H-h-24, crop 560:160:0:562 at 1080p). At 24:330 it covered the 3D callouts.
+- 2 CPUs: extract G with -preset ultrafast; run reels in the background with nohup (10 min command limit); do not run two
+  encodes at once at the end. Whole run ~1.5 h for 3 videos.
+- Skipped by rule: VOD 2959549470 (593 s, under 10 minutes). VOD 2958962421 still owes 3 kill reels (see ledger note): not in done.json.
