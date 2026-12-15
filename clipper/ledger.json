@@ -1365,5 +1365,97 @@
   "2026-11-20_four_downs_30_seconds": "2026-12-02: 0 likes but callouts only (no voice of his), skipped.",
   "2026-11-21_five_downs_24_seconds": "2026-12-03: oldest 0-like post in the window, callouts only (no voice of his), skipped.",
   "2026-11-21_fresh_loadout_three_downs": "2026-12-03: 0 likes, but his only line is the setup 'I'm gonna buy another one' (no reaction to the downs), skipped for now; VOD expired so no closer check."
- }
+ },
+ "multikills": [
+  {
+   "vod": "2958802160",
+   "game": "Rebirth Resurgence 19-kill (4th)",
+   "t_first": 2491.0,
+   "t_last": 2499.9,
+   "n": 3,
+   "kind": "pistol triple down + 3 snowball finishes",
+   "victims": [
+    "Mrcrabs",
+    "chuy211713",
+    "RopeyFriend5480"
+   ],
+   "weapon": "pistol + snowball",
+   "his_line": null,
+   "used_in": "kill reel v5 + 2026-12-15_pistol_triple_snowballed_all_3"
+  },
+  {
+   "vod": "2958802160",
+   "game": "Rebirth Resurgence 19-kill (4th)",
+   "t_first": 2062.5,
+   "t_last": 2064.0,
+   "n": 3,
+   "kind": "bombing run double down + SMG down/kill",
+   "victims": [
+    "Moxle8569",
+    "Big CERTIFIED",
+    "konix"
+   ],
+   "weapon": "bombing run + SMG",
+   "his_line": "Let's go, look at me f***ing wiping b*****s, dude (VOD 2067.9)",
+   "used_in": "kill reel v5 + 2026-12-15_airstrike_look_at_me_wiping"
+  },
+  {
+   "vod": "2958802160",
+   "game": "Rebirth Resurgence 19-kill (4th)",
+   "t_first": 2517.5,
+   "t_last": 2520.5,
+   "n": 2,
+   "kind": "double down (reignfall kill, OG STEEP down)",
+   "victims": [
+    "reignfall",
+    "OG STEEP"
+   ],
+   "weapon": "snowball + pistol",
+   "his_line": null,
+   "used_in": "kill reel v5"
+  },
+  {
+   "vod": "2958802160",
+   "game": "Rebirth Resurgence 19-kill (4th)",
+   "t_first": 2168.8,
+   "t_last": 2175.0,
+   "n": 2,
+   "kind": "double down (6 s apart)",
+   "victims": [
+    "[Yurrr]Mobbin_Menace",
+    "Dinobattler"
+   ],
+   "weapon": "SMG",
+   "his_line": "Ahahaha! Snowball! (VOD 2177.9)",
+   "used_in": "kill reel v5"
+  }
+ ],
+ "oneshots": [
+  {
+   "vod": "2958802160",
+   "game": "Rebirth Resurgence 19-kill (4th)",
+   "t_shot": 2394.65,
+   "t_down": 2395.0,
+   "victim": "[LLH]DaTbOiLaNnDeN",
+   "weapon": "sniper",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": "Let's go! What a f***ing shot that was! (VOD 2396.2)",
+   "used_in": "kill reel v5 + 2026-12-15_what_a_shot_rebirth_sniper",
+   "note": "one-shot not yet confirmed by mag count"
+  },
+  {
+   "vod": "2958802160",
+   "game": "Rebirth Resurgence 19-kill (4th)",
+   "t_shot": 2409.65,
+   "t_down": 2410.0,
+   "victim": "Lilbecky",
+   "weapon": "sniper",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "kill reel v5",
+   "note": "one-shot not yet confirmed by mag count"
+  }
+ ]
 }

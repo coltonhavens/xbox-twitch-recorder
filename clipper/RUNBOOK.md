@@ -598,7 +598,11 @@ gamertag lines + shoe-icon white-pixel test), medium.en word timings in short wi
 Note the game in ledger.json vods.<id>.note ("FULL GAME kill reel built, VOD a-b") so the reel is never rebuilt. Do NOT block the whole window in "clipped": Colton (Dec 15) wants vertical TikTok clips cut from every kill-reel game's best moments too (triples, snowball/odd-weapon finishes, his lines), like plans/2026-12-15.
 Before building one, check ledger.json vods.<id>.clipped: a game already marked "FULL GAME" is done (VOD 2958802160's 19-kill Rebirth game, VOD 1893-2545, is done: v5 delivered Dec 15). Never build it twice.
 
-## MULTI-KILL HUNT + POOL (Colton Dec 15: "you should always be looking for triple kills... every day, and organizing")
+## MULTI-KILL HUNT + POOL (Colton Dec 15: "you should always be looking for triple kills... every day, and organizing" + "triple kills and double kills and one shot kills or one shot downs. These can all be used later")
+ONE-SHOTS go in the pool too: any single shot that downs or kills (sniper / marksman; ONE SHOT ONE KILL medal, or the
+mag count drops by exactly one and the down/kill banner follows within ~1 s with no earlier hit on that enemy). Log them
+in ledger.json "oneshots": {"vod","game","t_shot","t_down","victim","weapon","down_or_kill","headshot":bool,
+"his_line","used_in"}. Clean one-shots + his line can be clips; the rest feed sniper/one-shot montages and kill reels.
 Every nightly run, for EVERY new stream (not just the clip candidates):
 1. Scan the whole stream for multi-kills: yellow banner onsets top-right (gamehype/dec14_rebirth_19kill/scan.py on the
    stream, 4 fps) + his kill-feed lines (feedscan.py: his gamertag on the LEFT; shoe icon = down, no shoe = kill).
@@ -610,4 +614,4 @@ Every nightly run, for EVERY new stream (not just the clip candidates):
    window if he talks during/after it; otherwise join his best real line about it from the same stream (Dec 13
    "moment must be in the clip" join format). No line at all -> still clip it with callouts, and say so in the report.
    Doubles are clips when they are fast (<=10 s, SPEED RULE) or have a line; the rest stay in the pool for montages.
-4. Report a one-line tally per stream: "Multi-kills: X doubles, Y triples, Z quads (pool now N unused)".
+4. Report a one-line tally per stream: "Multi-kills: X doubles, Y triples, Z quads, W one-shots (pool now N unused)".
