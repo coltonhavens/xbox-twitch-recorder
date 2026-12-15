@@ -1457,5 +1457,10 @@
    "used_in": "kill reel v5",
    "note": "one-shot not yet confirmed by mag count"
   }
- ]
+ ],
+ "scan_pool": {
+  "file": "clipper/scan_results/2026-12-15_backfill.json",
+  "run": "Actions run 49442276328 (artifacts scan-<vod> with contact sheets, kept 14 days)",
+  "note": "Automatic candidates from banner/medal scan of 50 streams (Nov 16 - Dec 14, 70 h). NOT verified: check every one by eye (sheet + kill feed) before clipping; then mark verified/used_in. Counts per entry can be off by one (two downs at once, or a teammate's line)."
+ }
 }

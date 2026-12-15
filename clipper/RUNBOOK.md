@@ -615,3 +615,7 @@ Every nightly run, for EVERY new stream (not just the clip candidates):
    "moment must be in the clip" join format). No line at all -> still clip it with callouts, and say so in the report.
    Doubles are clips when they are fast (<=10 s, SPEED RULE) or have a line; the rest stay in the pool for montages.
 4. Report a one-line tally per stream: "Multi-kills: X doubles, Y triples, Z quads, W one-shots (pool now N unused)".
+Backfill (Dec 15): scan_multikills.py + .github/workflows/scan-multikills.yml scanned 50 streams (Twitch + Drive
+copies) in parallel; candidates in scan_results/2026-12-15_backfill.json (ledger "scan_pool"). Nightly runs: pull
+unused verified-by-eye triples+ from that pool when a night has no fresh triple. New scans: push
+clipper/scanjobs/<name>.json {"vods": [...]} and download the scan-<vod> artifacts.
