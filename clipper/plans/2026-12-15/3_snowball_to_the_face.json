@@ -1,0 +1,66 @@
+{
+ "vod": "2958802160",
+ "start": 2100.4,
+ "end": 2106.4,
+ "title": "Snowball to the face\nthen FINISHED him",
+ "setup": "Rebirth Island rooftop...",
+ "meaning": "Rebirth Resurgence: he throws a snowball at konix, downs him and finishes him with snowballs (feed: [snowball] down + [snowball] kill konix ~VOD 2104.2), yelling 'F*** out of my face!'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "F***",
+   "s": 2102.92,
+   "e": 2103.5,
+   "spk": "me"
+  },
+  {
+   "w": "out",
+   "s": 2103.5,
+   "e": 2103.74,
+   "spk": "me"
+  },
+  {
+   "w": "of",
+   "s": 2103.74,
+   "e": 2103.84,
+   "spk": "me"
+  },
+  {
+   "w": "my",
+   "s": 2103.84,
+   "e": 2104.0,
+   "spk": "me"
+  },
+  {
+   "w": "face!",
+   "s": 2104.0,
+   "e": 2104.4,
+   "spk": "me"
+  },
+  {
+   "w": "FINISHED!",
+   "s": 2104.5,
+   "e": 2105.6,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   2100.4,
+   2102.9,
+   "calm"
+  ],
+  [
+   2102.9,
+   2104.4,
+   "rage"
+  ],
+  [
+   2104.4,
+   2106.4,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-15_snowball_to_the_face",
+ "caption": "Snowball to the face. Get out of my face. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}

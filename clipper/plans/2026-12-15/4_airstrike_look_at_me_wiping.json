@@ -1,0 +1,102 @@
+{
+ "vod": "2958802160",
+ "start": 2059.2,
+ "end": 2071.3,
+ "title": "AIRSTRIKE + SMG\n\"Look at me wiping\"",
+ "setup": "Called in a bombing run...",
+ "meaning": "Rebirth Resurgence: his bombing run downs Moxle8569 and Big CERTIFIED (feed: jet icon, ~VOD 2062.5), he downs and finishes konix with the SMG (~2063.5), BLOODTHIRSTY 5th kill medal, then: 'Let's go, look at me f***ing wiping b*****s, dude.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "AIRSTRIKE!",
+   "s": 2062.15,
+   "e": 2063.3,
+   "spk": "callout"
+  },
+  {
+   "w": "KONIX",
+   "s": 2063.6,
+   "e": 2064.4,
+   "spk": "callout"
+  },
+  {
+   "w": "DOWN!",
+   "s": 2064.4,
+   "e": 2065.2,
+   "spk": "callout"
+  },
+  {
+   "w": "Let's",
+   "s": 2067.86,
+   "e": 2068.42,
+   "spk": "me"
+  },
+  {
+   "w": "go,",
+   "s": 2068.42,
+   "e": 2068.76,
+   "spk": "me"
+  },
+  {
+   "w": "look",
+   "s": 2068.88,
+   "e": 2068.92,
+   "spk": "me"
+  },
+  {
+   "w": "at",
+   "s": 2068.92,
+   "e": 2069.02,
+   "spk": "me"
+  },
+  {
+   "w": "me",
+   "s": 2069.02,
+   "e": 2069.16,
+   "spk": "me"
+  },
+  {
+   "w": "f***ing",
+   "s": 2069.16,
+   "e": 2069.48,
+   "spk": "me"
+  },
+  {
+   "w": "wiping",
+   "s": 2069.48,
+   "e": 2069.88,
+   "spk": "me"
+  },
+  {
+   "w": "b*****s,",
+   "s": 2069.88,
+   "e": 2070.34,
+   "spk": "me"
+  },
+  {
+   "w": "dude.",
+   "s": 2070.48,
+   "e": 2070.9,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   2059.2,
+   2062.1,
+   "calm"
+  ],
+  [
+   2062.1,
+   2065.2,
+   "shocked"
+  ],
+  [
+   2065.2,
+   2071.3,
+   "laugh"
+  ]
+ ],
+ "name": "2026-12-15_airstrike_look_at_me_wiping",
+ "caption": "Called in the airstrike, cleaned up the rest. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}

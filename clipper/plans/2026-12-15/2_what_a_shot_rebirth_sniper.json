@@ -1,0 +1,90 @@
+{
+ "vod": "2958802160",
+ "start": 2392.3,
+ "end": 2399.3,
+ "title": "\"What a shot\"\nsniper down on Rebirth",
+ "setup": "Rebirth Island, scoped in...",
+ "meaning": "Rebirth Resurgence: he scopes in and downs [LLH]DaTbOiLaNnDeN with the sniper (ENEMY DOWNED ~VOD 2395), then: 'Let's go! What a f***ing shot that was!'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 2394.65,
+   "e": 2395.6,
+   "spk": "callout"
+  },
+  {
+   "w": "Let's",
+   "s": 2396.22,
+   "e": 2396.78,
+   "spk": "me"
+  },
+  {
+   "w": "go!",
+   "s": 2396.78,
+   "e": 2397.08,
+   "spk": "me"
+  },
+  {
+   "w": "What",
+   "s": 2397.08,
+   "e": 2397.46,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 2397.46,
+   "e": 2397.68,
+   "spk": "me"
+  },
+  {
+   "w": "f***ing",
+   "s": 2397.68,
+   "e": 2397.9,
+   "spk": "me"
+  },
+  {
+   "w": "shot",
+   "s": 2397.9,
+   "e": 2398.28,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 2398.28,
+   "e": 2398.48,
+   "spk": "me"
+  },
+  {
+   "w": "was!",
+   "s": 2398.48,
+   "e": 2398.9,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   2392.3,
+   2394.6,
+   "calm"
+  ],
+  [
+   2394.6,
+   2396.2,
+   "shocked"
+  ],
+  [
+   2396.2,
+   2399.3,
+   "laugh"
+  ]
+ ],
+ "memes": [
+  {
+   "t": 2395.1,
+   "kind": "smoked"
+  }
+ ],
+ "name": "2026-12-15_what_a_shot_rebirth_sniper",
+ "caption": "Let's go! What a shot that was. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}

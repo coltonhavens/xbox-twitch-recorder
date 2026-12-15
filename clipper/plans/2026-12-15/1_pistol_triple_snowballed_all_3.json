@@ -1,0 +1,133 @@
+{
+ "type": "montage",
+ "style": "personality_join",
+ "music": false,
+ "vod": "2958802160",
+ "title": "Pistol TRIPLE\nthen SNOWBALLED all 3",
+ "setup": "Rebirth Island, 19 kill game...",
+ "meaning": "Rebirth Resurgence (19-kill game): he pistols down Mrcrabs + chuy211713 (~VOD 2491) and RopeyFriend5480 (~2494.8), then finishes all three with snowballs (feed: [snowball] kills ~2497.25, 2499.25, 2499.9); joined to his line at the end screen 'I had 19 kills that game. Yeah, I was running around with the snowballs.'",
+ "name": "2026-12-15_pistol_triple_snowballed_all_3",
+ "caption": "Pistol triple. Then I finished all 3 with snowballs. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming",
+ "kills": [
+  {
+   "vod": "2958802160",
+   "hit": 2491.0,
+   "label": "DOUBLE!",
+   "refined": true,
+   "pre": 2.6,
+   "post": 1.2
+  },
+  {
+   "vod": "2958802160",
+   "hit": 2494.8,
+   "label": "TRIPLE!",
+   "refined": true,
+   "pre": 0.8,
+   "post": 1.4
+  },
+  {
+   "vod": "2958802160",
+   "hit": 2497.25,
+   "label": "SNOWBALL!",
+   "refined": true,
+   "pre": 0.8,
+   "post": 1.0
+  },
+  {
+   "vod": "2958802160",
+   "hit": 2499.25,
+   "label": "SNOWBALL!",
+   "refined": true,
+   "pre": 0.6,
+   "post": 0.4
+  },
+  {
+   "vod": "2958802160",
+   "hit": 2499.9,
+   "label": "ALL 3!",
+   "refined": true,
+   "pre": 0.2,
+   "post": 1.6
+  },
+  {
+   "vod": "2958802160",
+   "hit": 2529.9,
+   "label": "",
+   "refined": true,
+   "pre": 0.0,
+   "post": 5.8,
+   "words": [
+    [
+     "I",
+     2530.04,
+     2530.42
+    ],
+    [
+     "had",
+     2530.42,
+     2530.6
+    ],
+    [
+     "19",
+     2530.6,
+     2530.96
+    ],
+    [
+     "kills",
+     2530.96,
+     2531.22
+    ],
+    [
+     "that",
+     2531.22,
+     2531.42
+    ],
+    [
+     "game.",
+     2531.42,
+     2531.68
+    ],
+    [
+     "Yeah,",
+     2531.68,
+     2532.0
+    ],
+    [
+     "I",
+     2534.28,
+     2534.44
+    ],
+    [
+     "was",
+     2534.44,
+     2534.52
+    ],
+    [
+     "running",
+     2534.52,
+     2534.66
+    ],
+    [
+     "around",
+     2534.66,
+     2534.88
+    ],
+    [
+     "with",
+     2534.88,
+     2535.02
+    ],
+    [
+     "the",
+     2535.02,
+     2535.1
+    ],
+    [
+     "snowballs.",
+     2535.1,
+     2535.56
+    ]
+   ]
+  }
+ ]
+}
