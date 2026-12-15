@@ -595,7 +595,7 @@ Deliver: 1080p master under 400 MB (chat upload limit; ~5-6 Mbps) for direct You
 under 90 MB for GoHighLevel. Drive connector can't upload files over ~7 MB, so deliver in chat.
 Detection kit: scan.py (yellow banner onsets = ENEMY DOWNED / TEAMMATE / killstreak banners), feedscan.py (his
 gamertag lines + shoe-icon white-pixel test), medium.en word timings in short windows (small.en drifts).
-Mark the game in ledger.json (vods.<id>.clipped) so the nightly clipper never re-cuts it.
+Note the game in ledger.json vods.<id>.note ("FULL GAME kill reel built, VOD a-b") so the reel is never rebuilt. Do NOT block the whole window in "clipped": Colton (Dec 15) wants vertical TikTok clips cut from every kill-reel game's best moments too (triples, snowball/odd-weapon finishes, his lines), like plans/2026-12-15.
 Before building one, check ledger.json vods.<id>.clipped: a game already marked "FULL GAME" is done (VOD 2958802160's 19-kill Rebirth game, VOD 1893-2545, is done: v5 delivered Dec 15). Never build it twice.
 
 ## MULTI-KILL HUNT + POOL (Colton Dec 15: "you should always be looking for triple kills... every day, and organizing")
