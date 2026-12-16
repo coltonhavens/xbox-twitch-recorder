@@ -16,7 +16,8 @@ def parse(s):
         w, t = tok.rsplit("@", 1); a, b = map(float, t.split("-")); out.append([a, b, w.upper()])
     return out
 LW = [parse(s) for s in C["lines"]]
-VOICE = [(l[0][0]-0.15, l[-1][1]+0.3) for l in LW] + [tuple(x) for x in C["laugh"]]
+TW = [(n, parse(s)) for n, s in C.get("team", [])]   # real teammate lines: cyan captions + gamertag tag, cartoon laughs
+VOICE = [(l[0][0]-0.15, l[-1][1]+0.3) for l in LW] + [tuple(x) for x in C["laugh"]] + [(l[0][0]-0.1, l[-1][1]+0.2) for _, l in TW]
 words_all = [w for l in LW for w in l]
 
 def chunks_for(a, b, sp):
@@ -27,6 +28,15 @@ def chunks_for(a, b, sp):
             if q[0][0] >= a and q[-1][1] <= b:
                 nxt = l[i+3][0] if i+3 < len(l) else q[-1][1]+0.6
                 ch.append({"t0":T(q[0][0])-0.05,"t1":T(min(nxt,q[-1][1]+0.6)),"role":"me","words":[[T(w[0]),T(w[1]),w[2]] for w in q]})
+    for nm, l in TW:
+        for i in range(0, len(l), 3):
+            q = l[i:i+3]
+            if q[0][0] >= a and q[-1][1] <= b:
+                nxt = l[i+3][0] if i+3 < len(l) else q[-1][1]+0.6
+                ch.append({"t0":T(q[0][0])-0.05,"t1":T(min(nxt,q[-1][1]+0.6)),"role":"team","name":nm,"words":[[T(w[0]),T(w[1]),w[2]] for w in q]})
+    for s0, s1 in SLOW:                                  # callout fired inside a short slow-mo piece: hold it into the next piece
+        for c in CALLS:
+            if s0 <= c[0] < s1 and abs(s1-a) < 0.02 and (s1-c[0])*2 < 1.1: ch.append({"t0":0.0,"t1":0.85,"role":"me","words":[[-1+i*0.1,0.85,w] for i,w in enumerate(c[1].split())]})
     cl = sorted(c for c in CALLS if a <= c[0] < b-0.1)
     for k, (t, word, *_) in enumerate(cl):
         t0 = T(t); t1 = min(t0+1.15, T(b))
@@ -47,6 +57,8 @@ def face_at(t):
         if a <= t < b: ev = (5, None, a)
     for a, b in C["laugh"]:
         if a <= t < b+0.5: ev = (2, None, a)
+    for _, l in TW:
+        if l[0][0] <= t < l[-1][1]+0.4 and not ev: ev = (2, None, l[0][0])
     if any(w[0] <= t <= w[1] for w in words_all): return (1 if int(t*8) % 2 else 0, None, None)
     return ev or (0, None, None)
 def avatar(a, b, sp, out):
@@ -101,7 +113,7 @@ def piece(name, a, b, kind, title=None, count=True):
         cap = f"q/{name}_cap.mp4"; json.dump(ch, open(f"q/{name}_ch.json","w"))
         subprocess.run(["python3",CL+"/depthcap.py",raw,cap,f"q/{name}_ch.json"],check=True,capture_output=True)
     av = f"q/{name}_av.mov"; avatar(a, b, sp, av)
-    fx = f"[0:v]scale=1920:1080:flags=lanczos,{TAG}" + (counter(a, sp, D/sp+0.1) if count else "")
+    fx = f"[0:v]scale=1920:1080:flags=lanczos,{TAG}" + (counter(a, sp, D/sp+0.1) if count and not any(x <= a < y for x, y in C.get("clean", [])) else "")
     if title:
         fx += (f",drawtext=fontfile={FONT}:text='{title[0]}':x=(w-tw)/2:y=60:fontsize=84:fontcolor=white:borderw=8:bordercolor=black:enable='lt(t,3.2)'"
                f",drawtext=fontfile={FONT}:text='{title[1]}':x=(w-tw)/2:y=160:fontsize=56:fontcolor=0x39FF14:borderw=6:bordercolor=black:enable='lt(t,3.2)'")
@@ -112,14 +124,15 @@ def piece(name, a, b, kind, title=None, count=True):
         en = "+".join(f"between(t,{x-a:.2f},{y-a:.2f})" for x, y in mags)
         fx += (f"[b]split[b1][b2];[b2]crop=560:160:0:562,eq=contrast=1.4:saturation=1.4,unsharp=5:5:1.0,scale=896:256:flags=lanczos,"
                f"pad=908:268:6:6:color=0x29B6D8[mg];[b1][mg]overlay=24:H-h-24:enable='{en}'[b];")
-    fx += "[b][2:v]overlay=W-w-6:H-h-34:shortest=1[v]"
+    clean = any(x <= a < y for x, y in C.get("clean", []))   # BEST PLAY banner: no cartoon / counter over it
+    fx += "[b][2:v]overlay=W-w-6:H-h-34:shortest=1[v]" if not clean else "[b][2:v]overlay=W:0:shortest=1[v]"
     run(["-i",cap,"-i",raw,"-i",av,"-filter_complex",fx,"-map","[v]","-map","1:a",*ENC,"-shortest",out])
     for f in {raw, av, cap}:
         if os.path.exists(f): os.remove(f)
     print(out, kind, round(a,2), round(b,2), flush=True)
     return out
 # windows: 3 s before each event -> 2 s after; his lines whole; extra ranges; merge when < 3 s apart
-iv = [(c[0]-3.0, c[0]+2.0) for c in CALLS] + [(l[0][0]-0.4, l[-1][1]+0.5) for l in LW] + [tuple(x) for x in C["extra"]]
+iv = [(c[0]-3.0, c[0]+2.0) for c in CALLS] + [(l[0][0]-0.4, l[-1][1]+0.5) for l in LW] + [(l[0][0]-0.4, l[-1][1]+0.5) for _, l in TW] + [tuple(x) for x in C["extra"]]
 iv.sort(); m = []
 for x, y in iv:
     if m and x <= m[-1][1]+C.get("gap",3.0): m[-1][1] = max(m[-1][1], y)
@@ -128,7 +141,7 @@ m = [w for w in m if w[0] > C["drop"][1]]
 m[-1][1] = C["end"]
 for x0, x1 in C.get("cutout", []):                       # dead stretches inside merged windows
     n = []
-    for x, y in m: n += [[x, x0], [x1, y]] if x < x0 and x1 < y else [[x, y]]
+    for x, y in m: n += [[x, x0], [x1, y]] if x < x0 and x1 < y else ([[x, x0]] if x < x0 < y <= x1 else [[x, y]])
     m = n
 segs = []
 for x, y in m:

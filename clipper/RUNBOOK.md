@@ -698,3 +698,19 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
   giving Colton any line. If it never lights, his mic was off: the talking is teammates.
 - render_plan.py got two options: "boost" (his line louder, default ~7 dB, limiter after) and "covers" (show other footage from the same VOD
   over a black loading screen while he keeps talking).
+
+## DAILY GAMING EDIT Dec 16 (VODs 2959779910 + 2960082655: MW4 multiplayer only, his mic off)
+- Big day: 2 hype edits + 3 Full Game Kill Reels (Stay Frosty 37 kills, Snowball Fight 15, Shoot House 13). The 10+ kills rule counts multiplayer
+  scoreboards too. Work folder: gamehype/dec16_frosty_snowball/.
+- MULTIPLAYER KILL COUNT THAT MATCHED THE SCOREBOARD EXACTLY IN ALL 3 GAMES (37, 15, 13): xp.py (10 fps: yellow XP pop-up x620-760 y300-335 + his
+  name in the feed) then xs.py (sheet of feed + pop-up + the killed-player card at x490-790 y600-690). The card prints "1ST KILL", "2ND KILL".. for
+  the life, so count cards, not pop-ups. 100-440 XP pop-ups with KILL = kill; 10/20/25/50 XP = assists and medals. One-bullet multi-kills: read the gold-bar lines.
+- NEW: gamehype/dec16_frosty_snowball/hype.py is a config-driven hype edit builder (`python3 hype.py sniper` reads hype_sniper.json): tease, banner, kill
+  clips on the beat, freeze, drop, card, captions, cartoon, mix, 16:9 + vertical in one run. Copy a json, change the times. hchk.py NAME = check sheet + RMS.
+- killreel/reel.py: new keys "team" [[gamertag, "WORD@a-b .."]] (real teammate lines, cyan), "clean" [[a,b]] (no cartoon/counter over the BEST PLAY banner);
+  a callout fired in a short slow-mo piece now holds into the next piece (before, it flashed for 0.4 s).
+- Sniper shots sit ~0.13 s before the XP pop-up; snowball hits ~0.03 s before it.
+- Borrowed lines (his voice tag lit): VOD 2957978413 3243.4-3246.0 "Let's go! You see that shot, dude?"; VOD 2958802160 3018.6-3023.8 "I just downed him.. the
+  f***ing snowballs. That was hard, that was hard, dude." VOD 2956337061 337-341 "Should I snipe? They're bad. I'm gonna snipe" is NOT Colton (HotBox4reel / PapaBear).
+- YouTube day slots: check the GHL calendar first (the read tool works in the cloud). Dec 16-19 were already full, so these were planned from Dec 20 on.
+- Start background jobs as `(setsid nohup cmd > log 2>&1 </dev/null &)`; never run the same job twice, two copies write the same G.mp4 and break it.

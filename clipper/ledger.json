@@ -1046,12 +1046,12 @@
      "one_bullet_three_kills_seven_in_15"
     ]
    ],
-   "note": "Dec 15 stream (87 min, 720p 2.86 Mbps, not muted). Mostly menus; MW4 multiplayer 2690-3180 (2 snowball fights, both DEFEAT) and Stay Frosty snowman mode 3985-4590 (DEFEAT 2-4) + 4800-end. Colton's mic is OFF the whole stream (his voice tag never lights): callouts only. The line 'Oh my gosh, these guys are hard to...' 5089 is teammate Primetime_snoope, NOT Colton. Best moment = 7 kills in 15 s (4351-4366), used in the Dec 16 vertical clip. Same game, still unused: triple 4222-4229 and a 5-kill run 4422-4438.5 (feed read, not yet checked for what's visible on screen)."
+   "note": "Dec 15 stream (87 min, 720p 2.86 Mbps, not muted). Mostly menus; MW4 multiplayer 2690-3180 (2 snowball fights, both DEFEAT) and Stay Frosty snowman mode 3985-4590 (DEFEAT 2-4) + 4800-end. Colton's mic is OFF the whole stream (his voice tag never lights): callouts only. The line 'Oh my gosh, these guys are hard to...' 5089 is teammate Primetime_snoope, NOT Colton. Best moment = 7 kills in 15 s (4351-4366), used in the Dec 16 vertical clip. Same game, still unused: triple 4222-4229 and a 5-kill run 4422-4438.5 (feed read, not yet checked for what's visible on screen). GAMEHYPE Dec 16: Stay Frosty game end screen = DEFEAT 2-4, 37 kills, #1 on team, BEST PLAY (his): FULL GAME kill reel built, VOD 3975-4620 (window NOT blocked for clips). Snowball Fight game 2 (DEFEAT 63-75) = 15 kills, all snowballs: FULL GAME kill reel built, VOD 3005-3200 (NOT blocked). Snowball Fight game 1 = 4 kills, city Stay Frosty game has no end screen (he left): no reels. Hype edits (gamehype/dec16_frosty_snowball): 'sniper' = 4421-4447 six-kill life + 4517-4547 five-kill life (finish 4544.2 BLOODTHIRSTY); 'snow' = snowball triple 3181.2-3184.3 + 3 snowball doubles. Still unused as vertical clips: snowball triple 3180-3185, snowball doubles 3093-3096 / 3105-3107 / 3173-3174, sniper triple 4535-4539 + fifth kill 4544."
   },
   "2960082655": {
    "transcribed": true,
    "clipped": [],
-   "note": "Dec 15/16 stream (11 min, 720p 2.87 Mbps). One Domination game on Shoot House, ended about 198-189, stream cut at LEAVE GAME. Colton's voice tag never lights: the constant talking is a teammate running the team. Only single kills (about 22, 520, 537, 593, 633), no multi-kill: nothing to clip."
+   "note": "Dec 15/16 stream (11 min, 720p 2.87 Mbps). One Domination game on Shoot House, ended about 198-189, stream cut at LEAVE GAME. Colton's voice tag never lights: the constant talking is a teammate running the team. Only single kills (about 22, 520, 537, 593, 633), no multi-kill: nothing to clip. GAMEHYPE Dec 16: end screen = VICTORY 200-191, 13 kills (VOD 664): FULL GAME kill reel built, VOD 0-666 (NOT blocked). Picture breaks up (stream glitch) at 568.8-570."
   }
  },
  "headshots": {
@@ -1763,7 +1763,7 @@
    ],
    "weapon": "sniper",
    "his_line": null,
-   "used_in": null,
+   "used_in": "kill reel (dec16)",
    "note": "read from the kill feed; 2nd kill is through a window, check what is visible"
   },
   {
@@ -1782,8 +1782,8 @@
    ],
    "weapon": "sniper + secondary",
    "his_line": null,
-   "used_in": null,
-   "note": "read from the kill feed at 1 fps; check visibility before using"
+   "used_in": "kill reel + hype edit dec16_frosty_snowball",
+   "note": "checked Dec 16: it is a 6-kill life (6th at 4447.1)"
   },
   {
    "vod": "2959779910",
@@ -1858,6 +1858,84 @@
    "weapon": "Mosin-Nagant",
    "his_line": null,
    "used_in": "kill reel g1"
+  },
+  {
+   "vod": "2959779910",
+   "game": "Snowball Fight (containers), DEFEAT 63-75",
+   "t_first": 3181.2,
+   "t_last": 3184.3,
+   "n": 3,
+   "kind": "snowball triple in 3.1 s",
+   "victims": [
+    "[TTV]myrssaaaa",
+    "isas4life",
+    "[LDL]Tbone"
+   ],
+   "weapon": "snowballs",
+   "his_line": null,
+   "used_in": "kill reel + hype edit dec16_frosty_snowball"
+  },
+  {
+   "vod": "2959779910",
+   "game": "Snowball Fight (containers), DEFEAT 63-75",
+   "t_first": 3093.8,
+   "t_last": 3095.8,
+   "n": 2,
+   "kind": "snowball double",
+   "victims": [
+    "[LDL]Tbone",
+    "[Y2k]D-JangoDisSilent"
+   ],
+   "weapon": "snowballs",
+   "his_line": null,
+   "used_in": "kill reel + hype edit dec16_frosty_snowball"
+  },
+  {
+   "vod": "2959779910",
+   "game": "Snowball Fight (containers), DEFEAT 63-75",
+   "t_first": 3105.2,
+   "t_last": 3106.8,
+   "n": 2,
+   "kind": "snowball double",
+   "victims": [
+    "[978]damnitsdanax",
+    "[Y2k]D-JangoDisSilent"
+   ],
+   "weapon": "snowballs",
+   "his_line": null,
+   "used_in": "kill reel + hype edit dec16_frosty_snowball"
+  },
+  {
+   "vod": "2959779910",
+   "game": "Snowball Fight (containers), DEFEAT 63-75",
+   "t_first": 3173.3,
+   "t_last": 3174.2,
+   "n": 2,
+   "kind": "snowball double",
+   "victims": [
+    "isas4life",
+    "[TTV]myrssaaaa"
+   ],
+   "weapon": "snowballs",
+   "his_line": null,
+   "used_in": "kill reel + hype edit dec16_frosty_snowball"
+  },
+  {
+   "vod": "2959779910",
+   "game": "Stay Frosty (snowman mode), DEFEAT 2-4",
+   "t_first": 4535.7,
+   "t_last": 4544.4,
+   "n": 4,
+   "kind": "sniper triple in 3.4 s + a fourth (KINGSLAYER, TRIPLE KILL, BLOODTHIRSTY), all seen in the scope",
+   "victims": [
+    "GodsSoldiers33",
+    "Clutch2g",
+    "BigChalk337689",
+    "IGotZeroKills"
+   ],
+   "weapon": "sniper",
+   "his_line": null,
+   "used_in": "kill reel + hype edit dec16_frosty_snowball"
   }
  ],
  "oneshots": [
