@@ -678,3 +678,11 @@ gamehype/dec15_airstrike_fix/plan.json (the fixed airstrike clip). Not in plans/
   url = public link from Higgsfield media_upload + PUT + media_confirm. Name files by post day and account.
 - NEVER put hype edits / kill reels in "Daily Clips": the Mac poster auto-schedules whatever it finds there (double posts).
 - In the Mac post command give the direct links, so nothing has to be downloaded by hand.
+
+## KILL LIBRARY LABELS ARE NOT RELIABLE (checked by eye Dec 15 2026, after Colton said many "triples" are not triples)
+Drive "Kill Library" is made outside this repo (no write access from here). 14 files in "Triple Kills", only 5 real:
+- REAL (3 enemies): 2956337061 00-16-01 (labeled QUAD, is 3), 00-43-56, 01-20-33 (last alive, 1v2); 2924608207 02-30-44; 2929897580 00-57-49.
+- 2 enemies: 2956337061 01-32-11 (collateral), 2926711016 00-14-19. 1 enemy: 2924608207 00-25-42 + 01-41-47 (labeled 5X), 2926711016 00-10-34,
+  2929897580 00-34-12 + 02-24-51. NONE: 2924608207 00-54-26 + 01-39-23 (he is downed and pinging).
+Why: it counts ping lines ("Danger!", "an enemy"), counts one victim twice (down + finish, or a misread name), and counts teammates' kills.
+Doubles likely have the same problem. Always read the kill feed yourself; count DIFFERENT victims on HIS lines only.
