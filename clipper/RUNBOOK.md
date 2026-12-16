@@ -660,3 +660,14 @@ clips to make sense, not just me shouting and then I'm excited about things."
 4. Before rendering, watch it muted as a stranger: what did he do, how many did he get, why is he hyped? If any answer is missing, fix it.
 render_plan.py now takes "pieces" (joined windows), "zooms" (box "feed" or "banner") and "bleep". Example:
 gamehype/dec15_airstrike_fix/plan.json (the fixed airstrike clip). Not in plans/ on purpose: it is not queued to post.
+
+## OLD STREAMS ARE IN (Colton, Dec 15 2026, overrides "new streams only" / "NO backlog" rules above)
+"Go back to older streams and find cool moments from there too. Doesn't have to just be from the new stuff."
+- Unused moments from ANY stream since Nov 16 are fair game for hype edits, montages and clips. Still never re-post a finished video
+  and never reuse a moment marked used_in or inside a "clipped" window.
+- Pool: scan_results/2026-12-15_backfill.json. The scan OVERCOUNTS (it counts TEAMMATE DOWN banners too: "5" was 3, "4" was 2).
+  Read victims from the kill feed before any number goes on screen. Verified ones go in ledger "multikills".
+- Getting footage Twitch deleted: push clipper/fetchjobs/<name>.json {"windows":[{"vod","start","end","name"}]} ->
+  fetch-windows.yml saves the windows as an artifact ("windows", 7 days). Full 720p with sound.
+- First one: gamehype/dec16_old_sniper_13 (13 sniper downs from 4 fights, finish = no-scope, his line "So the shots are hitting there").
+- WATCH FIRST (Colton, same night): "I want to watch some of these before we post it." Send videos to watch, say nothing posts until he OKs it.

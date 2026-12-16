@@ -1538,6 +1538,147 @@
    "weapon": "snowball",
    "his_line": null,
    "used_in": null
+  },
+  {
+   "vod": "2944595531",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 4066.0,
+   "t_last": 4069.3,
+   "n": 2,
+   "kind": "sniper double",
+   "victims": [
+    "CHIKORITA",
+    "[SN1FF]POLOBREEZ3"
+   ],
+   "weapon": "Mosin",
+   "his_line": null,
+   "used_in": "gamehype/dec16_old_sniper_13 (2026-12-16)"
+  },
+  {
+   "vod": "2929897580",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 8528.0,
+   "t_last": 8531.5,
+   "n": 2,
+   "kind": "sniper double, longshot",
+   "victims": [
+    "PETERLLAMA",
+    "DEMONMANGO"
+   ],
+   "weapon": "sniper",
+   "his_line": null,
+   "used_in": "gamehype/dec16_old_sniper_13 (2026-12-16)"
+  },
+  {
+   "vod": "2930265100",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 4225.7,
+   "t_last": 4251.0,
+   "n": 5,
+   "kind": "five sniper downs, TRIPLE KILL medal",
+   "victims": [
+    "OXO_Z00MBI3",
+    "X__PRO_DAN_555",
+    "HUMANS10TH16101",
+    "FOX_BAZIL____X",
+    "SKEWR__WOOD"
+   ],
+   "weapon": "Mosin",
+   "his_line": "So the shots are hitting there (VOD 4253.3)",
+   "used_in": "gamehype/dec16_old_sniper_13 (2026-12-16)"
+  },
+  {
+   "vod": "2944595531",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 5690.7,
+   "t_last": 5698.0,
+   "n": 4,
+   "kind": "four sniper downs, last one a no-scope",
+   "victims": [
+    "X_BRUISE",
+    "FLYINGPEBBLE",
+    "XMANZANAS____KIM",
+    "QAQXWHALE"
+   ],
+   "weapon": "Mosin",
+   "his_line": null,
+   "used_in": "gamehype/dec16_old_sniper_13 (2026-12-16)"
+  },
+  {
+   "vod": "2945614253",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 310.0,
+   "t_last": 313.2,
+   "n": 2,
+   "kind": "down + finish x2",
+   "victims": [
+    "QUANTUMQ",
+    "SUS9ORCHID"
+   ],
+   "weapon": "AR/SMG",
+   "his_line": null,
+   "used_in": null
+  },
+  {
+   "vod": "2956280074",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 1209.3,
+   "t_last": 1213.6,
+   "n": 2,
+   "kind": "two downs + SQUAD WIPED",
+   "victims": [
+    "ZERK",
+    "GREASYKING"
+   ],
+   "weapon": "AR",
+   "his_line": null,
+   "used_in": null
+  },
+  {
+   "vod": "2954745284",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 1624.3,
+   "t_last": 1628.0,
+   "n": 2,
+   "kind": "down + finish x2, BLOODTHIRSTY",
+   "victims": [
+    "XXPRICE_BANANA",
+    "MINNOWTITAN_123"
+   ],
+   "weapon": "SMG + throwing knife",
+   "his_line": null,
+   "used_in": null
+  },
+  {
+   "vod": "2938405331",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 424.0,
+   "t_last": 427.0,
+   "n": 2,
+   "kind": "sniper down + SMG down, knife finish",
+   "victims": [
+    "[TEXAS]SLIMEBALL_SKI",
+    "BLUEBERRY004"
+   ],
+   "weapon": "Mosin/SMG",
+   "his_line": null,
+   "used_in": null
+  },
+  {
+   "vod": "2929897580",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 8675.0,
+   "t_last": 8680.0,
+   "n": 3,
+   "kind": "three downs on the rail line",
+   "victims": [
+    "RICHCAL",
+    "MR_SUSEAGLE",
+    "BLUEBERRY004"
+   ],
+   "weapon": "sniper/LMG",
+   "his_line": null,
+   "used_in": null
   }
  ],
  "oneshots": [
