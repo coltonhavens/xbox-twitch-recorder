@@ -44,7 +44,9 @@ def chunks_for(a, b, sp):
         for c in ch:
             if c.get("role") and c["t0"] < t1 and c["t1"] > t0: t1 = min(t1, c["t0"]-0.02)
         if t1-t0 > 0.3: ch.append({"t0":t0,"t1":t1,"role":"me","words":[[t0+i*0.12,t1,w] for i,w in enumerate(word.split())]})
-    return sorted(ch, key=lambda c: c["t0"])
+    ch.sort(key=lambda c: c["t0"])
+    for p, q in zip(ch, ch[1:]): p["t1"] = min(p["t1"], q["t0"]-0.02)   # never two captions at once
+    return ch
 
 K = CL + "/kit/k{}.png"; BW, BH, S = 420, 470, 360
 faces = {i: Image.open(K.format(i)).convert("RGBA").resize((S, S), Image.LANCZOS) for i in range(9)}
