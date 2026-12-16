@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Upload rendered clips to Drive: <stream archive folder>/Daily Clips/<date>/<name>.mp4
 Uses the recorder's existing owner-approved drive.file credential (XTR_DRIVE_AUTH); creates no new OAuth client.
-usage: upload_to_drive.py DATE FILE.mp4 [FILE.mp4 ...]   (skips a file already uploaded under the same name)"""
+usage: [DRIVE_PARENT="Approved Videos"] upload_to_drive.py DATE FILE.mp4 [FILE.mp4 ...]   (skips a file already uploaded under the same name)"""
 import json, os, sys
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
@@ -29,7 +29,7 @@ def folder(parent, name):
                               fields="id").execute(num_retries=3)["id"]
 
 date, files = sys.argv[1], sys.argv[2:]
-day = folder(folder(ARCHIVE_FOLDER, "Daily Clips"), date)
+day = folder(folder(ARCHIVE_FOLDER, os.environ.get("DRIVE_PARENT") or "Daily Clips"), date)
 for path in files:
     name = os.path.basename(path)
     have = child(day, name)
