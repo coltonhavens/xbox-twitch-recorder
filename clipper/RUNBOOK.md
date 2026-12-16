@@ -689,3 +689,12 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
 - Scan pool part 2 (Dec 16): scan_results/2026-12-16_missed_streams.json = 6 older saved streams the first scan missed (2924509352, 2924608207,
   2926195809, 2926401218, 2926711016, 2929844026) + the 3 newest. All saved streams are now scanned once. Still candidates only: check by eye.
   The scan also MISSES some (VOD 2959458530: it found 5 multi-kills, the hand check for the kill reels found more).
+
+## NIGHTLY NOTES Dec 16
+- scan_multikills.py MISSES multiplayer collaterals: it skipped the best moment of VOD 2959779910 (7 kills in 15 s, three of them with one
+  bullet, 4351-4366) because there is no "TRIPLE KILL" text on them. For multiplayer also run the yellow XP pop-up scan (xpscan.py) and read the
+  kill feed (crop 360x110 at 0,390) around every hit: 2+ gold "MrHype4202325" lines with a gold bar on their left = multi-kill.
+- `python3 voicetag.py local_720p.mp4 START END` prints when his voice-chat tag is lit (works with -c copy .mp4 of the raw .ts). Use it before
+  giving Colton any line. If it never lights, his mic was off: the talking is teammates.
+- render_plan.py got two options: "boost" (his line louder, default ~7 dB, limiter after) and "covers" (show other footage from the same VOD
+  over a black loading screen while he keeps talking).

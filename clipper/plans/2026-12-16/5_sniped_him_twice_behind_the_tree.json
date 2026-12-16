@@ -1,0 +1,171 @@
+{
+ "vod": "2959458530",
+ "pieces": [
+  [
+   1888.6,
+   1892.9
+  ],
+  [
+   1897.5,
+   1899.35
+  ],
+  [
+   1917.6,
+   1921.7
+  ],
+  [
+   1929.5,
+   1934.0
+  ],
+  [
+   1942.8,
+   1946.0
+  ]
+ ],
+ "title": "Sniped him. He came BACK.\nSniped him AGAIN.",
+ "setup": "Hiding behind a tree...",
+ "setup_until": 1.2,
+ "meaning": "Zodiac Resurgence (11-kill win), one spot behind a tree, one life, Mosin: Tmonk down (~1890, barrel blows up) and finished (headshot, LONGSHOT, BLOODTHIRSTY ~1891.5), 'We got people up here' (1898), Standing412 down + SQUAD WIPED in one shot (~1919.85), Tmonk parachutes back in and gets sniped out of the air (~1932.4), then finished (LONGSHOT headshot ~1944.25).",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 1890.0,
+   "e": 1891.0,
+   "spk": "callout"
+  },
+  {
+   "w": "HEADSHOT!",
+   "s": 1891.5,
+   "e": 1892.8,
+   "spk": "callout"
+  },
+  {
+   "w": "We",
+   "s": 1897.6,
+   "e": 1897.8,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 1897.95,
+   "e": 1898.43,
+   "spk": "me"
+  },
+  {
+   "w": "people",
+   "s": 1898.43,
+   "e": 1898.65,
+   "spk": "me"
+  },
+  {
+   "w": "up",
+   "s": 1898.65,
+   "e": 1898.91,
+   "spk": "me"
+  },
+  {
+   "w": "here.",
+   "s": 1898.91,
+   "e": 1899.3,
+   "spk": "me"
+  },
+  {
+   "w": "SQUAD WIPED!",
+   "s": 1919.9,
+   "e": 1921.5,
+   "spk": "callout"
+  },
+  {
+   "w": "HE'S BACK!",
+   "s": 1929.9,
+   "e": 1931.2,
+   "spk": "callout"
+  },
+  {
+   "w": "DOWN AGAIN!",
+   "s": 1932.45,
+   "e": 1933.9,
+   "spk": "callout"
+  },
+  {
+   "w": "HEADSHOT!",
+   "s": 1944.25,
+   "e": 1945.8,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   1888,
+   1890,
+   "calm"
+  ],
+  [
+   1890,
+   1893,
+   "shocked"
+  ],
+  [
+   1897,
+   1919.8,
+   "calm"
+  ],
+  [
+   1919.8,
+   1922,
+   "laugh"
+  ],
+  [
+   1929,
+   1932.4,
+   "shocked"
+  ],
+  [
+   1932.4,
+   1934.1,
+   "laugh"
+  ],
+  [
+   1942,
+   1944.2,
+   "calm"
+  ],
+  [
+   1944.2,
+   1947,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 1891.9,
+   "t1": 1892.85,
+   "box": "feed"
+  },
+  {
+   "t0": 1920.3,
+   "t1": 1921.65,
+   "box": "feed"
+  },
+  {
+   "t0": 1932.9,
+   "t1": 1933.95,
+   "box": "feed"
+  }
+ ],
+ "boost": [
+  [
+   1897.5,
+   1899.3
+  ]
+ ],
+ "memes": [
+  {
+   "t": 1944.35,
+   "kind": "smoked"
+  }
+ ],
+ "name": "2026-12-16_sniped_him_twice_behind_the_tree",
+ "caption": "Sniped him. He parachuted back in. Sniped him again. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming",
+ "type": "gameplay"
+}

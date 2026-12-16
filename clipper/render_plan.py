@@ -13,7 +13,9 @@ plan JSON:
   # optional (Dec 15, Colton: "put in the full context"):
   "pieces": [[a,b],[c,d]],            # VOD seconds, joined in order (setup, then payoff); replaces start/end
   "zooms": [{"t0","t1","box":"feed"|"banner"}],   # VOD seconds: blow up the kill feed / top-right banner (the 720 crop hides both)
-  "bleep": [[s,e]] }                  # VOD seconds: tone over a swear
+  "bleep": [[s,e]],                   # VOD seconds: tone over a swear
+  "boost": [[s,e]] or [[s,e,gain]],  # VOD seconds: his line louder (Dec 16; default x2.2 = ~7 dB, limiter after it)
+  "covers": [{"t0","t1","from"}] }    # VOD seconds: show the picture from "from" over t0-t1 (black loading screens), sound untouched
 usage: render_plan.py PLAN.json OUTDIR   -> OUTDIR/<name>.mp4 (TikTok-ready, ~3 Mbps)"""
 import json, os, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -41,17 +43,31 @@ with tempfile.TemporaryDirectory() as d:
         f = os.path.join(d, f"p{i}.mp4"); parts.append(f)
         subprocess.run(["python3", os.path.join(HERE, "twitch_fetch.py"), "window", str(plan["vod"]), str(a), str(b), f], check=True)
     bl = "+".join(f"between(t,{rel(x):.2f},{rel(y):.2f})" for x, y in plan.get("bleep", []))
-    if len(parts) == 1 and not bl:
+    bo = "".join(f"if(between(t,{rel(x[0]):.2f},{rel(x[1]):.2f}),{x[2] if len(x) > 2 else 2.2}," for x in plan.get("boost", []))
+    bo = bo + "1" + ")" * len(plan.get("boost", [])) if bo else ""
+    cov = []
+    for i, c in enumerate(plan.get("covers", [])):
+        f = os.path.join(d, f"cov{i}.mp4"); cov.append(f)
+        subprocess.run(["python3", os.path.join(HERE, "twitch_fetch.py"), "window", str(plan["vod"]), str(c["from"]), str(c["from"] + c["t1"] - c["t0"]), f], check=True)
+    if len(parts) == 1 and not bl and not bo and not cov:
         os.replace(parts[0], win)
     else:
         n = len(parts)
         fc = "".join(f"[{i}:v]fps=30,scale=1280:720,setsar=1,trim=0:{b - a:.3f},setpts=PTS-STARTPTS[v{i}];"
                      f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{b - a:.3f},asetpts=PTS-STARTPTS[a{i}];" for i, (a, b) in enumerate(PIECES))
         fc += "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][a]"
+        if cov:
+            fc = fc.replace("a=1[v][a]", "a=1[vb0][a]")
+            for i, c in enumerate(plan["covers"]):
+                o = rel(c["t0"]); last = "v" if i == len(cov) - 1 else f"vb{i + 1}"
+                fc = (f"[{n + i}:v]fps=30,scale=1280:720,setsar=1,trim=0:{c['t1'] - c['t0']:.3f},setpts=PTS-STARTPTS+{o}/TB[c{i}];" + fc
+                      + f";[vb{i}][c{i}]overlay=0:0:eof_action=pass:enable='between(t,{o},{o + c['t1'] - c['t0']:.3f})'[{last}]")
+        if bo:
+            fc = fc.replace("a=1[v][a]", "a=1[v][a0]").replace("a=1[vb0][a]", "a=1[vb0][a0]") + f";[a0]volume='{bo}':eval=frame,alimiter=limit=0.95:level=0[a]"
         if bl:
             fc += (f";[a]volume='if(gt({bl},0),0,1)':eval=frame[q];sine=f=1000:r=48000:d={TOTAL:.3f},volume='if(gt({bl},0),0.35,0)':eval=frame,"
                    "aformat=channel_layouts=stereo[s];[q][s]amix=inputs=2:normalize=0:duration=first[a2]")
-        subprocess.run(["ffmpeg", "-v", "error", "-y", *[x for f in parts for x in ("-i", f)], "-filter_complex", fc, "-map", "[v]",
+        subprocess.run(["ffmpeg", "-v", "error", "-y", *[x for f in parts + cov for x in ("-i", f)], "-filter_complex", fc, "-map", "[v]",
                         "-map", "[a2]" if bl else "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-c:a", "aac", "-b:a", "192k", win], check=True)
     moods = []; off = 0.0
     for a, b in PIECES:

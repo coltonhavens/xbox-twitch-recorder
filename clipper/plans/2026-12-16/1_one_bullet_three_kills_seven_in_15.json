@@ -1,0 +1,108 @@
+{
+ "vod": "2959779910",
+ "pieces": [
+  [
+   4349.3,
+   4368.1
+  ]
+ ],
+ "title": "ONE bullet. THREE kills.\n7 kills in 15 seconds",
+ "setup": "Watch the kill feed...",
+ "setup_until": 1.6,
+ "meaning": "Stay Frosty (snowman mode) multiplayer, one life: one sniper shot kills IGotZeroKills + GodsSoldiers33 + MasterChief 89 (VOD ~4351.45, mag 7->6, 440 XP), AllJackedUp44 with the secondary (~4353.5), one shot kills MasterChief 89 + AllJackedUp44 (~4360.4, mag 6->5, BLOODTHIRSTY), IGotZeroKills (~4366.1, mag 5->4). Kill feed read by eye: 7 lines, all his. He never speaks in this stream, so callouts only.",
+ "words": [
+  {
+   "w": "3",
+   "s": 4351.45,
+   "e": 4351.75,
+   "spk": "callout"
+  },
+  {
+   "w": "KILLS!",
+   "s": 4351.75,
+   "e": 4352.9,
+   "spk": "callout"
+  },
+  {
+   "w": "4!",
+   "s": 4353.55,
+   "e": 4354.7,
+   "spk": "callout"
+  },
+  {
+   "w": "2 MORE!",
+   "s": 4360.45,
+   "e": 4361.0,
+   "spk": "callout"
+  },
+  {
+   "w": "6!",
+   "s": 4361.0,
+   "e": 4361.9,
+   "spk": "callout"
+  },
+  {
+   "w": "7 KILLS!",
+   "s": 4366.1,
+   "e": 4367.6,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   4349.3,
+   4351.4,
+   "calm"
+  ],
+  [
+   4351.4,
+   4355.5,
+   "shocked"
+  ],
+  [
+   4355.5,
+   4360.4,
+   "calm"
+  ],
+  [
+   4360.4,
+   4362.5,
+   "shocked"
+  ],
+  [
+   4362.5,
+   4366.1,
+   "calm"
+  ],
+  [
+   4366.1,
+   4368.2,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 4351.65,
+   "t1": 4353.05,
+   "box": "feed"
+  },
+  {
+   "t0": 4353.8,
+   "t1": 4355.8,
+   "box": "feed"
+  },
+  {
+   "t0": 4360.75,
+   "t1": 4362.6,
+   "box": "feed"
+  },
+  {
+   "t0": 4366.5,
+   "t1": 4368.0,
+   "box": "feed"
+  }
+ ],
+ "name": "2026-12-16_one_bullet_three_kills_seven_in_15",
+ "caption": "One bullet, three kills. Seven in 15 seconds. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming",
+ "type": "gameplay"
+}

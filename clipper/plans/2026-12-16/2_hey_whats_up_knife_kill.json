@@ -1,0 +1,233 @@
+{
+ "vod": "2959458530",
+ "pieces": [
+  [
+   1514.3,
+   1523.75
+  ],
+  [
+   1524.65,
+   1526.5
+  ],
+  [
+   1532.2,
+   1535.5
+  ]
+ ],
+ "title": "Dropped him, then ran over\nto say WHAT'S UP",
+ "setup": "One guy by the truck...",
+ "setup_until": 1.5,
+ "meaning": "Zodiac Resurgence (11-kill win): sniper down on G4T0R4811 (~1516), 'Downed his a**', he runs around the truck and knives him: 'Hey, what's up, b****?' (~1521.7), gets downed himself, 'Oh, I don't have a stim', teammate revives him in the open: 'Risky business picking me up right there. Risky business.'",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 1515.95,
+   "e": 1517.1,
+   "spk": "callout"
+  },
+  {
+   "w": "Downed",
+   "s": 1517.4,
+   "e": 1517.85,
+   "spk": "me"
+  },
+  {
+   "w": "his",
+   "s": 1517.85,
+   "e": 1518.03,
+   "spk": "me"
+  },
+  {
+   "w": "a**.",
+   "s": 1518.03,
+   "e": 1518.4,
+   "spk": "me"
+  },
+  {
+   "w": "Hey,",
+   "s": 1521.3,
+   "e": 1521.6,
+   "spk": "me"
+  },
+  {
+   "w": "what's",
+   "s": 1521.6,
+   "e": 1521.81,
+   "spk": "me"
+  },
+  {
+   "w": "up,",
+   "s": 1521.81,
+   "e": 1521.99,
+   "spk": "me"
+  },
+  {
+   "w": "b****?",
+   "s": 1521.99,
+   "e": 1522.35,
+   "spk": "me"
+  },
+  {
+   "w": "KNIFED!",
+   "s": 1522.65,
+   "e": 1523.6,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh,",
+   "s": 1524.79,
+   "e": 1525.17,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 1525.23,
+   "e": 1525.59,
+   "spk": "me"
+  },
+  {
+   "w": "don't",
+   "s": 1525.59,
+   "e": 1525.71,
+   "spk": "me"
+  },
+  {
+   "w": "have",
+   "s": 1525.71,
+   "e": 1525.85,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 1525.85,
+   "e": 1525.99,
+   "spk": "me"
+  },
+  {
+   "w": "stim.",
+   "s": 1525.99,
+   "e": 1526.4,
+   "spk": "me"
+  },
+  {
+   "w": "Risky",
+   "s": 1532.45,
+   "e": 1532.96,
+   "spk": "me"
+  },
+  {
+   "w": "business",
+   "s": 1532.96,
+   "e": 1533.22,
+   "spk": "me"
+  },
+  {
+   "w": "picking",
+   "s": 1533.22,
+   "e": 1533.58,
+   "spk": "me"
+  },
+  {
+   "w": "me",
+   "s": 1533.58,
+   "e": 1533.76,
+   "spk": "me"
+  },
+  {
+   "w": "up",
+   "s": 1533.76,
+   "e": 1533.92,
+   "spk": "me"
+  },
+  {
+   "w": "right",
+   "s": 1533.92,
+   "e": 1534.06,
+   "spk": "me"
+  },
+  {
+   "w": "there.",
+   "s": 1534.06,
+   "e": 1534.4,
+   "spk": "me"
+  },
+  {
+   "w": "Risky",
+   "s": 1534.5,
+   "e": 1534.88,
+   "spk": "me"
+  },
+  {
+   "w": "business.",
+   "s": 1534.88,
+   "e": 1535.4,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   1514.3,
+   1515.9,
+   "calm"
+  ],
+  [
+   1515.9,
+   1521.2,
+   "laugh"
+  ],
+  [
+   1521.2,
+   1522.6,
+   "rage"
+  ],
+  [
+   1522.6,
+   1527,
+   "shocked"
+  ],
+  [
+   1532,
+   1536,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 1516.65,
+   "t1": 1517.9,
+   "box": "banner"
+  },
+  {
+   "t0": 1522.4,
+   "t1": 1523.7,
+   "box": "feed"
+  }
+ ],
+ "bleep": [
+  [
+   1522.06,
+   1522.24
+  ]
+ ],
+ "boost": [
+  [
+   1517.3,
+   1518.5
+  ],
+  [
+   1521.2,
+   1522.4
+  ],
+  [
+   1524.7,
+   1526.5
+  ],
+  [
+   1532.2,
+   1535.5
+  ]
+ ],
+ "name": "2026-12-16_hey_whats_up_knife_kill",
+ "caption": "Dropped him. Then I ran over to say what's up. Risky business. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming",
+ "type": "gameplay"
+}

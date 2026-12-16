@@ -997,14 +997,61 @@
      3467.4,
      3468.75,
      "four_sniper_downs_then_in_trouble (line: I like a challenge)"
+    ],
+    [
+     3837.0,
+     3865.2,
+     "getting_worked_by_a_bot"
+    ],
+    [
+     3173.4,
+     3179.9,
+     "snowball_tip_then_proof (tip)"
+    ],
+    [
+     4172.3,
+     4179.7,
+     "snowball_tip_then_proof (proof)"
+    ],
+    [
+     4212.6,
+     4214.5,
+     "snowball_tip_then_proof (line)"
     ]
    ],
-   "note": "Dec 14 evening stream (85 min, Warzone Resurgence). 720p 2.86 Mbps average (still low). Muted 360-540. Transcribed (small.en VAD) 2026-12-15. Every scan candidate checked by eye. Unused: pistol triple 706/715.2/721.7 (silent; make it a clip next), snowball double 4175/4180 (teammate HAVENS07 also down), 1176.5/1186 double then 'You bought me back... show them what I did... but I got like three of them' 1205-1276. Not one-shots after mag check: 1500 (2 shots), 1794 + 4203 (snowball finished the down). 4708-4960 family/private talk: never use. gamehype Dec 15 run: end screens read, NOT yet built, kill reels owed: (a) Rebirth VICTORY 14 kills 5365 damage, ends VOD ~1265 (audio muted 360-540, check drop); (b) Zodiac VICTORY 11 kills 4609 damage, end screen ~2217; (c) Zodiac PLACED 2ND 10 kills 4948 damage, ends ~3575. Under 10: 11TH (4), 11TH (0), ENEMY VICTORY (9, ~4457)."
+   "note": "Dec 14 evening stream (85 min, Warzone Resurgence). 720p 2.86 Mbps average (still low). Muted 360-540. Transcribed (small.en VAD) 2026-12-15. Every scan candidate checked by eye. Unused: pistol triple 706/715.2/721.7 (silent; make it a clip next), snowball double 4175/4180 (teammate HAVENS07 also down), 1176.5/1186 double then 'You bought me back... show them what I did... but I got like three of them' 1205-1276. Not one-shots after mag check: 1500 (2 shots), 1794 + 4203 (snowball finished the down). 4708-4960 family/private talk: never use. gamehype Dec 15 run: end screens read, NOT yet built, kill reels owed: (a) Rebirth VICTORY 14 kills 5365 damage, ends VOD ~1265 (audio muted 360-540, check drop); (b) Zodiac VICTORY 11 kills 4609 damage, end screen ~2217; (c) Zodiac PLACED 2ND 10 kills 4948 damage, ends ~3575. Under 10: 11TH (4), 11TH (0), ENEMY VICTORY (9, ~4457). Dec 16: bot clip + snowball tip clip cut. Pistol triple 706-722 checked again: the enemies are hidden behind the gun/in shadow in all 3 downs, so it fails 'kills must be seen'; keep it for a montage only."
   },
   "2959458530": {
-   "transcribed": false,
+   "transcribed": true,
+   "clipped": [
+    [
+     1514.3,
+     1535.5,
+     "hey_whats_up_knife_kill"
+    ],
+    [
+     1888.6,
+     1946.0,
+     "sniped_him_twice_behind_the_tree (pieces 1888.6-1892.9, 1897.5-1899.35, 1917.6-1921.7, 1929.5-1934, 1942.8-1946)"
+    ]
+   ],
+   "note": "Dec 15 morning stream, Casual Resurgence Quads on Zodiac, 2 games. Game 1: 2ND PLACE, 17 kills, 4.25, 7201 damage: FULL GAME kill reel built, VOD 160-1094 (window NOT blocked for clips). Game 2: VICTORY, 11 kills, 7.00, 5115 damage: FULL GAME kill reel built, VOD 1320-2109 (window NOT blocked). Snowball hype edit (gamehype/dec15_snowball_win) uses snowball kills at VOD 353, 541-545, 606, 619-621, 774-778 and the snowball win at 2101. Still good for clips: sniper squad wipe + double VOD 1918-1920, 'Hey, what's up b****' knife kill VOD 1521, glider bomb VOD 441, rooftop squad wipe + BLOODTHIRSTY VOD 471-479. Private talk: VOD 1629-1645, 1728-1758, 2147-2192: never use. VOD 1230-1310 other audio (TV/phone): never use. Dec 16: two vertical clips cut (knife kill, tree sniper). Still unused: 471-479 rooftop, 1018-1091 'I have to kill three people... oh he's hurt... no, we lost?' final circle, 1476-1496 '$5,000 money bag is there every game' tip."
+  },
+  "2959779910": {
+   "transcribed": true,
+   "clipped": [
+    [
+     4349.3,
+     4368.1,
+     "one_bullet_three_kills_seven_in_15"
+    ]
+   ],
+   "note": "Dec 15 stream (87 min, 720p 2.86 Mbps, not muted). Mostly menus; MW4 multiplayer 2690-3180 (2 snowball fights, both DEFEAT) and Stay Frosty snowman mode 3985-4590 (DEFEAT 2-4) + 4800-end. Colton's mic is OFF the whole stream (his voice tag never lights): callouts only. The line 'Oh my gosh, these guys are hard to...' 5089 is teammate Primetime_snoope, NOT Colton. Best moment = 7 kills in 15 s (4351-4366), used in the Dec 16 vertical clip. Same game, still unused: triple 4222-4229 and a 5-kill run 4422-4438.5 (feed read, not yet checked for what's visible on screen)."
+  },
+  "2960082655": {
+   "transcribed": true,
    "clipped": [],
-   "note": "Dec 15 morning stream, Casual Resurgence Quads on Zodiac, 2 games. Game 1: 2ND PLACE, 17 kills, 4.25, 7201 damage: FULL GAME kill reel built, VOD 160-1094 (window NOT blocked for clips). Game 2: VICTORY, 11 kills, 7.00, 5115 damage: FULL GAME kill reel built, VOD 1320-2109 (window NOT blocked). Snowball hype edit (gamehype/dec15_snowball_win) uses snowball kills at VOD 353, 541-545, 606, 619-621, 774-778 and the snowball win at 2101. Still good for clips: sniper squad wipe + double VOD 1918-1920, 'Hey, what's up b****' knife kill VOD 1521, glider bomb VOD 441, rooftop squad wipe + BLOODTHIRSTY VOD 471-479. Private talk: VOD 1629-1645, 1728-1758, 2147-2192: never use. VOD 1230-1310 other audio (TV/phone): never use."
+   "note": "Dec 15/16 stream (11 min, 720p 2.87 Mbps). One Domination game on Shoot House, ended about 198-189, stream cut at LEAVE GAME. Colton's voice tag never lights: the constant talking is a teammate running the team. Only single kills (about 22, 520, 537, 593, 633), no multi-kill: nothing to clip."
   }
  },
  "headshots": {
@@ -1492,7 +1539,8 @@
    ],
    "weapon": "pistol",
    "his_line": null,
-   "used_in": null
+   "used_in": null,
+   "note": "enemies barely visible on screen: montage filler only. Line before it: 'I just got sniped by a f***ing robot' 678.95-681.05"
   },
   {
    "vod": "2958962421",
@@ -1537,7 +1585,8 @@
    ],
    "weapon": "snowball",
    "his_line": null,
-   "used_in": null
+   "used_in": "2026-12-16_snowball_tip_then_proof (first down + finish only)",
+   "note": "2nd down (mustard_edward ~4180) happens as he gets downed, not clear on screen"
   },
   {
    "vod": "2944595531",
@@ -1679,6 +1728,136 @@
    "weapon": "sniper/LMG",
    "his_line": null,
    "used_in": null
+  },
+  {
+   "vod": "2959779910",
+   "game": "Stay Frosty (snowman mode), DEFEAT 2-4",
+   "t_first": 4351.45,
+   "t_last": 4366.1,
+   "n": 7,
+   "kind": "triple collateral + pistol kill + double collateral + one-shot, one life",
+   "victims": [
+    "IGotZeroKills",
+    "GodsSoldiers33",
+    "MasterChief 89",
+    "AllJackedUp44",
+    "MasterChief 89",
+    "AllJackedUp44",
+    "IGotZeroKills"
+   ],
+   "weapon": "sniper + secondary",
+   "his_line": null,
+   "used_in": "2026-12-16_one_bullet_three_kills_seven_in_15"
+  },
+  {
+   "vod": "2959779910",
+   "game": "Stay Frosty (snowman mode), DEFEAT 2-4",
+   "t_first": 4222.3,
+   "t_last": 4229.1,
+   "n": 3,
+   "kind": "sniper triple in 7 s",
+   "victims": [
+    "AllJackedUp44",
+    "MasterChief 89",
+    "AllJackedUp44"
+   ],
+   "weapon": "sniper",
+   "his_line": null,
+   "used_in": null,
+   "note": "read from the kill feed; 2nd kill is through a window, check what is visible"
+  },
+  {
+   "vod": "2959779910",
+   "game": "Stay Frosty (snowman mode), DEFEAT 2-4",
+   "t_first": 4421.8,
+   "t_last": 4438.5,
+   "n": 5,
+   "kind": "5-kill run in 17 s",
+   "victims": [
+    "MasterChief 89",
+    "IGotZeroKills",
+    "MasterChief 89",
+    "BigChalk337689",
+    "GodsSoldiers33"
+   ],
+   "weapon": "sniper + secondary",
+   "his_line": null,
+   "used_in": null,
+   "note": "read from the kill feed at 1 fps; check visibility before using"
+  },
+  {
+   "vod": "2959779910",
+   "game": "Stay Frosty (snowman mode), DEFEAT 2-4",
+   "t_first": 4315.8,
+   "t_last": 4320.4,
+   "n": 2,
+   "kind": "double",
+   "victims": [
+    "AllJackedUp44",
+    "IGotZeroKills"
+   ],
+   "weapon": "secondary",
+   "his_line": null,
+   "used_in": null
+  },
+  {
+   "vod": "2959779910",
+   "game": "Stay Frosty, city map",
+   "t_first": 5185.8,
+   "t_last": 5187.2,
+   "n": 2,
+   "kind": "sniper double in 1.5 s",
+   "victims": [
+    "[TISM]Fishman",
+    "MallardMafia"
+   ],
+   "weapon": "sniper",
+   "his_line": null,
+   "used_in": null
+  },
+  {
+   "vod": "2959458530",
+   "game": "Zodiac Resurgence, VICTORY 11 kills",
+   "t_first": 1890.0,
+   "t_last": 1944.3,
+   "n": 3,
+   "kind": "3 sniper downs from one tree, one life, squad wiped (Tmonk twice)",
+   "victims": [
+    "Tmonk",
+    "Standing412",
+    "Tmonk"
+   ],
+   "weapon": "Mosin-Nagant",
+   "his_line": "Got people up here (VOD 1897.9)",
+   "used_in": "kill reel g2 + 2026-12-16_sniped_him_twice_behind_the_tree"
+  },
+  {
+   "vod": "2959458530",
+   "game": "Zodiac Resurgence, VICTORY 11 kills",
+   "t_first": 1796.0,
+   "t_last": 1803.5,
+   "n": 2,
+   "kind": "sniper double, both finished",
+   "victims": [],
+   "weapon": "Mosin-Nagant",
+   "his_line": null,
+   "used_in": "kill reel g2",
+   "note": "victims not read yet"
+  },
+  {
+   "vod": "2959458530",
+   "game": "Zodiac Resurgence, 2ND PLACE 17 kills",
+   "t_first": 471.5,
+   "t_last": 477.0,
+   "n": 2,
+   "kind": "rooftop sniper double, squad wiped, BLOODTHIRSTY",
+   "victims": [
+    "MilkShoot",
+    "VirgaLament"
+   ],
+   "weapon": "Mosin-Nagant",
+   "his_line": null,
+   "used_in": "kill reel g1"
   }
  ],
  "oneshots": [
@@ -1746,6 +1925,84 @@
    "his_line": "I like a challenge (VOD 3467.7)",
    "used_in": "2026-12-15_four_sniper_downs_then_in_trouble",
    "note": "mag count dropped once (checked by eye)"
+  },
+  {
+   "vod": "2959779910",
+   "game": "Stay Frosty (snowman mode), DEFEAT 2-4",
+   "t_shot": 4351.4,
+   "t_down": 4351.5,
+   "victim": "IGotZeroKills + GodsSoldiers33 + MasterChief 89",
+   "weapon": "sniper",
+   "down_or_kill": "kill",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-16_one_bullet_three_kills_seven_in_15",
+   "note": "mag 7->6: three kills, one bullet"
+  },
+  {
+   "vod": "2959779910",
+   "game": "Stay Frosty (snowman mode), DEFEAT 2-4",
+   "t_shot": 4360.35,
+   "t_down": 4360.45,
+   "victim": "MasterChief 89 + AllJackedUp44",
+   "weapon": "sniper",
+   "down_or_kill": "kill",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-16_one_bullet_three_kills_seven_in_15",
+   "note": "mag 6->5: two kills, one bullet"
+  },
+  {
+   "vod": "2959779910",
+   "game": "Stay Frosty (snowman mode), DEFEAT 2-4",
+   "t_shot": 4366.0,
+   "t_down": 4366.1,
+   "victim": "IGotZeroKills",
+   "weapon": "sniper",
+   "down_or_kill": "kill",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-16_one_bullet_three_kills_seven_in_15",
+   "note": "mag 5->4"
+  },
+  {
+   "vod": "2959458530",
+   "game": "Zodiac Resurgence, 2ND PLACE 17 kills",
+   "t_shot": 471.3,
+   "t_down": 471.5,
+   "victim": "MilkShoot",
+   "weapon": "Mosin-Nagant",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "kill reel g1",
+   "note": "mag 5->4 (checked by eye)"
+  },
+  {
+   "vod": "2959458530",
+   "game": "Zodiac Resurgence, 2ND PLACE 17 kills",
+   "t_shot": 476.8,
+   "t_down": 477.0,
+   "victim": "VirgaLament",
+   "weapon": "Mosin-Nagant",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "kill reel g1",
+   "note": "mag 3->2 (checked by eye)"
+  },
+  {
+   "vod": "2959458530",
+   "game": "Zodiac Resurgence, VICTORY 11 kills",
+   "t_shot": 1932.3,
+   "t_down": 1932.45,
+   "victim": "Tmonk",
+   "weapon": "Mosin-Nagant",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "kill reel g2 + 2026-12-16_sniped_him_twice_behind_the_tree",
+   "note": "shot out of his parachute, armor break + down on one bullet (missed the shot before it)"
   }
  ],
  "scan_pool": {

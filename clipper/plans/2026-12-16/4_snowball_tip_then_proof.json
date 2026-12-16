@@ -1,0 +1,290 @@
+{
+ "vod": "2958962421",
+ "pieces": [
+  [
+   3173.4,
+   3179.9
+  ],
+  [
+   4172.3,
+   4179.7
+  ],
+  [
+   4212.6,
+   4214.5
+  ]
+ ],
+ "title": "\"You can kill somebody\nwith 2 SNOWBALLS\"",
+ "meaning": "He explains the snowball pack: 'They have the same damage as a throwing knife, but you get 10 of them. As long as you hit your shots, you can kill somebody with two snowballs.' Joined to the proof later in the same stream: xxPricedArryx downed (~4175) and finished (~4178.6) with snowballs. Then: 'Those snowballs are so much fun.'",
+ "words": [
+  {
+   "w": "They",
+   "s": 3173.42,
+   "e": 3173.76,
+   "spk": "me"
+  },
+  {
+   "w": "have",
+   "s": 3173.76,
+   "e": 3173.92,
+   "spk": "me"
+  },
+  {
+   "w": "the",
+   "s": 3173.92,
+   "e": 3174.06,
+   "spk": "me"
+  },
+  {
+   "w": "same",
+   "s": 3174.06,
+   "e": 3174.22,
+   "spk": "me"
+  },
+  {
+   "w": "damage",
+   "s": 3174.22,
+   "e": 3174.56,
+   "spk": "me"
+  },
+  {
+   "w": "as",
+   "s": 3174.56,
+   "e": 3174.74,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 3174.74,
+   "e": 3174.88,
+   "spk": "me"
+  },
+  {
+   "w": "throwing",
+   "s": 3174.88,
+   "e": 3175.08,
+   "spk": "me"
+  },
+  {
+   "w": "knife,",
+   "s": 3175.08,
+   "e": 3175.36,
+   "spk": "me"
+  },
+  {
+   "w": "but",
+   "s": 3175.4,
+   "e": 3175.48,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 3175.48,
+   "e": 3175.6,
+   "spk": "me"
+  },
+  {
+   "w": "get",
+   "s": 3175.6,
+   "e": 3175.78,
+   "spk": "me"
+  },
+  {
+   "w": "10",
+   "s": 3175.78,
+   "e": 3176.0,
+   "spk": "me"
+  },
+  {
+   "w": "of",
+   "s": 3176.0,
+   "e": 3176.14,
+   "spk": "me"
+  },
+  {
+   "w": "them.",
+   "s": 3176.14,
+   "e": 3176.5,
+   "spk": "me"
+  },
+  {
+   "w": "As",
+   "s": 3176.9,
+   "e": 3177.1,
+   "spk": "me"
+  },
+  {
+   "w": "long",
+   "s": 3177.1,
+   "e": 3177.28,
+   "spk": "me"
+  },
+  {
+   "w": "as",
+   "s": 3177.28,
+   "e": 3177.4,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 3177.4,
+   "e": 3177.48,
+   "spk": "me"
+  },
+  {
+   "w": "hit",
+   "s": 3177.48,
+   "e": 3177.6,
+   "spk": "me"
+  },
+  {
+   "w": "your",
+   "s": 3177.6,
+   "e": 3177.72,
+   "spk": "me"
+  },
+  {
+   "w": "shots,",
+   "s": 3177.72,
+   "e": 3178.0,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 3178.0,
+   "e": 3178.16,
+   "spk": "me"
+  },
+  {
+   "w": "can",
+   "s": 3178.16,
+   "e": 3178.32,
+   "spk": "me"
+  },
+  {
+   "w": "kill",
+   "s": 3178.32,
+   "e": 3178.52,
+   "spk": "me"
+  },
+  {
+   "w": "somebody",
+   "s": 3178.52,
+   "e": 3178.84,
+   "spk": "me"
+  },
+  {
+   "w": "with",
+   "s": 3178.84,
+   "e": 3179.02,
+   "spk": "me"
+  },
+  {
+   "w": "two",
+   "s": 3179.02,
+   "e": 3179.18,
+   "spk": "me"
+  },
+  {
+   "w": "snowballs.",
+   "s": 3179.18,
+   "e": 3179.74,
+   "spk": "me"
+  },
+  {
+   "w": "DOWN!",
+   "s": 4175.1,
+   "e": 4176.3,
+   "spk": "callout"
+  },
+  {
+   "w": "FINISHED!",
+   "s": 4178.6,
+   "e": 4179.6,
+   "spk": "callout"
+  },
+  {
+   "w": "Those",
+   "s": 4212.7,
+   "e": 4212.86,
+   "spk": "me"
+  },
+  {
+   "w": "snowballs",
+   "s": 4212.86,
+   "e": 4213.28,
+   "spk": "me"
+  },
+  {
+   "w": "are",
+   "s": 4213.28,
+   "e": 4213.44,
+   "spk": "me"
+  },
+  {
+   "w": "so",
+   "s": 4213.44,
+   "e": 4213.6,
+   "spk": "me"
+  },
+  {
+   "w": "much",
+   "s": 4213.6,
+   "e": 4213.76,
+   "spk": "me"
+  },
+  {
+   "w": "fun.",
+   "s": 4213.76,
+   "e": 4214.2,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   3173,
+   3180,
+   "calm"
+  ],
+  [
+   4172,
+   4175,
+   "calm"
+  ],
+  [
+   4175,
+   4178.5,
+   "shocked"
+  ],
+  [
+   4178.5,
+   4215,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 4175.35,
+   "t1": 4176.8,
+   "box": "feed"
+  },
+  {
+   "t0": 4178.85,
+   "t1": 4179.65,
+   "box": "feed"
+  }
+ ],
+ "boost": [
+  [
+   3173.4,
+   3179.9
+  ],
+  [
+   4212.6,
+   4214.4
+  ]
+ ],
+ "name": "2026-12-16_snowball_tip_then_proof",
+ "caption": "Two snowballs can kill somebody. You just gotta hit your shots. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming",
+ "type": "gameplay"
+}
