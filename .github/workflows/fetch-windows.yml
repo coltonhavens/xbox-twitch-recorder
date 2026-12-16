@@ -33,8 +33,10 @@ jobs:
           f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'clipper/fetchjobs/' | grep '\.json$' | head -1)
           mkdir -p win
           python3 - "$f" <<'PY'
-          import json, subprocess, sys
-          for w in json.load(open(sys.argv[1]))["windows"]:
+          import json, os, subprocess, sys
+          job = json.load(open(sys.argv[1]))
+          if job.get("allow_muted"): os.environ["ALLOW_MUTED"] = "1"   # inspection only, never for a post
+          for w in job["windows"]:
               r = subprocess.run([sys.executable, "clipper/twitch_fetch.py", "window", str(w["vod"]), str(w["start"]), str(w["end"]), f"win/{w['name']}.mp4"])
               print(w["name"], "ok" if r.returncode == 0 else "FAILED", flush=True)
           PY
