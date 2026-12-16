@@ -686,3 +686,6 @@ Drive "Kill Library" is made outside this repo (no write access from here). 14 f
   2929897580 00-34-12 + 02-24-51. NONE: 2924608207 00-54-26 + 01-39-23 (he is downed and pinging).
 Why: it counts ping lines ("Danger!", "an enemy"), counts one victim twice (down + finish, or a misread name), and counts teammates' kills.
 Doubles likely have the same problem. Always read the kill feed yourself; count DIFFERENT victims on HIS lines only.
+- Scan pool part 2 (Dec 16): scan_results/2026-12-16_missed_streams.json = 6 older saved streams the first scan missed (2924509352, 2924608207,
+  2926195809, 2926401218, 2926711016, 2929844026) + the 3 newest. All saved streams are now scanned once. Still candidates only: check by eye.
+  The scan also MISSES some (VOD 2959458530: it found 5 multi-kills, the hand check for the kill reels found more).
