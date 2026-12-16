@@ -671,3 +671,10 @@ gamehype/dec15_airstrike_fix/plan.json (the fixed airstrike clip). Not in plans/
   fetch-windows.yml saves the windows as an artifact ("windows", 7 days). Full 720p with sound.
 - First one: gamehype/dec16_old_sniper_13 (13 sniper downs from 4 fights, finish = no-scope, his line "So the shots are hitting there").
 - WATCH FIRST (Colton, same night): "I want to watch some of these before we post it." Send videos to watch, say nothing posts until he OKs it.
+
+## FINISHED EDITS GO TO GOOGLE DRIVE (Colton, Dec 15 2026: "Put them in Google Drive, I don't want these going only to my Mac")
+- Every approved edit: push clipper/drivejobs/<name>.json {"folder":"Approved Videos","sub":"<dates>","files":[{"name","url","sha256"}]};
+  drive-upload.yml saves them to <stream archive folder>/Approved Videos/<sub>/ and checks size + checksum.
+  url = public link from Higgsfield media_upload + PUT + media_confirm. Name files by post day and account.
+- NEVER put hype edits / kill reels in "Daily Clips": the Mac poster auto-schedules whatever it finds there (double posts).
+- In the Mac post command give the direct links, so nothing has to be downloaded by hand.
