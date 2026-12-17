@@ -332,7 +332,10 @@
 "sheet": "2929897580_8675.jpg",
 "vod": "2929897580",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": "2026-12-17_triple_threat_thursday_montage",
+"note": "checked by eye Dec 17: 3 real down(s)",
+"real_n": 3
 },
 {
 "t_first": 2725.67,
@@ -1443,7 +1446,10 @@
 "sheet": "2931992210_387.jpg",
 "vod": "2931992210",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": "2026-12-17_triple_threat_thursday_montage",
+"note": "checked by eye Dec 17: 3 real down(s)",
+"real_n": 3
 },
 {
 "t_first": 441.67,
@@ -1965,7 +1971,10 @@
 "sheet": "2934307253_2844.jpg",
 "vod": "2934307253",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": "plans_queue/2026-12-18_ready",
+"note": "checked by eye Dec 17: 2 real down(s)",
+"real_n": 2
 },
 {
 "t_first": 357.67,
@@ -2403,7 +2412,10 @@
 "sheet": "2936703038_5361.jpg",
 "vod": "2936703038",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": null,
+"note": "checked by eye Dec 17: 2 real down(s)",
+"real_n": 2
 },
 {
 "t_first": 242.67,
@@ -2717,7 +2729,10 @@
 "sheet": "2938405331_1885.jpg",
 "vod": "2938405331",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": "2026-12-17_triple_threat_thursday_montage",
+"note": "checked by eye Dec 17: 3 real down(s)",
+"real_n": 3
 },
 {
 "t_first": 1942.67,
@@ -3043,7 +3058,10 @@
 "sheet": "2939971395_9620.jpg",
 "vod": "2939971395",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": null,
+"note": "checked by eye Dec 17: 2 real down(s)",
+"real_n": 2
 },
 {
 "t_first": 11061.33,
@@ -4248,7 +4266,10 @@
 "sheet": "2954745284_680.jpg",
 "vod": "2954745284",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": null,
+"note": "checked by eye Dec 17: 3 real down(s)",
+"real_n": 3
 },
 {
 "t_first": 1624.33,
@@ -4340,7 +4361,10 @@
 "sheet": "2954745284_4560.jpg",
 "vod": "2954745284",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": null,
+"note": "checked by eye Dec 17: 4 real down(s)",
+"real_n": 4
 },
 {
 "t_first": 4719.0,
@@ -4849,7 +4873,10 @@
 "sheet": "2957874938_5349.jpg",
 "vod": "2957874938",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": "2026-12-17_backed_into_a_staircase",
+"note": "checked by eye Dec 17: 3 real down(s)",
+"real_n": 3
 },
 {
 "t_first": 671.33,
@@ -4935,7 +4962,10 @@
 "sheet": "2957978413_4706.jpg",
 "vod": "2957978413",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": "2026-12-17_three_in_the_tunnel_clip_that",
+"note": "checked by eye Dec 17: 3 real down(s)",
+"real_n": 3
 },
 {
 "t_first": 5734.67,
@@ -4951,7 +4981,10 @@
 "sheet": "2957978413_5734.jpg",
 "vod": "2957978413",
 "used_clip": [],
-"verified": false
+"verified": true,
+"used_in": null,
+"note": "checked by eye Dec 17: 1 real down(s)",
+"real_n": 1
 },
 {
 "t_first": 881.0,

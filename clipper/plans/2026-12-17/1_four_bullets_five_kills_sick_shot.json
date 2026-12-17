@@ -1,0 +1,151 @@
+{
+ "vod": "2959549470",
+ "pieces": [
+  [
+   74.8,
+   83.5
+  ],
+  [
+   377.9,
+   386.4
+  ]
+ ],
+ "title": "4 bullets. 5 KILLS.\n\"That was a SICK shot\"",
+ "setup": "Count the bullets...",
+ "setup_until": 0.75,
+ "meaning": "MW4 Domination (VICTORY 200-111, 30 kills), two moments of the same game: sniper triple in 3.6 s with 3 bullets (mag 7->6->5->4; freshfargo60 75.6, UraWizurdHarry 77.8, Drankgy1 79.2, TRIPLE KILL medal 82.7), then comes around the wall, two enemies on the A flag, one sniper bullet (mag 7->6 at ~379.65) kills MonteNo2 and [I'm63]mbergg63 at the same time: 'Let's go dude, that was a sick shot dude.' (voice tag lit 380.7-386.7)",
+ "moods": [
+  [
+   74.8,
+   75.6,
+   "calm"
+  ],
+  [
+   75.6,
+   79.2,
+   "shocked"
+  ],
+  [
+   79.2,
+   83.6,
+   "laugh"
+  ],
+  [
+   377.9,
+   379.6,
+   "calm"
+  ],
+  [
+   379.6,
+   381.2,
+   "shocked"
+  ],
+  [
+   381.2,
+   386.5,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 79.9,
+   "t1": 81.5,
+   "box": "feed"
+  },
+  {
+   "t0": 380.6,
+   "t1": 382.6,
+   "box": "feed"
+  }
+ ],
+ "boost": [
+  [
+   381.2,
+   386.2,
+   2.4
+  ]
+ ],
+ "words": [
+  {
+   "w": "ONE!",
+   "s": 75.6,
+   "e": 76.4,
+   "spk": "callout"
+  },
+  {
+   "w": "TWO!",
+   "s": 77.8,
+   "e": 78.6,
+   "spk": "callout"
+  },
+  {
+   "w": "TRIPLE!",
+   "s": 79.2,
+   "e": 80.0,
+   "spk": "callout"
+  },
+  {
+   "w": "COLLATERAL!",
+   "s": 379.65,
+   "e": 380.45,
+   "spk": "callout"
+  },
+  {
+   "w": "Let's",
+   "s": 381.42,
+   "e": 382.0,
+   "spk": "me"
+  },
+  {
+   "w": "go",
+   "s": 382.0,
+   "e": 382.38,
+   "spk": "me"
+  },
+  {
+   "w": "dude,",
+   "s": 382.38,
+   "e": 382.98,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 383.1,
+   "e": 383.7,
+   "spk": "me"
+  },
+  {
+   "w": "was",
+   "s": 384.26,
+   "e": 384.42,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 384.42,
+   "e": 384.74,
+   "spk": "me"
+  },
+  {
+   "w": "sick",
+   "s": 384.74,
+   "e": 385.18,
+   "spk": "me"
+  },
+  {
+   "w": "shot",
+   "s": 385.18,
+   "e": 385.66,
+   "spk": "me"
+  },
+  {
+   "w": "dude.",
+   "s": 385.66,
+   "e": 386.16,
+   "spk": "me"
+  }
+ ],
+ "name": "2026-12-17_four_bullets_five_kills_sick_shot",
+ "caption": "Four bullets, five kills. That was a sick shot, dude. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codclips #gaming",
+ "type": "gameplay"
+}

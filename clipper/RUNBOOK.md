@@ -714,3 +714,11 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
   f***ing snowballs. That was hard, that was hard, dude." VOD 2956337061 337-341 "Should I snipe? They're bad. I'm gonna snipe" is NOT Colton (HotBox4reel / PapaBear).
 - YouTube day slots: check the GHL calendar first (the read tool works in the cloud). Dec 16-19 were already full, so these were planned from Dec 20 on.
 - Start background jobs as `(setsid nohup cmd > log 2>&1 </dev/null &)`; never run the same job twice, two copies write the same G.mp4 and break it.
+
+## NIGHTLY NOTES Dec 17
+- Streams under 10 minutes still count: VOD 2959549470 (593 s) was skipped by every task and had a 30-kill Domination win with his mic on. Log every VOD
+  that `twitch_fetch.py list` shows and the ledger does not have.
+- make_montage.py (no-music format) got per-kill "cut" (start a new piece: his line after dead time), "bleep", "boost" and "zooms", same meaning as in
+  render_plan.py. Example: plans/2026-12-17/5_triple_threat_thursday_montage.json.
+- Finished plans that did not fit tonight's 5-clip limit: clipper/plans_queue/2026-12-18_ready/ (both test-rendered, look good). Move them to
+  plans/<date>/ and change the date in "name" and the number in the filename.

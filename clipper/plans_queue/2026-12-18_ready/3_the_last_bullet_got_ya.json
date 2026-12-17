@@ -1,0 +1,184 @@
+{
+ "vod": "2957874938",
+ "pieces": [
+  [
+   5446.9,
+   5462.2
+  ]
+ ],
+ "title": "My LAST bullet.\n\"The last bullet GOT YA\"",
+ "setup": "24 bullets left, no reloads...",
+ "setup_until": 1.6,
+ "meaning": "Resurgence: AK with 24 bullets and 0 in reserve. He empties it on Kepo Jhon and the very last bullet downs him (mag hits 0 at ~5449.85): 'Oh, the last bullet got ya, look at that.' Finishes him with the pistol (5452.1), then finishes OldMann321 (teammate Bill Loney had downed him) with the pistol (5456): 'That's right, bunch of b****es over here, huh?'",
+ "moods": [
+  [
+   5446.9,
+   5449.8,
+   "shocked"
+  ],
+  [
+   5449.8,
+   5454,
+   "laugh"
+  ],
+  [
+   5454,
+   5456,
+   "calm"
+  ],
+  [
+   5456,
+   5458.4,
+   "shocked"
+  ],
+  [
+   5458.4,
+   5462.3,
+   "rage"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 5456.4,
+   "t1": 5458.3,
+   "box": "feed"
+  }
+ ],
+ "bleep": [
+  [
+   5460.2,
+   5460.56
+  ]
+ ],
+ "boost": [
+  [
+   5450.8,
+   5453.9,
+   2.4
+  ],
+  [
+   5458.4,
+   5462.1,
+   2.2
+  ]
+ ],
+ "words": [
+  {
+   "w": "LAST BULLET!",
+   "s": 5449.85,
+   "e": 5450.65,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh,",
+   "s": 5450.94,
+   "e": 5451.52,
+   "spk": "me"
+  },
+  {
+   "w": "the",
+   "s": 5451.52,
+   "e": 5451.82,
+   "spk": "me"
+  },
+  {
+   "w": "last",
+   "s": 5451.82,
+   "e": 5452.12,
+   "spk": "me"
+  },
+  {
+   "w": "bullet",
+   "s": 5452.12,
+   "e": 5452.42,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 5452.42,
+   "e": 5452.66,
+   "spk": "me"
+  },
+  {
+   "w": "ya,",
+   "s": 5452.66,
+   "e": 5453.02,
+   "spk": "me"
+  },
+  {
+   "w": "look",
+   "s": 5453.02,
+   "e": 5453.14,
+   "spk": "me"
+  },
+  {
+   "w": "at",
+   "s": 5453.14,
+   "e": 5453.28,
+   "spk": "me"
+  },
+  {
+   "w": "that.",
+   "s": 5453.28,
+   "e": 5453.88,
+   "spk": "me"
+  },
+  {
+   "w": "FINISHED!",
+   "s": 5456.05,
+   "e": 5456.85,
+   "spk": "callout"
+  },
+  {
+   "w": "That's",
+   "s": 5458.56,
+   "e": 5459.14,
+   "spk": "me"
+  },
+  {
+   "w": "right,",
+   "s": 5459.14,
+   "e": 5459.74,
+   "spk": "me"
+  },
+  {
+   "w": "bunch",
+   "s": 5459.74,
+   "e": 5459.98,
+   "spk": "me"
+  },
+  {
+   "w": "of",
+   "s": 5459.98,
+   "e": 5460.22,
+   "spk": "me"
+  },
+  {
+   "w": "b****es",
+   "s": 5460.22,
+   "e": 5460.58,
+   "spk": "me"
+  },
+  {
+   "w": "over",
+   "s": 5460.58,
+   "e": 5460.92,
+   "spk": "me"
+  },
+  {
+   "w": "here,",
+   "s": 5460.92,
+   "e": 5461.52,
+   "spk": "me"
+  },
+  {
+   "w": "huh?",
+   "s": 5461.52,
+   "e": 5462.02,
+   "spk": "me"
+  }
+ ],
+ "name": "2026-12-17_the_last_bullet_got_ya",
+ "caption": "24 bullets, no reloads. The last bullet got ya. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming",
+ "type": "gameplay"
+}

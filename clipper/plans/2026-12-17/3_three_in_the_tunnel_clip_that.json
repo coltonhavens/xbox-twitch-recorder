@@ -1,0 +1,116 @@
+{
+ "vod": "2957978413",
+ "pieces": [
+  [
+   4704.4,
+   4717.1
+  ],
+  [
+   4731.9,
+   4734.3
+  ]
+ ],
+ "title": "3 of them in ONE tunnel\n\"Clip that.\"",
+ "setup": "Look down the tunnel...",
+ "setup_until": 1.4,
+ "meaning": "Zodiac Resurgence tunnel: sniper down on jmzzkilzz (4705.9), sniper down + kill on longinusD3 (4707.4, DOUBLE KILL), swings to the LMG and drops JohnnySims in the stairwell (4714.45, finished 4715.7). Three different victims read from the feed and banners. His line right after: 'That was good, clip that.' (voice tag lit 4732.3-4733.7; 15 s of walking cut).",
+ "moods": [
+  [
+   4704,
+   4705.9,
+   "calm"
+  ],
+  [
+   4705.9,
+   4709.5,
+   "shocked"
+  ],
+  [
+   4709.5,
+   4714.4,
+   "calm"
+  ],
+  [
+   4714.4,
+   4717.2,
+   "shocked"
+  ],
+  [
+   4731.9,
+   4734.4,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 4707.75,
+   "t1": 4709.9,
+   "box": "feed"
+  },
+  {
+   "t0": 4715.9,
+   "t1": 4717.05,
+   "box": "feed"
+  }
+ ],
+ "boost": [
+  [
+   4732.1,
+   4734.0,
+   2.6
+  ]
+ ],
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 4705.9,
+   "e": 4706.7,
+   "spk": "callout"
+  },
+  {
+   "w": "DOUBLE!",
+   "s": 4707.4,
+   "e": 4708.2,
+   "spk": "callout"
+  },
+  {
+   "w": "TRIPLE!",
+   "s": 4714.45,
+   "e": 4715.25,
+   "spk": "callout"
+  },
+  {
+   "w": "That",
+   "s": 4732.3,
+   "e": 4732.52,
+   "spk": "me"
+  },
+  {
+   "w": "was",
+   "s": 4732.52,
+   "e": 4732.62,
+   "spk": "me"
+  },
+  {
+   "w": "good,",
+   "s": 4732.62,
+   "e": 4732.9,
+   "spk": "me"
+  },
+  {
+   "w": "clip",
+   "s": 4732.9,
+   "e": 4733.04,
+   "spk": "me"
+  },
+  {
+   "w": "that.",
+   "s": 4733.04,
+   "e": 4733.54,
+   "spk": "me"
+  }
+ ],
+ "name": "2026-12-17_three_in_the_tunnel_clip_that",
+ "caption": "Three of them in one tunnel. That was good, clip that. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming",
+ "type": "gameplay"
+}

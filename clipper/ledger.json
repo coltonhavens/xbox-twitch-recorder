@@ -34,6 +34,16 @@
      4472.35,
      4541.85,
      "tryhard_vs_bots"
+    ],
+    [
+     8673.9,
+     8681.3,
+     "triple_threat_thursday_montage"
+    ],
+    [
+     4791.8,
+     4796.5,
+     "triple_threat_thursday_montage"
     ]
    ],
    "note": "setup test clip"
@@ -178,6 +188,16 @@
      1997.0,
      2036.5,
      "bot_pistol_rant"
+    ],
+    [
+     386.5,
+     399.3,
+     "triple_threat_thursday_montage"
+    ],
+    [
+     402.0,
+     405.7,
+     "triple_threat_thursday_montage"
     ]
    ],
    "note": "Nov 17-18 stream (2h8m); nightly run 2026-11-18. Unused for later: 44-152 bot-lobby downs (many); 1651-1678 only a double (KAPALOT banner twice, MOTIONWARRIOR12) then dies, no real voice lines \u2014 checked 2026-11-20; 1743-1753 double; 2090-2126 downs; 2940-2981 triple over 40s; 3243-3271 3-4 downs in 28s; 4896-4922 downs; 2002-2033 'bot killed me with a pistol' rant (I-suck clip, skipped). No longshots/knives found (medal_scan)."
@@ -257,6 +277,11 @@
      2905.0,
      2927.7,
      "zipline_to_nowhere"
+    ],
+    [
+     2842.0,
+     2861.2,
+     "hid_in_the_corner_and_won (PLAN READY in plans_queue/2026-12-18_ready, not rendered to Drive yet)"
     ]
    ],
    "note": "Nov 19-20 stream (60m); nightly run 2026-11-20. 88-450 is business/sales talk (non-gaming). Unused for later: 3331-3346 sniped by a guy on the tower, 'God, what a shot' over killcam (he dies; skipped as I-suck); 2176 single snipe down (DABUS22) 'I got one, sniped him'; 2768-2862 assassination rant + 'I played it like a little bitch and won, clip that' (crude); 1889 down ROSAPERCS + 1900-1917 impact warhead 'first time I've seen a warhead work'; banner downs at 158, 293, 537. 2026-11-24: checked 2303-2325 'robots are not any easier, might as well play a real game' then he gets downed at ~2317 ('no fucking way dude'); good irony candidate, not used yet."
@@ -408,6 +433,11 @@
      860.0,
      903.0,
      "six_downs_one_roof"
+    ],
+    [
+     1881.7,
+     1890.9,
+     "triple_threat_thursday_montage"
     ]
    ],
    "note": "Nov 23-24 stream (37m) Warzone Resurgence, squad GTA VI VIPER / WECUJSIX FACED / TEOSOGUAPO (no Havens07). Nightly run 2026-11-24. Transcripts: base.en VAD + _novad (little talk). Banner downs (VOD s): 182 TEENAGEDIRTBAG, 198.5 HAMBONE2121T, 220, 310 MARBLE_002, 336 STRONGLOVE_321, 341 SADSHARK, 351.5 OXOLOVER, 356.5 XO_DOUBLECOCO, 372.5, 374.5, 382 PETITSLOBSTER (HEADSHOT ELIMINATION DOUBLE KILL), 406 PURESNOW, 428 BLUEBERRY (LONGSHOT), 493 SONATAX, 511/522 ALPHA_SUSPENSE4, 842, 865 HAVOC_MATTER, 876, 884, 888, 897 SILENT_DEATH (5 downs in 34s, unused), 1063, 1069, 1085.5, 1814 WATERMELON ('Let's go, sick'), 1841, 1869, 1877, 1885, 1888, 1900, 1903, 1913 (quick-scope HEADSHOT ELIMINATION, finisher test not done), 1942 LIONBB, 1948.5 XO_BLITZ_TIGER, 1951.5 SUBROW_CRANK321 (triple in 10s, 'oh oh fuck', unused), 1971, 1999, 2008, 2020, 2026. Throwing knife eliminations at 376, 1086, 1843, 2027 (all finish an already-downed enemy). Sniper one-shot downs (mag drop + banner same frame / ONE SHOT ONE KILL popup): 198.5, 336.0, 356.5, 493.0, 1948.5 (used in 2026-11-24 montage). Unused for later: 865-899 five downs; 1940-1956 triple; 1466-1553 business talk (non-gaming); 953-976 he gets sniped on the roof ('oh what a shot', I-suck). 2026-11-26: banner re-read 865.5 HAVOC_MATTER, 876.5, 880 VEADTIT_1988, 886.5 PLATINUMLAG, 891, 897.5 SILENT_DEATH + TRIPLE KILL popup ~901 (clipped). 2026-11-29: 1932-1962 triple has no voice at all (VAD finds no speech), 1805-1822 nothing; unused."
@@ -896,6 +926,11 @@
      5270.4,
      5282.4,
      "why_would_you_challenge_me"
+    ],
+    [
+     4704.4,
+     4734.3,
+     "three_in_the_tunnel_clip_that (4704.4-4717.1 + 4731.9-4734.3)"
     ]
    ],
    "note": "Dec 13 stream (Warzone Resurgence, Zodiac + extreme 100-player resurgence). 720p 2.97/2.59/2.96 Mbps. Transcribed (base.en VAD) 2026-12-14. Clipped finisher on FRUG0_0 after he killed teammate tater139963 (5195-5199, 'don't know how he didn't see me... clip that' 5201-5210) and post-redeploy pistol double GlockKid+1 (~5276/5277.5, 'Why would you challenge me? So hurt' 5278.3). Skipped: sniper down ~3158 + 'Let's go, you see that shot dude' 3243.6 (said 85 s later after a death/redeploy, unclear whose shot). 4442-4452 business-meeting talk: never use on gaming accounts."
@@ -912,9 +947,19 @@
      6366.4,
      6391.4,
      "killed_under_truck_tryhard"
+    ],
+    [
+     5348.4,
+     5376.3,
+     "backed_into_a_staircase (3 pieces)"
+    ],
+    [
+     5446.9,
+     5462.2,
+     "the_last_bullet_got_ya (PLAN READY in plans_queue/2026-12-18_ready, not rendered to Drive yet)"
     ]
    ],
-   "note": "Dec 13 stream (Warzone). 720p 2.95/2.98/2.91 Mbps. Transcribed 2026-12-14. Clipped downed-and-begging revive ('Yellow... come get me... don't let me die' 3913-3928, revive ~3930-3933, 'thank you, I was so scared' 3940-3947) and truck death + 'what a tryhard... on his last bullet' 6372-6391. Unused: 1641-1661 landing fight + 'haha clip that kill, that's a funny kill' (kill unclear on screen, brother HAVENS07 downed at 1651; skipped); 3980 'That's right, you're dead' snipe (sniping 3966-3980, banner ~3975, not confirmed); 1196-1259 lag rant; 737-830 business talk (never use)."
+   "note": "Dec 13 stream (Warzone). 720p 2.95/2.98/2.91 Mbps. Transcribed 2026-12-14. Clipped downed-and-begging revive ('Yellow... come get me... don't let me die' 3913-3928, revive ~3930-3933, 'thank you, I was so scared' 3940-3947) and truck death + 'what a tryhard... on his last bullet' 6372-6391. Unused: 1641-1661 landing fight + 'haha clip that kill, that's a funny kill' (kill unclear on screen, brother HAVENS07 downed at 1651; skipped); 3980 'That's right, you're dead' snipe (sniping 3966-3980, banner ~3975, not confirmed); 1196-1259 lag rant; 737-830 business talk (never use). 2026-12-17: 3976-3983 'That's right, you're dead' has no clear kill on screen."
   },
   "2958328566": {
    "transcribed": true,
@@ -1052,6 +1097,27 @@
    "transcribed": true,
    "clipped": [],
    "note": "Dec 15/16 stream (11 min, 720p 2.87 Mbps). One Domination game on Shoot House, ended about 198-189, stream cut at LEAVE GAME. Colton's voice tag never lights: the constant talking is a teammate running the team. Only single kills (about 22, 520, 537, 593, 633), no multi-kill: nothing to clip. GAMEHYPE Dec 16: end screen = VICTORY 200-191, 13 kills (VOD 664): FULL GAME kill reel built, VOD 0-666 (NOT blocked). Picture breaks up (stream glitch) at 568.8-570."
+  },
+  "2959549470": {
+   "transcribed": true,
+   "clipped": [
+    [
+     74.8,
+     83.5,
+     "four_bullets_five_kills_sick_shot (piece 1)"
+    ],
+    [
+     377.9,
+     386.4,
+     "four_bullets_five_kills_sick_shot (piece 2)"
+    ],
+    [
+     323.8,
+     340.0,
+     "only_a_double_thought_triple"
+    ]
+   ],
+   "note": "Dec 15 short stream (593 s, 720p 2.92 Mbps, not muted): one full MW4 Domination game, VICTORY 200-111, 30 kills, 19 deaths, #3 on the team, BEST PLAY = enemy. His mic is ON. Was never logged before Dec 17 (gamehype skipped it: under 10 min). FULL GAME kill reel OWED (30 kills, 0-520), not built. Unused lines: 'How did I not see that guy?' 220.3-221.7 (after a death), 'I got scared' 404.9-408.6. Unused triple 191-199 (knife, headshot, sniper), see multikills."
   }
  },
  "headshots": {
@@ -1296,6 +1362,36 @@
       2618.0,
       2623.5,
       2641.75
+     ]
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "style": "triple_threat_thursday",
+   "kills": [
+    [
+     "2929897580",
+     [
+      8674.9,
+      8677.0,
+      8679.5
+     ]
+    ],
+    [
+     "2938405331",
+     [
+      1882.7,
+      1885.45,
+      1889.3
+     ]
+    ],
+    [
+     "2931992210",
+     [
+      387.6,
+      394.2,
+      397.7
      ]
     ]
    ]
@@ -1727,7 +1823,7 @@
    ],
    "weapon": "sniper/LMG",
    "his_line": null,
-   "used_in": null
+   "used_in": "2026-12-17_triple_threat_thursday_montage"
   },
   {
    "vod": "2959779910",
@@ -1936,6 +2032,214 @@
    "weapon": "sniper",
    "his_line": null,
    "used_in": "kill reel + hype edit dec16_frosty_snowball"
+  },
+  {
+   "vod": "2959549470",
+   "game": "MW4 Domination, VICTORY 200-111, 30 kills",
+   "t_first": 75.6,
+   "t_last": 79.2,
+   "n": 3,
+   "kind": "sniper triple, 3 bullets (TRIPLE KILL medal 82.7)",
+   "victims": [
+    "freshfargo60",
+    "UraWizurdHarry",
+    "Drankgy1"
+   ],
+   "weapon": "sniper",
+   "his_line": null,
+   "used_in": "2026-12-17_four_bullets_five_kills_sick_shot"
+  },
+  {
+   "vod": "2959549470",
+   "game": "MW4 Domination, VICTORY 200-111, 30 kills",
+   "t_first": 191.1,
+   "t_last": 199.1,
+   "n": 3,
+   "kind": "throwing/melee knife kill + 2 sniper kills in 8 s",
+   "victims": [
+    "[I'm63]mbergg63",
+    "freshfargo60",
+    "Drankgy1"
+   ],
+   "weapon": "knife + sniper",
+   "his_line": null,
+   "used_in": null,
+   "note": "all three seen on screen; no line on it. Make it a clip next or use in a montage"
+  },
+  {
+   "vod": "2959549470",
+   "game": "MW4 Domination, VICTORY 200-111, 30 kills",
+   "t_first": 324.6,
+   "t_last": 330.55,
+   "n": 3,
+   "kind": "sniper triple in 6 s, dies on the last one (game only counts a double)",
+   "victims": [
+    "Drankgy1",
+    "freshfargo60",
+    "[Bsk]BrwnEyBandit79"
+   ],
+   "weapon": "sniper",
+   "his_line": "Oh, that was only a double kill? I thought that was a triple kill for sure (334.8-339.9)",
+   "used_in": "2026-12-17_only_a_double_thought_triple"
+  },
+  {
+   "vod": "2959549470",
+   "game": "MW4 Domination, VICTORY 200-111, 30 kills",
+   "t_first": 379.65,
+   "t_last": 379.65,
+   "n": 2,
+   "kind": "collateral",
+   "victims": [
+    "MonteNo2",
+    "[I'm63]mbergg63"
+   ],
+   "weapon": "sniper",
+   "his_line": "Let's go dude, that was a sick shot dude (381.4-386.0)",
+   "used_in": "2026-12-17_four_bullets_five_kills_sick_shot"
+  },
+  {
+   "vod": "2957978413",
+   "game": "Zodiac Resurgence (tunnel)",
+   "t_first": 4705.9,
+   "t_last": 4714.45,
+   "n": 3,
+   "kind": "2 sniper downs + LMG down",
+   "victims": [
+    "jmzzkilzz",
+    "longinusD3",
+    "JohnnySims"
+   ],
+   "weapon": "Mosin + LMG",
+   "his_line": "That was good, clip that (4732.3)",
+   "used_in": "2026-12-17_three_in_the_tunnel_clip_that"
+  },
+  {
+   "vod": "2957874938",
+   "game": "Resurgence",
+   "t_first": 5349.6,
+   "t_last": 5363.1,
+   "n": 3,
+   "kind": "AR triple in one life, then dies in the stairwell",
+   "victims": [
+    "[FTFO]Uncladph",
+    "neron1995_4",
+    "darkchems"
+   ],
+   "weapon": "AR",
+   "his_line": "I didn't realize there was a staircase that I just backed my stupid a** right into (5371)",
+   "used_in": "2026-12-17_backed_into_a_staircase"
+  },
+  {
+   "vod": "2934307253",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 2844.4,
+   "t_last": 2847.4,
+   "n": 2,
+   "kind": "double + SQUAD WIPED",
+   "victims": [
+    "BigApeBelly",
+    "DMoneyRL6C"
+   ],
+   "weapon": "shotgun + AR",
+   "his_line": "I hid in the corner and I won that (2857.6)",
+   "used_in": "plans_queue/2026-12-18_ready"
+  },
+  {
+   "vod": "2938405331",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 1882.7,
+   "t_last": 1889.3,
+   "n": 3,
+   "kind": "sniper + 2 AR downs",
+   "victims": [
+    "Mr_Vampire",
+    "JiuJitsuWhaleXx",
+    "Lord_tomato001"
+   ],
+   "weapon": "sniper + AR",
+   "his_line": null,
+   "used_in": "2026-12-17_triple_threat_thursday_montage"
+  },
+  {
+   "vod": "2931992210",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 387.6,
+   "t_last": 397.7,
+   "n": 3,
+   "kind": "sniper triple in 10 s",
+   "victims": [
+    "GoosEcedar",
+    "SO_rubble",
+    "Madskinner"
+   ],
+   "weapon": "Mosin",
+   "his_line": "See, those are good shots. Why can't I do that every time? (402.1)",
+   "used_in": "2026-12-17_triple_threat_thursday_montage"
+  },
+  {
+   "vod": "2954745284",
+   "game": "Warzone Resurgence",
+   "t_first": 680.0,
+   "t_last": 687.9,
+   "n": 3,
+   "kind": "sniper/marksman triple in 8 s",
+   "victims": [
+    "NoobToob",
+    "spider_x",
+    "MotionHorizon"
+   ],
+   "weapon": "sniper",
+   "his_line": null,
+   "used_in": null,
+   "note": "read from the feed: silent, good for a montage; check what is visible"
+  },
+  {
+   "vod": "2954745284",
+   "game": "Warzone Resurgence",
+   "t_first": 4559.3,
+   "t_last": 4587.0,
+   "n": 4,
+   "kind": "4 downs in 28 s, 3 different enemies",
+   "victims": [
+    "SushiAim",
+    "strong_apple",
+    "SushiAim",
+    "[Amber]G59yahfeelmeh"
+   ],
+   "weapon": "sniper + snowball",
+   "his_line": null,
+   "used_in": null,
+   "note": "read from the feed, slow"
+  },
+  {
+   "vod": "2939971395",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 9620.2,
+   "t_last": 9623.5,
+   "n": 2,
+   "kind": "double down (scan said 4)",
+   "victims": [
+    "Darawish",
+    "Fard"
+   ],
+   "weapon": "sniper/marksman",
+   "his_line": null,
+   "used_in": null
+  },
+  {
+   "vod": "2936703038",
+   "game": "Warzone Resurgence (old stream)",
+   "t_first": 5363.0,
+   "t_last": 5371.0,
+   "n": 2,
+   "kind": "two downs, both finished (scan said 4)",
+   "victims": [
+    "eVictionnn",
+    "tha_Bloccsta87"
+   ],
+   "weapon": "SMG",
+   "his_line": null,
+   "used_in": null
   }
  ],
  "oneshots": [
@@ -2081,6 +2385,175 @@
    "his_line": null,
    "used_in": "kill reel g2 + 2026-12-16_sniped_him_twice_behind_the_tree",
    "note": "shot out of his parachute, armor break + down on one bullet (missed the shot before it)"
+  },
+  {
+   "vod": "2959549470",
+   "game": "MW4 Domination, VICTORY 200-111, 30 kills",
+   "t_shot": 75.55,
+   "t_down": 75.65,
+   "victim": "freshfargo60",
+   "weapon": "sniper",
+   "down_or_kill": "kill",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_four_bullets_five_kills_sick_shot",
+   "note": "mag 7->6"
+  },
+  {
+   "vod": "2959549470",
+   "game": "MW4 Domination, VICTORY 200-111, 30 kills",
+   "t_shot": 77.75,
+   "t_down": 77.85,
+   "victim": "UraWizurdHarry",
+   "weapon": "sniper",
+   "down_or_kill": "kill",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_four_bullets_five_kills_sick_shot",
+   "note": "mag 6->5"
+  },
+  {
+   "vod": "2959549470",
+   "game": "MW4 Domination, VICTORY 200-111, 30 kills",
+   "t_shot": 79.15,
+   "t_down": 79.25,
+   "victim": "Drankgy1",
+   "weapon": "sniper",
+   "down_or_kill": "kill",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_four_bullets_five_kills_sick_shot",
+   "note": "mag 5->4"
+  },
+  {
+   "vod": "2959549470",
+   "game": "MW4 Domination, VICTORY 200-111, 30 kills",
+   "t_shot": 324.6,
+   "t_down": 324.7,
+   "victim": "Drankgy1",
+   "weapon": "sniper",
+   "down_or_kill": "kill",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_only_a_double_thought_triple",
+   "note": "ONE SHOT ONE KILL medal"
+  },
+  {
+   "vod": "2959549470",
+   "game": "MW4 Domination, VICTORY 200-111, 30 kills",
+   "t_shot": 328.3,
+   "t_down": 328.4,
+   "victim": "freshfargo60",
+   "weapon": "sniper",
+   "down_or_kill": "kill",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_only_a_double_thought_triple",
+   "note": "ONE SHOT ONE KILL medal"
+  },
+  {
+   "vod": "2959549470",
+   "game": "MW4 Domination, VICTORY 200-111, 30 kills",
+   "t_shot": 379.6,
+   "t_down": 379.7,
+   "victim": "MonteNo2 + [I'm63]mbergg63",
+   "weapon": "sniper",
+   "down_or_kill": "kill",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_four_bullets_five_kills_sick_shot",
+   "note": "mag 7->6, collateral"
+  },
+  {
+   "vod": "2957978413",
+   "game": "Zodiac Resurgence (tunnel)",
+   "t_shot": 4705.85,
+   "t_down": 4705.95,
+   "victim": "jmzzkilzz",
+   "weapon": "Mosin",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_three_in_the_tunnel_clip_that",
+   "note": "mag 5->4"
+  },
+  {
+   "vod": "2929897580",
+   "game": "Warzone Resurgence (old stream)",
+   "t_shot": 8674.85,
+   "t_down": 8674.95,
+   "victim": "Richcal",
+   "weapon": "sniper",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_triple_threat_thursday_montage",
+   "note": "mag count dropped once (checked by eye)"
+  },
+  {
+   "vod": "2929897580",
+   "game": "Warzone Resurgence (old stream)",
+   "t_shot": 8676.95,
+   "t_down": 8677.05,
+   "victim": "Mr_SusEagle",
+   "weapon": "sniper",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_triple_threat_thursday_montage",
+   "note": "mag count dropped once (checked by eye)"
+  },
+  {
+   "vod": "2938405331",
+   "game": "Warzone Resurgence (old stream)",
+   "t_shot": 1882.65,
+   "t_down": 1882.75,
+   "victim": "Mr_Vampire",
+   "weapon": "sniper",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_triple_threat_thursday_montage",
+   "note": "mag count dropped once (checked by eye)"
+  },
+  {
+   "vod": "2931992210",
+   "game": "Warzone Resurgence (old stream)",
+   "t_shot": 387.55,
+   "t_down": 387.65,
+   "victim": "GoosEcedar",
+   "weapon": "sniper",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_triple_threat_thursday_montage",
+   "note": "mag count dropped once (checked by eye)"
+  },
+  {
+   "vod": "2931992210",
+   "game": "Warzone Resurgence (old stream)",
+   "t_shot": 394.15,
+   "t_down": 394.25,
+   "victim": "SO_rubble",
+   "weapon": "sniper",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_triple_threat_thursday_montage",
+   "note": "mag count dropped once (checked by eye)"
+  },
+  {
+   "vod": "2931992210",
+   "game": "Warzone Resurgence (old stream)",
+   "t_shot": 397.65,
+   "t_down": 397.75,
+   "victim": "Madskinner",
+   "weapon": "sniper",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": null,
+   "used_in": "2026-12-17_triple_threat_thursday_montage",
+   "note": "mag count dropped once (checked by eye)"
   }
  ],
  "scan_pool": {

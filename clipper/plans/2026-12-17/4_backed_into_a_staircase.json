@@ -1,0 +1,223 @@
+{
+ "vod": "2957874938",
+ "pieces": [
+  [
+   5348.4,
+   5357.4
+  ],
+  [
+   5360.0,
+   5364.4
+  ],
+  [
+   5366.5,
+   5376.3
+  ]
+ ],
+ "title": "3 kills in a row. Then I\nbacked into a STAIRCASE",
+ "setup": "Wait for the end...",
+ "setup_until": 1.2,
+ "meaning": "Resurgence, one life: [FTFO]Uncladph downed 5349.6 + killed, neron1995_4 downed 5355.6 + killed, darkchems downed 5363.1 + finished 5367.3, then he backs into a stairwell with a guy in it and gets killed by 7_65 (~5370.9): 'Oh, I didn't realize there was a staircase that I just backed my stupid a** right into.'",
+ "moods": [
+  [
+   5348,
+   5349.6,
+   "calm"
+  ],
+  [
+   5349.6,
+   5352,
+   "shocked"
+  ],
+  [
+   5352,
+   5355.5,
+   "calm"
+  ],
+  [
+   5355.5,
+   5358,
+   "shocked"
+  ],
+  [
+   5360,
+   5363,
+   "calm"
+  ],
+  [
+   5363,
+   5369,
+   "laugh"
+  ],
+  [
+   5369,
+   5373.4,
+   "shocked"
+  ],
+  [
+   5373.4,
+   5376.4,
+   "sad"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 5350.6,
+   "t1": 5352.0,
+   "box": "feed"
+  },
+  {
+   "t0": 5356.4,
+   "t1": 5357.35,
+   "box": "feed"
+  },
+  {
+   "t0": 5367.4,
+   "t1": 5368.8,
+   "box": "feed"
+  },
+  {
+   "t0": 5371.35,
+   "t1": 5372.6,
+   "box": "feed"
+  }
+ ],
+ "boost": [
+  [
+   5370.9,
+   5376.0,
+   2.4
+  ]
+ ],
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 5349.6,
+   "e": 5350.4,
+   "spk": "callout"
+  },
+  {
+   "w": "2 DOWN!",
+   "s": 5355.6,
+   "e": 5356.4,
+   "spk": "callout"
+  },
+  {
+   "w": "3 DOWN!",
+   "s": 5363.1,
+   "e": 5363.9,
+   "spk": "callout"
+  },
+  {
+   "w": "FINISHED!",
+   "s": 5367.3,
+   "e": 5368.1,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh,",
+   "s": 5371.0,
+   "e": 5371.46,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 5371.46,
+   "e": 5371.76,
+   "spk": "me"
+  },
+  {
+   "w": "didn't",
+   "s": 5371.76,
+   "e": 5371.96,
+   "spk": "me"
+  },
+  {
+   "w": "realize",
+   "s": 5371.96,
+   "e": 5372.2,
+   "spk": "me"
+  },
+  {
+   "w": "there",
+   "s": 5372.2,
+   "e": 5372.36,
+   "spk": "me"
+  },
+  {
+   "w": "was",
+   "s": 5372.36,
+   "e": 5372.44,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 5372.44,
+   "e": 5372.62,
+   "spk": "me"
+  },
+  {
+   "w": "staircase",
+   "s": 5372.62,
+   "e": 5373.06,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 5373.06,
+   "e": 5373.3,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 5373.3,
+   "e": 5373.42,
+   "spk": "me"
+  },
+  {
+   "w": "just",
+   "s": 5373.42,
+   "e": 5373.9,
+   "spk": "me"
+  },
+  {
+   "w": "backed",
+   "s": 5373.9,
+   "e": 5374.38,
+   "spk": "me"
+  },
+  {
+   "w": "my",
+   "s": 5374.38,
+   "e": 5374.65,
+   "spk": "me"
+  },
+  {
+   "w": "stupid",
+   "s": 5374.65,
+   "e": 5375.06,
+   "spk": "me"
+  },
+  {
+   "w": "a**",
+   "s": 5375.06,
+   "e": 5375.24,
+   "spk": "me"
+  },
+  {
+   "w": "right",
+   "s": 5375.24,
+   "e": 5375.46,
+   "spk": "me"
+  },
+  {
+   "w": "into.",
+   "s": 5375.46,
+   "e": 5375.96,
+   "spk": "me"
+  }
+ ],
+ "name": "2026-12-17_backed_into_a_staircase",
+ "caption": "Three kills in a row. Then I backed my stupid a** into a staircase. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming",
+ "type": "gameplay"
+}

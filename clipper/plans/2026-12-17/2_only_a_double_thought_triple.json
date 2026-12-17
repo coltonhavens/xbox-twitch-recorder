@@ -1,0 +1,233 @@
+{
+ "vod": "2959549470",
+ "pieces": [
+  [
+   323.8,
+   340.0
+  ]
+ ],
+ "title": "3 kills in 6 seconds.\n\"Only a DOUBLE kill??\"",
+ "setup": "Count them...",
+ "setup_until": 0.8,
+ "meaning": "MW4 Domination, one life: sniper kills Drankgy1 (324.6), freshfargo60 (328.3) and [Bsk]BrwnEyBandit79 (330.55, traded with an explosion that kills him). Then: 'Damn, that was a good f***ing... Oh, that was only a double kill? I thought that was a triple kill for sure, dude.' (voice tag lit 332.7-345.7). All three lines read in the kill feed.",
+ "moods": [
+  [
+   323.8,
+   324.6,
+   "calm"
+  ],
+  [
+   324.6,
+   328.3,
+   "shocked"
+  ],
+  [
+   328.3,
+   330.5,
+   "laugh"
+  ],
+  [
+   330.5,
+   334.7,
+   "shocked"
+  ],
+  [
+   334.7,
+   340.1,
+   "rage"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 328.65,
+   "t1": 329.8,
+   "box": "feed"
+  },
+  {
+   "t0": 331.0,
+   "t1": 332.7,
+   "box": "feed"
+  }
+ ],
+ "bleep": [
+  [
+   334.22,
+   334.66
+  ]
+ ],
+ "boost": [
+  [
+   332.85,
+   339.8,
+   2.2
+  ]
+ ],
+ "covers": [
+  {
+   "t0": 332.85,
+   "t1": 333.6,
+   "from": 330.4
+  }
+ ],
+ "words": [
+  {
+   "w": "ONE!",
+   "s": 324.6,
+   "e": 325.4,
+   "spk": "callout"
+  },
+  {
+   "w": "TWO!",
+   "s": 328.3,
+   "e": 329.1,
+   "spk": "callout"
+  },
+  {
+   "w": "THREE!",
+   "s": 330.55,
+   "e": 331.35,
+   "spk": "callout"
+  },
+  {
+   "w": "Damn,",
+   "s": 332.92,
+   "e": 333.32,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 333.32,
+   "e": 333.66,
+   "spk": "me"
+  },
+  {
+   "w": "was",
+   "s": 333.66,
+   "e": 333.8,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 333.8,
+   "e": 334.04,
+   "spk": "me"
+  },
+  {
+   "w": "good",
+   "s": 334.04,
+   "e": 334.24,
+   "spk": "me"
+  },
+  {
+   "w": "f***ing...",
+   "s": 334.24,
+   "e": 334.8,
+   "spk": "me"
+  },
+  {
+   "w": "Oh,",
+   "s": 334.8,
+   "e": 335.4,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 335.75,
+   "e": 335.88,
+   "spk": "me"
+  },
+  {
+   "w": "was",
+   "s": 335.88,
+   "e": 335.96,
+   "spk": "me"
+  },
+  {
+   "w": "only",
+   "s": 335.96,
+   "e": 336.16,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 336.16,
+   "e": 336.3,
+   "spk": "me"
+  },
+  {
+   "w": "double",
+   "s": 336.3,
+   "e": 336.46,
+   "spk": "me"
+  },
+  {
+   "w": "kill?",
+   "s": 336.46,
+   "e": 336.69,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 336.69,
+   "e": 336.9,
+   "spk": "me"
+  },
+  {
+   "w": "thought",
+   "s": 336.9,
+   "e": 337.02,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 337.02,
+   "e": 337.19,
+   "spk": "me"
+  },
+  {
+   "w": "was",
+   "s": 337.19,
+   "e": 337.3,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 337.3,
+   "e": 337.53,
+   "spk": "me"
+  },
+  {
+   "w": "triple",
+   "s": 337.53,
+   "e": 338.02,
+   "spk": "me"
+  },
+  {
+   "w": "kill",
+   "s": 338.02,
+   "e": 338.38,
+   "spk": "me"
+  },
+  {
+   "w": "for",
+   "s": 338.38,
+   "e": 338.7,
+   "spk": "me"
+  },
+  {
+   "w": "sure,",
+   "s": 338.7,
+   "e": 339.3,
+   "spk": "me"
+  },
+  {
+   "w": "dude.",
+   "s": 339.35,
+   "e": 339.85,
+   "spk": "me"
+  }
+ ],
+ "name": "2026-12-17_only_a_double_thought_triple",
+ "caption": "Three kills in six seconds. I thought that was a triple for sure, dude. Count them. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codclips #gaming",
+ "type": "gameplay"
+}

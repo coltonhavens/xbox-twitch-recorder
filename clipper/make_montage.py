@@ -88,17 +88,20 @@ def no_music(plan, outdir):
     (the shot) to ~2 s after it, with the game audio. Kills close together in the same fight play as ONE unbroken
     piece. A kill can carry his own words ("words": [[w, vod_s, vod_e], ...] + a longer "post") so the montage gets a
     real-fight sound bite (pattern interrupt) about every 3 kills. Plan: {"music": false, "kills": [{"vod", "hit",
-    "label", "pre"?, "post"?, "words"?}, ...]}"""
+    "label", "pre"?, "post"?, "words"?, "cut"?, "bleep"?, "boost"?, "zooms"?}, ...]}
+    Dec 17: "cut": true starts a new piece (his line after dead time); "bleep" [[s, e]], "boost" [[s, e, gain?]] and
+    "zooms" [{"t0", "t1", "box"}] work like in render_plan.py, VOD seconds of that kill's stream."""
     ks = plan["kills"]
     pieces = []                                   # [vod, a, b, [kills]]
     for k in ks:
         a = k["hit"] - k.get("pre", 2.4); b = k["hit"] + k.get("post", 2.0)
-        if pieces and pieces[-1][0] == k["vod"] and a <= pieces[-1][2] + 6.0:   # same fight: never cut between hits
+        if not k.get("cut") and pieces and pieces[-1][0] == k["vod"] and a <= pieces[-1][2] + 6.0:   # same fight: never cut between hits
             pieces[-1][2] = max(pieces[-1][2], b); pieces[-1][3].append(k)
         else:
             pieces.append([k["vod"], a, b, [k]])
     with tempfile.TemporaryDirectory() as d:
         parts, words, moods, downs, cum = [], [], [], [], 0.0
+        zooms = []
         for i, (vod, a, b, kk) in enumerate(pieces):
             win = os.path.join(d, f"w{i}.mp4")
             run("python3", os.path.join(HERE, "twitch_fetch.py"), "window", str(vod), str(a - 1.0), str(b + 1.0), win)
@@ -109,6 +112,21 @@ def no_music(plan, outdir):
             run("ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-t", f"{b - a:.3f}", "-i", win,
                 "-vf", "scale=1280:720,fps=30,setsar=1", "-af", "aresample=48000", "-ac", "2",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "192k", f)
+            bo = [x for k in kk for x in k.get("boost", [])]; bl = [x for k in kk for x in k.get("bleep", [])]
+            if bo or bl:
+                g = "1"
+                for x in bo: g = f"if(between(t,{x[0] - a:.2f},{x[1] - a:.2f}),{x[2] if len(x) > 2 else 2.2},{g})"
+                fc = f"[0:a]volume='{g}':eval=frame,alimiter=limit=0.95:level=0[q]"
+                if bl:
+                    on = "+".join(f"between(t,{x - a:.2f},{y - a:.2f})" for x, y in bl)
+                    fc += (f";[q]volume='if(gt({on},0),0,1)':eval=frame[m];sine=f=1000:r=48000:d={b - a:.3f},"
+                           f"volume='if(gt({on},0),0.35,0)':eval=frame,aformat=channel_layouts=stereo[s];"
+                           "[m][s]amix=inputs=2:normalize=0:duration=first[q2]")
+                f2 = f + ".fx.mp4"
+                run("ffmpeg", "-v", "error", "-y", "-i", f, "-filter_complex", fc, "-map", "0:v", "-map", "[q2]" if bl else "[q]",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", f2)
+                os.replace(f2, f)
+            zooms += [{"t0": round(cum + z["t0"] - a, 2), "t1": round(cum + z["t1"] - a, 2), "box": z["box"]} for k in kk for z in k.get("zooms", [])]
             parts.append(f)
             for k in kk:
                 t = round(cum + k["hit"] - a, 2)
@@ -143,7 +161,7 @@ def no_music(plan, outdir):
         words.sort(key=lambda w: w["s"])
         moods = sorted(moods) + [[0, L, "calm"]]
         spec = {"src": raw, "start": 0, "end": round(L, 2), "title": plan["title"], "words": words,
-                "moods": moods, "out": os.path.join(d, "full.mp4")}
+                "moods": moods, "zooms": zooms, "out": os.path.join(d, "full.mp4")}
         if plan.get("setup"): spec["setup"] = plan["setup"]
         json.dump(spec, open(os.path.join(d, "spec.json"), "w"))
         run("python3", os.path.join(HERE, "render_clip.py"), os.path.join(d, "spec.json"))

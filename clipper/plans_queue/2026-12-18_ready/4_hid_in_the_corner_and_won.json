@@ -1,0 +1,231 @@
+{
+ "vod": "2934307253",
+ "pieces": [
+  [
+   2842.0,
+   2861.2
+  ]
+ ],
+ "title": "\"I hid in the corner\nand I WON\"",
+ "setup": "2 guys pushing me...",
+ "setup_until": 0.8,
+ "meaning": "Old stream (Nov): hiding in a warehouse corner, BigApeBelly downed with the shotgun (~2844.4), DMoneyRL6C downed (~2847.4) + killed (2849.0), BigApeBelly finished (2850.9), Squad Wiped. Reviving his brother: 'I played that like a b**** and I won. I played it like a little b****, hid in the corner, and I won that.'",
+ "moods": [
+  [
+   2842,
+   2844.4,
+   "calm"
+  ],
+  [
+   2844.4,
+   2847.3,
+   "shocked"
+  ],
+  [
+   2847.3,
+   2851,
+   "rage"
+  ],
+  [
+   2851,
+   2861.3,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 2851.1,
+   "t1": 2852.8,
+   "box": "feed"
+  }
+ ],
+ "bleep": [
+  [
+   2854.58,
+   2854.8
+  ],
+  [
+   2858.72,
+   2858.97
+  ]
+ ],
+ "boost": [
+  [
+   2852.4,
+   2855.9,
+   2.2
+  ],
+  [
+   2857.6,
+   2861.1,
+   2.2
+  ]
+ ],
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 2844.4,
+   "e": 2845.2,
+   "spk": "callout"
+  },
+  {
+   "w": "DOUBLE!",
+   "s": 2847.4,
+   "e": 2848.2,
+   "spk": "callout"
+  },
+  {
+   "w": "SQUAD WIPED!",
+   "s": 2850.9,
+   "e": 2851.7,
+   "spk": "callout"
+  },
+  {
+   "w": "I",
+   "s": 2853.38,
+   "e": 2853.64,
+   "spk": "me"
+  },
+  {
+   "w": "played",
+   "s": 2853.64,
+   "e": 2854.06,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 2854.06,
+   "e": 2854.22,
+   "spk": "me"
+  },
+  {
+   "w": "like",
+   "s": 2854.22,
+   "e": 2854.38,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 2854.38,
+   "e": 2854.58,
+   "spk": "me"
+  },
+  {
+   "w": "b****",
+   "s": 2854.58,
+   "e": 2854.8,
+   "spk": "me"
+  },
+  {
+   "w": "and",
+   "s": 2854.8,
+   "e": 2854.98,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2854.98,
+   "e": 2855.14,
+   "spk": "me"
+  },
+  {
+   "w": "won.",
+   "s": 2855.14,
+   "e": 2855.74,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2857.56,
+   "e": 2857.84,
+   "spk": "me"
+  },
+  {
+   "w": "played",
+   "s": 2857.84,
+   "e": 2858.24,
+   "spk": "me"
+  },
+  {
+   "w": "it",
+   "s": 2858.24,
+   "e": 2858.36,
+   "spk": "me"
+  },
+  {
+   "w": "like",
+   "s": 2858.36,
+   "e": 2858.46,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 2858.46,
+   "e": 2858.58,
+   "spk": "me"
+  },
+  {
+   "w": "little",
+   "s": 2858.58,
+   "e": 2858.74,
+   "spk": "me"
+  },
+  {
+   "w": "b****,",
+   "s": 2858.74,
+   "e": 2859.14,
+   "spk": "me"
+  },
+  {
+   "w": "hid",
+   "s": 2859.14,
+   "e": 2859.28,
+   "spk": "me"
+  },
+  {
+   "w": "in",
+   "s": 2859.28,
+   "e": 2859.44,
+   "spk": "me"
+  },
+  {
+   "w": "the",
+   "s": 2859.44,
+   "e": 2859.56,
+   "spk": "me"
+  },
+  {
+   "w": "corner,",
+   "s": 2859.56,
+   "e": 2859.84,
+   "spk": "me"
+  },
+  {
+   "w": "and",
+   "s": 2859.84,
+   "e": 2860.14,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2860.14,
+   "e": 2860.3,
+   "spk": "me"
+  },
+  {
+   "w": "won",
+   "s": 2860.3,
+   "e": 2860.52,
+   "spk": "me"
+  },
+  {
+   "w": "that.",
+   "s": 2860.52,
+   "e": 2861.02,
+   "spk": "me"
+  }
+ ],
+ "name": "2026-12-17_hid_in_the_corner_and_won",
+ "caption": "I hid in the corner and I won. A win is a win. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming",
+ "type": "gameplay"
+}

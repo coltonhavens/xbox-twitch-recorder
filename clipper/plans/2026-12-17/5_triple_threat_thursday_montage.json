@@ -1,0 +1,339 @@
+{
+ "type": "montage",
+ "style": "triple_kills",
+ "music": false,
+ "title": "TRIPLE THREAT THURSDAY\nTRIPLE KILL MONTAGE",
+ "name": "2026-12-17_triple_threat_thursday_montage",
+ "caption": "Triple Threat Thursday: three triples, three different games. New Triple Threat Thursday every week. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codmontage #gaming",
+ "meaning": "Three pool triples checked by eye: 2929897580 8674.9/8677.0/8679.5 (Richcal, Mr_SusEagle, Blueberry004, rail line), 2938405331 1882.7/1885.5/1889.3 (Mr_Vampire, JiuJitsuWhaleXx, Lord_tomato001), 2931992210 387.6/394.2/397.7 (GoosEcedar, SO_rubble, Madskinner, all sniper). Lines: 2929897580 4791.9-4796.3, 2931992210 390.3 + 402.4.",
+ "kills": [
+  {
+   "vod": "2929897580",
+   "hit": 8674.9,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 1.0
+  },
+  {
+   "vod": "2929897580",
+   "hit": 8677.0,
+   "label": "DOUBLE!",
+   "refined": true
+  },
+  {
+   "vod": "2929897580",
+   "hit": 8679.5,
+   "label": "TRIPLE!",
+   "refined": true,
+   "post": 1.8,
+   "zooms": [
+    {
+     "t0": 8679.95,
+     "t1": 8681.2,
+     "box": "feed"
+    }
+   ]
+  },
+  {
+   "vod": "2929897580",
+   "hit": 4792.0,
+   "label": "",
+   "cut": true,
+   "refined": true,
+   "pre": 0.2,
+   "post": 4.5,
+   "boost": [
+    [
+     4792.0,
+     4796.5,
+     2.4
+    ]
+   ],
+   "words": [
+    [
+     "There",
+     4792.0,
+     4792.18
+    ],
+    [
+     "we",
+     4792.18,
+     4792.32
+    ],
+    [
+     "go.",
+     4792.32,
+     4792.9
+    ],
+    [
+     "Maybe",
+     4792.9,
+     4793.36
+    ],
+    [
+     "don't",
+     4793.36,
+     4793.58
+    ],
+    [
+     "spend",
+     4793.58,
+     4793.76
+    ],
+    [
+     "so",
+     4793.76,
+     4793.94
+    ],
+    [
+     "much",
+     4793.94,
+     4794.06
+    ],
+    [
+     "time",
+     4794.06,
+     4794.26
+    ],
+    [
+     "in",
+     4794.26,
+     4794.56
+    ],
+    [
+     "the",
+     4794.56,
+     4794.72
+    ],
+    [
+     "scope",
+     4794.72,
+     4794.96
+    ],
+    [
+     "because",
+     4794.96,
+     4795.18
+    ],
+    [
+     "that",
+     4795.18,
+     4795.36
+    ],
+    [
+     "was",
+     4795.36,
+     4795.52
+    ],
+    [
+     "way",
+     4795.52,
+     4795.92
+    ],
+    [
+     "easier.",
+     4795.92,
+     4796.42
+    ]
+   ]
+  },
+  {
+   "vod": "2938405331",
+   "hit": 1882.7,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 1.0
+  },
+  {
+   "vod": "2938405331",
+   "hit": 1885.45,
+   "label": "DOUBLE!",
+   "refined": true
+  },
+  {
+   "vod": "2938405331",
+   "hit": 1889.3,
+   "label": "TRIPLE!",
+   "refined": true,
+   "post": 1.6,
+   "zooms": [
+    {
+     "t0": 1889.6,
+     "t1": 1890.85,
+     "box": "feed"
+    }
+   ]
+  },
+  {
+   "vod": "2931992210",
+   "hit": 387.6,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 1.1,
+   "post": 2.0,
+   "bleep": [
+    [
+     393.42,
+     393.98
+    ]
+   ],
+   "boost": [
+    [
+     389.9,
+     392.6,
+     2.2
+    ]
+   ],
+   "words": [
+    [
+     "I",
+     390.28,
+     390.5
+    ],
+    [
+     "don't",
+     390.5,
+     390.88
+    ],
+    [
+     "know",
+     390.88,
+     391.0
+    ],
+    [
+     "how",
+     391.0,
+     391.12
+    ],
+    [
+     "I",
+     391.12,
+     391.24
+    ],
+    [
+     "can",
+     391.24,
+     391.34
+    ],
+    [
+     "get",
+     391.34,
+     391.46
+    ],
+    [
+     "shots",
+     391.46,
+     391.7
+    ],
+    [
+     "like",
+     391.7,
+     391.94
+    ],
+    [
+     "that",
+     391.94,
+     392.44
+    ]
+   ]
+  },
+  {
+   "vod": "2931992210",
+   "hit": 394.2,
+   "label": "DOUBLE!",
+   "refined": true
+  },
+  {
+   "vod": "2931992210",
+   "hit": 397.7,
+   "label": "TRIPLE!",
+   "refined": true,
+   "post": 1.6,
+   "zooms": [
+    {
+     "t0": 398.5,
+     "t1": 399.25,
+     "box": "feed"
+    }
+   ]
+  },
+  {
+   "vod": "2931992210",
+   "hit": 402.2,
+   "label": "",
+   "cut": true,
+   "refined": true,
+   "pre": 0.2,
+   "post": 3.5,
+   "boost": [
+    [
+     402.0,
+     405.7,
+     2.4
+    ]
+   ],
+   "words": [
+    [
+     "See,",
+     402.1,
+     402.48
+    ],
+    [
+     "those",
+     402.48,
+     402.58
+    ],
+    [
+     "are",
+     402.58,
+     402.78
+    ],
+    [
+     "good",
+     402.78,
+     402.97
+    ],
+    [
+     "shots.",
+     402.97,
+     403.57
+    ],
+    [
+     "Why",
+     403.76,
+     403.9
+    ],
+    [
+     "can't",
+     403.9,
+     404.23
+    ],
+    [
+     "I",
+     404.23,
+     404.32
+    ],
+    [
+     "do",
+     404.32,
+     404.44
+    ],
+    [
+     "that",
+     404.44,
+     404.64
+    ],
+    [
+     "every",
+     404.64,
+     404.87
+    ],
+    [
+     "time?",
+     404.87,
+     405.37
+    ]
+   ]
+  }
+ ]
+}
