@@ -1064,7 +1064,7 @@
      "snowball_tip_then_proof (line)"
     ]
    ],
-   "note": "Dec 14 evening stream (85 min, Warzone Resurgence). 720p 2.86 Mbps average (still low). Muted 360-540. Transcribed (small.en VAD) 2026-12-15. Every scan candidate checked by eye. Unused: pistol triple 706/715.2/721.7 (silent; make it a clip next), snowball double 4175/4180 (teammate HAVENS07 also down), 1176.5/1186 double then 'You bought me back... show them what I did... but I got like three of them' 1205-1276. Not one-shots after mag check: 1500 (2 shots), 1794 + 4203 (snowball finished the down). 4708-4960 family/private talk: never use. gamehype Dec 15 run: end screens read, NOT yet built, kill reels owed: (a) Rebirth VICTORY 14 kills 5365 damage, ends VOD ~1265 (audio muted 360-540, check drop); (b) Zodiac VICTORY 11 kills 4609 damage, end screen ~2217; (c) Zodiac PLACED 2ND 10 kills 4948 damage, ends ~3575. Under 10: 11TH (4), 11TH (0), ENEMY VICTORY (9, ~4457). Dec 16: bot clip + snowball tip clip cut. Pistol triple 706-722 checked again: the enemies are hidden behind the gun/in shadow in all 3 downs, so it fails 'kills must be seen'; keep it for a montage only."
+   "note": "Dec 14 evening stream (85 min, Warzone Resurgence). 720p 2.86 Mbps average (still low). Muted 360-540. Transcribed (small.en VAD) 2026-12-15. Every scan candidate checked by eye. Unused: pistol triple 706/715.2/721.7 (silent; make it a clip next), snowball double 4175/4180 (teammate HAVENS07 also down), 1176.5/1186 double then 'You bought me back... show them what I did... but I got like three of them' 1205-1276. Not one-shots after mag check: 1500 (2 shots), 1794 + 4203 (snowball finished the down). 4708-4960 family/private talk: never use. gamehype Dec 15 run: end screens read, NOT yet built, kill reels owed: (a) Rebirth VICTORY 14 kills 5365 damage, ends VOD ~1265 (audio muted 360-540, check drop); (b) Zodiac VICTORY 11 kills 4609 damage, end screen ~2217; (c) Zodiac PLACED 2ND 10 kills 4948 damage, ends ~3575. Under 10: 11TH (4), 11TH (0), ENEMY VICTORY (9, ~4457). Dec 16: bot clip + snowball tip clip cut. Pistol triple 706-722 checked again: the enemies are hidden behind the gun/in shadow in all 3 downs, so it fails 'kills must be seen'; keep it for a montage only. GAMEHYPE Dec 17: all 3 owed kill reels BUILT (windows NOT blocked for clips): FULL GAME kill reel built, VOD 530-1277 (Rebirth VICTORY, 14 kills); FULL GAME kill reel built, VOD 1385-2218 (Zodiac VICTORY, 11 kills); FULL GAME kill reel built, VOD 2730-3582 (Zodiac 2ND, 10 kills). Hype edit 'bought me back, 1v3 for the win' (gamehype/dec17_rebirth_clutch) uses VOD 798-802, 1016-1021, 1119-1122, 1139-1145, 1185-1190, 1204-1209, 1247.6-1261. CORRECTION: the lines 'You bought me back, dude... oh my god, you bought me back' (1205-1209), 'Oh, let's go, dude' (1258.7-1260), 'Show them what I did' (1267.2-1269.5) and 'But I got like three of them' (1273.5-1276) are about the 1v3 LAST ALIVE squad wipe that won the Rebirth game (1249-1255.5), NOT the 1176 sniper double. Best unused vertical clip of this stream: that 1v3 (1248-1260) with those lines, only if it is not a repeat of the hype edit."
   },
   "2959458530": {
    "transcribed": true,
@@ -1635,7 +1635,7 @@
    ],
    "weapon": "pistol",
    "his_line": null,
-   "used_in": null,
+   "used_in": "kill reel g1 (dec17)",
    "note": "enemies barely visible on screen: montage filler only. Line before it: 'I just got sniped by a f***ing robot' 678.95-681.05"
   },
   {
@@ -1650,8 +1650,9 @@
     "barkcossack"
    ],
    "weapon": "Mosin-Nagant",
-   "his_line": "But I got like three of them (VOD 1273.5)",
-   "used_in": null
+   "his_line": null,
+   "used_in": "kill reel g1 (dec17), sniper part also in the hype edit",
+   "note": "line 'I got like three of them' belongs to the 1v3 at 1249-1255, not this"
   },
   {
    "vod": "2958962421",
@@ -1666,7 +1667,7 @@
    ],
    "weapon": "snowball",
    "his_line": null,
-   "used_in": null
+   "used_in": "kill reel g2 (dec17)"
   },
   {
    "vod": "2958962421",
@@ -2240,6 +2241,52 @@
    "weapon": "SMG",
    "his_line": null,
    "used_in": null
+  },
+  {
+   "vod": "2958962421",
+   "game": "Rebirth Resurgence VICTORY, 14 kills",
+   "t_first": 1249.8,
+   "t_last": 1255.35,
+   "n": 3,
+   "kind": "1v3 last alive, squad wiped, wins the game (DOUBLE KILL medal)",
+   "victims": [
+    "Atch76",
+    "Vinsmoke Carlez",
+    "LzEazy_24"
+   ],
+   "weapon": "Kastov 762",
+   "his_line": "Oh, let's go, dude! (VOD 1258.7) / But I got like three of them (VOD 1273.5)",
+   "used_in": "hype edit dec17_rebirth_clutch + kill reel g1"
+  },
+  {
+   "vod": "2958962421",
+   "game": "Rebirth Resurgence VICTORY, 14 kills",
+   "t_first": 659.2,
+   "t_last": 659.6,
+   "n": 2,
+   "kind": "bombing run double down (call-in VOD 650-651.6)",
+   "victims": [
+    "(unreadable)",
+    "rampant_plum"
+   ],
+   "weapon": "bombing run",
+   "his_line": null,
+   "used_in": "kill reel g1"
+  },
+  {
+   "vod": "2958962421",
+   "game": "Zodiac Resurgence VICTORY, 11 kills",
+   "t_first": 1499.75,
+   "t_last": 1506.1,
+   "n": 2,
+   "kind": "sniper double, squad wiped (DOUBLE KILL medal)",
+   "victims": [
+    "Molotov_Spam",
+    "SagaT"
+   ],
+   "weapon": "Mosin-Nagant",
+   "his_line": null,
+   "used_in": "kill reel g2"
   }
  ],
  "oneshots": [

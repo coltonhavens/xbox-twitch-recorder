@@ -39,6 +39,8 @@ def kclip(i,K,end,hard,mg,pre=3):
 for i,x in enumerate(C["clips"]):
     if x[0]=="death":
         t0,nf=place(x[2]); seg2(f"k{i}.mp4",x[1],nf); add(f"k{i}.mp4",t0,nf,[(0.3,"DEATH")],src=x[1])
+    elif x[0]=="say":                                    # ["say", start, beats, bite name, seconds into the piece]: real line over its own footage
+        t0,nf=place(x[2]); seg2(f"k{i}.mp4",x[1],nf); add(f"k{i}.mp4",t0,nf,[(x[4],"BITE:"+x[3])],src=x[1])
     else: kclip(i,*x)
 for i,x in enumerate(C["finish_pre"]): kclip(f"f{i}",*x)
 # 3 finish: run-up -> slow-mo 2 beats -> freeze 4 beats -> drop, slow-mo 5 beats -> tail
@@ -61,9 +63,9 @@ run(["-loop","1","-t",f"{nf/FPS+1:.3f}","-i","frz_lock.png","-f","lavfi","-t",f"
   f"[0:v]scale=3840:2160,zoompan=z='1+{z1-1}*on/{nf}':x='max(0,min(iw-iw/zoom,{cx*2}-iw/zoom/2))*min(1,on/{nf}*1.6)+(iw/2-iw/zoom/2)*max(0,1-on/{nf}*1.6)':y='max(0,min(ih-ih/zoom,{cy*2}-ih/zoom/2))*min(1,on/{nf}*1.6)+(ih/2-ih/zoom/2)*max(0,1-on/{nf}*1.6)':d={nf}:s=1920x1080:fps=30[v]",
   "-map","[v]","-map","1:a","-frames:v",str(nf),*ENC,"fz.mp4"])
 add("fz.mp4",t0,nf,[(0.12,"BITE:freeze")])
-t0,nf=place(5); seg2("t2.mp4",SHOT-0.03,nf,speed=0.35,extra=FX(0.06)); add("t2.mp4",t0,nf,[(0.06,"BIG")])
+t0,nf=place(5); seg2("t2.mp4",SHOT-0.03,nf,speed=0.35,extra=FX(0.06)); add("t2.mp4",t0,nf,[(0.06,"BIG")]+[((g_-(SHOT-0.03))/0.35,"KILL:"+w_) for g_,w_ in C.get("big2",[])])
 a3=SHOT-0.03+nf/FPS*0.35; nb=math.floor((C["tail"]-a3)/BL); t0,nf=place(nb); d=nf/FPS
-seg2("t3.mp4",a3,nf,mag=(0.1,min(d-0.05,2.4)) if C.get("tail_mag") else None); add("t3.mp4",t0,nf,[(0.1,"BITE:tail")],src=a3)
+seg2("t3.mp4",a3,nf,mag=(0.1,min(d-0.05,C.get("tail_mag_end",2.4))) if C.get("tail_mag") else None); add("t3.mp4",t0,nf,[(0.1,"BITE:tail")],src=a3)
 # 4 MY GAME card over the game's own scoreboard
 card=Image.new("RGBA",(1920,1080),(0,0,0,0)); dr=ImageDraw.Draw(card); x0,y0,w,h=1100,150,740,125+96*len(C["card"])+35
 dr.rounded_rectangle((x0,y0,x0+w,y0+h),28,fill=(8,10,14,228),outline=(41,182,216,255),width=5)
@@ -85,6 +87,7 @@ for x in T:
             ws=(l[5:] if l!="BIG" else C["big"]).split()
             ch.append({"t0":t+0.03,"t1":t+1.45,"role":"me","words":[[t+0.03+i*0.15,t+0.2+i*0.15,s] for i,s in enumerate(ws)]})
             if l=="BIG": ev+=[[FA,t,8,None],[t,t+1.4,3,None],[t+1.4,t+3.0,4,"GG"]]; imp.append(t)
+            elif l=="KILL:LAST ALIVE": ev.append([t,t+0.85,8,None])
             elif first and not x["f"].startswith("kf"): ev.append([t,t+1.2,3,None]); first=False
             else: ev.append([t,t+1.5,6,"SMOKED"]); imp.append(t)
         elif l=="DEATH": ev.append([t,t+2.2,5,None])

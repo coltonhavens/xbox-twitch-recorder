@@ -722,3 +722,17 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
   render_plan.py. Example: plans/2026-12-17/5_triple_threat_thursday_montage.json.
 - Finished plans that did not fit tonight's 5-clip limit: clipper/plans_queue/2026-12-18_ready/ (both test-rendered, look good). Move them to
   plans/<date>/ and change the date in "name" and the number in the filename.
+
+## DAILY GAMING EDIT Dec 17 (VOD 2958962421, the Dec 14 evening stream that still owed 3 kill reels; no stream newer than Dec 16)
+- Built: hype edit "bought me back, 1v3 for the win" + 3 Full Game Kill Reels (Rebirth 14 kills VICTORY, Zodiac 11 VICTORY, Zodiac 10 2ND PLACE).
+  Work folder: gamehype/dec17_rebirth_clutch/ (cfg.py = the 3 reel configs, hype_clutch.json).
+- KILL COUNTER FROM THE GAME ITSELF (Warzone): the top-right HUD prints squads left / players left / HIS KILLS (skull icon). hud.py G out.jpg t1 t2 ..
+  makes a sheet of it. Read it just before and after every fight: exact tick times, and it matched the end screen in all 3 games (14, 11, 10).
+  It ticks on the ELIMINATION, not the down. While SPECTATING it shows the teammate's number, not his. Downed enemies who bleed out tick later, off screen.
+- Same HUD proves a clutch: 2 squads + 4 players left + all 3 teammates with the skull = a real 1v3.
+- Always read the lines AFTER a win too: his best lines about the last fight came 3-20 s after VICTORY, over the cutscene.
+- dec16_frosty_snowball/hype.py: new clip type ["say", start, beats, bite, offset] (his line over its own footage), "big2" (extra callouts inside the slow-mo
+  finish), "tail_mag_end" (stop the feed magnifier before the VICTORY screen).
+- killreel/: the Dec 15 copies of ev.py and sheet.py had swapped names, fixed (ev.py G = feed + banner sheets, sheet.py = frame sheets). scan.py needs a
+  name template from the stream itself (clean frame with his line in the feed).
+- STILL OWED: VOD 2959549470 (593 s, 30-kill Domination win). The daily task skips streams under 10 minutes, so it is not built.
