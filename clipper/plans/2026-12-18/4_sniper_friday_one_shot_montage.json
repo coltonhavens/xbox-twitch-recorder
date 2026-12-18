@@ -1,0 +1,101 @@
+{
+ "type": "montage",
+ "style": "sniper_one_shots",
+ "music": false,
+ "title": "SNIPER FRIDAY\nONE SHOT MONTAGE",
+ "name": "2026-12-18_sniper_friday_one_shot_montage",
+ "caption": "Sniper Friday: one bullet, one down, four times. New Sniper Friday every week. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codmontage #gaming",
+ "meaning": "Four Mosin one-shot downs, each checked by eye (mag count drops by one, ENEMY DOWNED follows): 2958962421 Fresh-Nugget420 (shot ~1724.0, mag 5->4, down 1724.5), 2958802160 Lilbeezy (shot ~2409.7, mag 3->2, down 2410.25), 2959458530 MilkShoot + VirgaLament (471.3 / 476.8, mag 5->4, 3->2, one run). Ends on his borrowed line 2957978413 3243.5 'Let's go! You see that shot, dude?' (his voice tag lit; said after a different fight).",
+ "kills": [
+  {
+   "vod": "2958962421",
+   "hit": 1724.0,
+   "label": "ONE SHOT!",
+   "refined": true,
+   "pre": 1.6,
+   "post": 2.2
+  },
+  {
+   "vod": "2958802160",
+   "hit": 2409.75,
+   "label": "ONE SHOT!",
+   "refined": true,
+   "pre": 1.5,
+   "post": 2.0,
+   "zooms": [
+    {
+     "t0": 2410.3,
+     "t1": 2411.6,
+     "box": "banner"
+    }
+   ]
+  },
+  {
+   "vod": "2959458530",
+   "hit": 471.3,
+   "label": "ONE SHOT!",
+   "refined": true,
+   "pre": 1.8
+  },
+  {
+   "vod": "2959458530",
+   "hit": 476.8,
+   "label": "TWO FOR TWO!",
+   "refined": true,
+   "post": 2.0
+  },
+  {
+   "vod": "2957978413",
+   "hit": 3243.4,
+   "label": "",
+   "cut": true,
+   "refined": true,
+   "pre": 0.2,
+   "post": 2.8,
+   "boost": [
+    [
+     3243.3,
+     3246.2,
+     2.4
+    ]
+   ],
+   "words": [
+    [
+     "Let's",
+     3243.46,
+     3244.02
+    ],
+    [
+     "go!",
+     3244.02,
+     3244.36
+    ],
+    [
+     "You",
+     3244.36,
+     3244.72
+    ],
+    [
+     "see",
+     3244.72,
+     3244.86
+    ],
+    [
+     "that",
+     3244.86,
+     3245.08
+    ],
+    [
+     "shot,",
+     3245.08,
+     3245.52
+    ],
+    [
+     "dude?",
+     3245.52,
+     3246.04
+    ]
+   ]
+  }
+ ]
+}

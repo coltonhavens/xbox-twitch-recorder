@@ -1,0 +1,76 @@
+{
+ "vod": "2959549470",
+ "pieces": [
+  [
+   189.2,
+   210.2
+  ]
+ ],
+ "title": "Knife, then 3 snipes.\nFOUR KILLS, one life",
+ "setup": "knife out, sniper on my back...",
+ "setup_until": 1.6,
+ "meaning": "MW4 Domination (Dec 15 short stream, VICTORY 200-111): one life, knife kill on [I'm63]mbergg63 (feed 191.0), sniper headshot on freshfargo60 (feed 195.4), sniper kill on Drankgy1 (feed 199.0, DOUBLE KILL medal 202), then a quick-scope on [Bsk]BrwnEyBandit79 (feed 207.5). All four on screen and read from his gold feed lines. He says nothing during or after it (checked medium.en 184-250): callouts only.",
+ "type": "gameplay",
+ "moods": [
+  [
+   189.2,
+   191,
+   "calm"
+  ],
+  [
+   191,
+   199.5,
+   "shocked"
+  ],
+  [
+   199.5,
+   207,
+   "calm"
+  ],
+  [
+   207,
+   210.2,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 199.3,
+   "t1": 201.4,
+   "box": "feed"
+  },
+  {
+   "t0": 207.8,
+   "t1": 209.9,
+   "box": "feed"
+  }
+ ],
+ "words": [
+  {
+   "w": "KNIFED!",
+   "s": 190.8,
+   "e": 191.6,
+   "spk": "callout"
+  },
+  {
+   "w": "HEADSHOT!",
+   "s": 195.1,
+   "e": 195.9,
+   "spk": "callout"
+  },
+  {
+   "w": "TRIPLE!",
+   "s": 198.7,
+   "e": 199.5,
+   "spk": "callout"
+  },
+  {
+   "w": "QUAD!",
+   "s": 207.15,
+   "e": 208.0,
+   "spk": "callout"
+  }
+ ],
+ "name": "2026-12-18_knife_then_three_snipes_quad",
+ "caption": "Knife first, then three snipes. Four kills, one life. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codclips #gaming"
+}
