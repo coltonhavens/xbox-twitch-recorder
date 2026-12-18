@@ -736,3 +736,10 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
 - killreel/: the Dec 15 copies of ev.py and sheet.py had swapped names, fixed (ev.py G = feed + banner sheets, sheet.py = frame sheets). scan.py needs a
   name template from the stream itself (clean frame with his line in the feed).
 - STILL OWED: VOD 2959549470 (593 s, 30-kill Domination win). The daily task skips streams under 10 minutes, so it is not built.
+
+## DAILY GAMING EDIT Dec 18 (VOD 2958802160, the Dec 14 afternoon stream; no stream newer than Dec 16)
+- It was never in done.json because the 19-kill Rebirth game was built by hand Dec 14-15. Checked the other 5 games by end screen:
+  4TH 6 kills (7 deaths, no multi-kill), 4TH 2, 10TH 2, 7TH 2, 10TH 0. Nothing strong outside the used game: no hype edit, no new kill reel. Marked done.
+- yt-dlp was missing in the cloud box: pip install --break-system-packages yt-dlp before twitch_fetch.py list.
+- Fast skim of a whole VOD: ffmpeg -skip_frame nokey -i full.ts -vf "fps=1/20,scale=320:180,tile=6x6" (full decode of 70 min times out the 2 min shell limit).
+- HUD kill sheet for a whole game in one pass: -vf "fps=1/15,crop=100:40:1165:25,scale=200:80,tile=8x7" on the 720p .ts. Ignore values while dead/spectating.
