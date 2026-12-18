@@ -1788,7 +1788,7 @@
    ],
    "weapon": "AR/SMG",
    "his_line": null,
-   "used_in": null
+   "used_in": "2026-12-18_double_kill_montage (vertical + 16:9)"
   },
   {
    "vod": "2956280074",
@@ -1803,7 +1803,7 @@
    ],
    "weapon": "AR",
    "his_line": null,
-   "used_in": null
+   "used_in": "2026-12-18_double_kill_montage (vertical + 16:9)"
   },
   {
    "vod": "2954745284",
@@ -1833,7 +1833,7 @@
    ],
    "weapon": "Mosin/SMG",
    "his_line": null,
-   "used_in": null
+   "used_in": "2026-12-18_double_kill_montage (vertical + 16:9)"
   },
   {
    "vod": "2929897580",
@@ -1935,7 +1935,7 @@
    ],
    "weapon": "sniper",
    "his_line": null,
-   "used_in": null
+   "used_in": "2026-12-18_double_kill_montage (vertical + 16:9)"
   },
   {
    "vod": "2959458530",
@@ -2218,7 +2218,7 @@
    ],
    "weapon": "sniper",
    "his_line": null,
-   "used_in": null,
+   "used_in": "2026-12-18_triple_kill_montage_16x9 (YouTube) + 2026-12-18_triple_kill_montage_vertical",
    "note": "read from the feed: silent, good for a montage; check what is visible"
   },
   {
@@ -2314,6 +2314,175 @@
    "weapon": "Mosin-Nagant",
    "his_line": null,
    "used_in": "kill reel g2"
+  },
+  {
+   "vod": "2924608207",
+   "game": "Warzone",
+   "t_first": 8531.5,
+   "t_last": 8544,
+   "n": 4,
+   "kind": "4 downs in 13 s (4_BLADE1989, MSXSTEINER_B34R, DIAMOND0000, KAISAENVY)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_triple_kill_montage_16x9 (YouTube) + 2026-12-18_triple_kill_montage_vertical",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2945363151",
+   "game": "Warzone",
+   "t_first": 4846,
+   "t_last": 4859,
+   "n": 4,
+   "kind": "4 downs in 13 s + squad wiped (RAMPANTLION, SKILL_WOW, GARLICVAMPIRE, SUS3RONIN)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_triple_kill_montage_16x9 (YouTube) + 2026-12-18_triple_kill_montage_vertical",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2945363151",
+   "game": "Warzone",
+   "t_first": 2509.5,
+   "t_last": 2515.5,
+   "n": 3,
+   "kind": "3 downs in 6 s (REDXVULTURE, MAORI_DECAY83, MARTILLO1995)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_triple_kill_montage_16x9 (YouTube) + 2026-12-18_triple_kill_montage_vertical",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2930265100",
+   "game": "Warzone",
+   "t_first": 2791,
+   "t_last": 2796,
+   "n": 3,
+   "kind": "longshot headshot squad wipe then 2 more downs in 5 s (SUSGURU_1997, BENJAMIN82)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_triple_kill_montage_16x9 (YouTube) + 2026-12-18_triple_kill_montage_vertical",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2931375285",
+   "game": "Warzone",
+   "t_first": 223.5,
+   "t_last": 235,
+   "n": 3,
+   "kind": "mounted sniper: 3 in 12 s, squad wiped (SKUNKOKAPI, XX2_COSSACK)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_triple_kill_montage_16x9 (YouTube) + 2026-12-18_triple_kill_montage_vertical",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2935372195",
+   "game": "Warzone",
+   "t_first": 5522,
+   "t_last": 5533,
+   "n": 3,
+   "kind": "3 downs + squad wiped (PURPLETURTLE1995, QVOOLI, XXZIPPYJACKY)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_triple_kill_montage_16x9 (YouTube)",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2928149268",
+   "game": "Warzone",
+   "t_first": 3563,
+   "t_last": 3574,
+   "n": 3,
+   "kind": "rooftop 3 downs (WAFFLE_GATSBY, SKEWR_MIMI_321, MS_RAZGURU_2005)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_triple_kill_montage_16x9 (YouTube)",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2935329280",
+   "game": "Warzone",
+   "t_first": 357,
+   "t_last": 368,
+   "n": 3,
+   "kind": "3 downs (OXO..123, X_LEWIS, CAPTAIN_FLOOR)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_triple_kill_montage_16x9 (YouTube)",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2930265100",
+   "game": "Warzone",
+   "t_first": 7607,
+   "t_last": 7621,
+   "n": 3,
+   "kind": "3 downs (7DARKROAD, DONNYTHADEALER, SNOWTIGER)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_triple_kill_montage_16x9 (YouTube)",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2930265100",
+   "game": "Warzone",
+   "t_first": 2751,
+   "t_last": 2765.5,
+   "n": 3,
+   "kind": "rooftop sniper 3 downs (SLATT, EMERALDEYE, GOOSE_ZACK)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_triple_kill_montage_16x9 (YouTube)",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2931853788",
+   "game": "Warzone",
+   "t_first": 1635,
+   "t_last": 1648,
+   "n": 3,
+   "kind": "3 downs (SOAP_91, FROGJADE, FEAROFREALITY)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_triple_kill_montage_16x9 (YouTube)",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2939971395",
+   "game": "Warzone",
+   "t_first": 6984.5,
+   "t_last": 6987.5,
+   "n": 2,
+   "kind": "double (SGT_LANA_RHODES, CHILDOFCHRIST)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_double_kill_montage (vertical + 16:9)",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2944595531",
+   "game": "Warzone",
+   "t_first": 5769,
+   "t_last": 5772.5,
+   "n": 2,
+   "kind": "double (SLOWBURN, ROBINOG313)",
+   "victims": [],
+   "weapon": null,
+   "his_line": null,
+   "used_in": "2026-12-18_double_kill_montage (vertical + 16:9)",
+   "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
   }
  ],
  "oneshots": [

@@ -1,0 +1,149 @@
+{
+ "type": "montage",
+ "style": "triple_kills",
+ "music": false,
+ "title": "TRIPLE KILL\nMONTAGE",
+ "name": "2026-12-18_triple_kill_montage_vertical",
+ "caption": "Triples and quads from my older streams. Which one was the cleanest? Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codmontage #gaming",
+ "meaning": "2930265100 longshot headshot squad wipe then 2 more downs in 5 s (SUSGURU_1997, BENJAMIN82); 2945363151 3 downs in 6 s (REDXVULTURE, MAORI_DECAY83, MARTILLO1995); 2954745284 bombing run then 3 downs in 8 s (NOOBTOOB, SPIDER_X, MOTIONHORIZON); 2931375285 mounted sniper: 3 in 12 s, squad wiped (SKUNKOKAPI, XX2_COSSACK); 2945363151 4 downs in 13 s + squad wiped (RAMPANTLION, SKILL_WOW, GARLICVAMPIRE, SUS3RONIN); 2924608207 4 downs in 13 s (4_BLADE1989, MSXSTEINER_B34R, DIAMOND0000, KAISAENVY)",
+ "kills": [
+  {
+   "vod": "2930265100",
+   "hit": 2791,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 2.4,
+   "cut": true
+  },
+  {
+   "vod": "2930265100",
+   "hit": 2793.5,
+   "label": "DOUBLE!",
+   "refined": true
+  },
+  {
+   "vod": "2930265100",
+   "hit": 2796,
+   "label": "TRIPLE!",
+   "refined": true,
+   "post": 2.2
+  },
+  {
+   "vod": "2945363151",
+   "hit": 2509.5,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 2.4,
+   "cut": true
+  },
+  {
+   "vod": "2945363151",
+   "hit": 2513.5,
+   "label": "DOUBLE!",
+   "refined": true
+  },
+  {
+   "vod": "2945363151",
+   "hit": 2515.5,
+   "label": "TRIPLE!",
+   "refined": true,
+   "post": 2.2
+  },
+  {
+   "vod": "2954745284",
+   "hit": 681,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 2.4,
+   "cut": true
+  },
+  {
+   "vod": "2954745284",
+   "hit": 684.5,
+   "label": "DOUBLE!",
+   "refined": true
+  },
+  {
+   "vod": "2954745284",
+   "hit": 688.5,
+   "label": "TRIPLE!",
+   "refined": true,
+   "post": 2.2
+  },
+  {
+   "vod": "2931375285",
+   "hit": 223.5,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 1.4,
+   "cut": true
+  },
+  {
+   "vod": "2931375285",
+   "hit": 231,
+   "label": "DOUBLE!",
+   "refined": true
+  },
+  {
+   "vod": "2931375285",
+   "hit": 235,
+   "label": "TRIPLE!",
+   "refined": true,
+   "post": 2.2
+  },
+  {
+   "vod": "2945363151",
+   "hit": 4846,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 2.4,
+   "cut": true
+  },
+  {
+   "vod": "2945363151",
+   "hit": 4852,
+   "label": "DOUBLE!",
+   "refined": true
+  },
+  {
+   "vod": "2945363151",
+   "hit": 4853.5,
+   "label": "TRIPLE!",
+   "refined": true
+  },
+  {
+   "vod": "2945363151",
+   "hit": 4859,
+   "label": "QUAD!",
+   "refined": true,
+   "post": 2.2
+  },
+  {
+   "vod": "2924608207",
+   "hit": 8531.5,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 2.4,
+   "cut": true
+  },
+  {
+   "vod": "2924608207",
+   "hit": 8534.5,
+   "label": "DOUBLE!",
+   "refined": true
+  },
+  {
+   "vod": "2924608207",
+   "hit": 8537,
+   "label": "TRIPLE!",
+   "refined": true
+  },
+  {
+   "vod": "2924608207",
+   "hit": 8544,
+   "label": "QUAD!",
+   "refined": true,
+   "post": 2.2
+  }
+ ]
+}

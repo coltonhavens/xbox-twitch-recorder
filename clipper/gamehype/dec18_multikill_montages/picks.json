@@ -1,0 +1,22 @@
+{"triples":[
+ {"id":"q1","src":"art/t53_2924608207_8531.mp4","vod":"2924608207","w0":8522,"hits":[8531.5,8534.5,8537,8544],"what":"4 downs in 13 s (4_BLADE1989, MSXSTEINER_B34R, DIAMOND0000, KAISAENVY)"},
+ {"id":"q2","src":"art/t37_2945363151_4846.mp4","vod":"2945363151","w0":4837,"hits":[4846,4852,4853.5,4859],"what":"4 downs in 13 s + squad wiped (RAMPANTLION, SKILL_WOW, GARLICVAMPIRE, SUS3RONIN)"},
+ {"id":"t3","src":"art/t36_2945363151_2509.mp4","vod":"2945363151","w0":2500,"hits":[2509.5,2513.5,2515.5],"what":"3 downs in 6 s (REDXVULTURE, MAORI_DECAY83, MARTILLO1995)"},
+ {"id":"t4","src":"art/t07_2930265100_2793.mp4","vod":"2930265100","w0":2784,"hits":[2791,2793.5,2796],"what":"longshot headshot squad wipe then 2 more downs in 5 s (SUSGURU_1997, BENJAMIN82)"},
+ {"id":"t5","src":"art/d_2954745284_680.mp4","vod":"2954745284","w0":672,"hits":[681,684.5,688.5],"what":"bombing run then 3 downs in 8 s (NOOBTOOB, SPIDER_X, MOTIONHORIZON)"},
+ {"id":"t6","src":"art/t11_2931375285_230.mp4","vod":"2931375285","w0":221,"hits":[223.5,231,235],"what":"mounted sniper: 3 in 12 s, squad wiped (SKUNKOKAPI, XX2_COSSACK)"},
+ {"id":"t7","src":"art/t21_2935372195_5522.mp4","vod":"2935372195","w0":5513,"hits":[5522,5524,5533],"what":"3 downs + squad wiped (PURPLETURTLE1995, QVOOLI, XXZIPPYJACKY)"},
+ {"id":"t8","src":"art/t00_2928149268_3563.mp4","vod":"2928149268","w0":3554,"hits":[3563,3571,3574],"what":"rooftop 3 downs (WAFFLE_GATSBY, SKEWR_MIMI_321, MS_RAZGURU_2005)"},
+ {"id":"t9","src":"art/t20_2935329280_357.mp4","vod":"2935329280","w0":348,"hits":[357,360.5,368],"what":"3 downs (OXO..123, X_LEWIS, CAPTAIN_FLOOR)"},
+ {"id":"t10","src":"art/t09_2930265100_7607.mp4","vod":"2930265100","w0":7598,"hits":[7607,7612,7621],"what":"3 downs (7DARKROAD, DONNYTHADEALER, SNOWTIGER)"},
+ {"id":"t11","src":"art/t06_2930265100_2751.mp4","vod":"2930265100","w0":2742,"hits":[2751,2761,2765.5],"what":"rooftop sniper 3 downs (SLATT, EMERALDEYE, GOOSE_ZACK)"},
+ {"id":"t12","src":"art/t15_2931853788_1638.mp4","vod":"2931853788","w0":1629,"hits":[1635,1638,1648],"what":"3 downs (SOAP_91, FROGJADE, FEAROFREALITY)"}
+],
+"doubles":[
+ {"id":"d1","src":"win/d_2959779910_5185.ts","vod":"2959779910","w0":5175.134,"hits":[5185.8,5187.6],"what":"MW4 sniper double: one shot, then quick-scope headshot"},
+ {"id":"d2","src":"win/d_2956280074_1209.ts","vod":"2956280074","w0":1201.192,"hits":[1209.2,1211.7],"what":"2 downs + squad wiped (ZERK, GREASYKING)"},
+ {"id":"d3","src":"art/t28_2939971395_6984.mp4","vod":"2939971395","w0":6975,"hits":[6984.5,6987.5],"what":"double (SGT_LANA_RHODES, CHILDOFCHRIST)"},
+ {"id":"d4","src":"art/t32_2944595531_5769.mp4","vod":"2944595531","w0":5760,"hits":[5769,5772.5],"what":"double (SLOWBURN, ROBINOG313)"},
+ {"id":"d5","src":"art/d_2945614253_310.mp4","vod":"2945614253","w0":302,"hits":[310.5,313],"what":"double (QUANTUMQ, SUS9ORCHID)"},
+ {"id":"d6","src":"art/d_2938405331_424.mp4","vod":"2938405331","w0":416,"hits":[424.5,427],"what":"double (.., BLUEBERRY004)"}
+]}

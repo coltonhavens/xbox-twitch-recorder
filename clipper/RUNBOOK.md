@@ -743,3 +743,19 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
 - yt-dlp was missing in the cloud box: pip install --break-system-packages yt-dlp before twitch_fetch.py list.
 - Fast skim of a whole VOD: ffmpeg -skip_frame nokey -i full.ts -vf "fps=1/20,scale=320:180,tile=6x6" (full decode of 70 min times out the 2 min shell limit).
 - HUD kill sheet for a whole game in one pass: -vf "fps=1/15,crop=100:40:1165:25,scale=200:80,tile=8x7" on the 720p .ts. Ignore values while dead/spectating.
+
+## MULTI-KILL MONTAGES (Colton, Dec 18 2026: "We have a ton of triple kills and double kills, just put them to montages")
+- When a day has no strong new stream, build montages from the pool instead of building nothing.
+- Built: TRIPLE KILL MONTAGE (12 fights: 10 triples + 2 quads, 16:9 for YouTube, ~3 min; vertical = best 6, 85 s) and
+  DOUBLE KILL MONTAGE (6 doubles, 16:9 + vertical, 47 s). Work folder: gamehype/dec18_multikill_montages/.
+- local_montage.py runs make_montage.py's no-music montage on windows already on disk (fetch-windows.yml artifact for
+  Twitch-deleted VODs; it reads windows from SOURCES.json). h16.py makes the 16:9 cut from the kept raw.mp4 + spec.json.
+- The vertical montage (render_clip.py) already has PLAY WITH ME + the mrhype420.com card: do NOT run cta.py on it again.
+  cta.py now lowers the bitrate itself for long videos (stays under 90 MB).
+- The scan pool "used" info is incomplete: the 8-kill sniper life VOD 2956388876 2171-2192 was used in Dec 12 Look at Hype Go,
+  both 2956703804 triples (1413, 1549) were in dec12_resurgence_win, 2955990978 5297-5390 in dec11_sniper_shotgun. Grep gamehype/*
+  for the VOD id and read the time ranges before using a pool candidate.
+- Fast checking: one compact sheet per window at 1 fps (HUD kills + ENEMY DOWNED banner + MP kill card + XP + feed), 2 windows per image.
+  Most pool "triples" are 3 downs spread over 15-25 s; tight ones (under ~8 s) were only ~1 in 5.
+- Run ffmpeg with -nostdin (or </dev/null) inside `while read` loops: it eats the loop's input.
+- His mic lines: almost none in these old windows (only "Yeah, I got you" before a double), so the montages are game audio only.

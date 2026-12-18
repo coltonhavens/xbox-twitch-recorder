@@ -56,6 +56,8 @@ def do(src, vertical, add_tag=True):
           f"[2:a]aresample=48000,atrim=0:0.45,afade=t=out:st=0.3:d=0.15,apad,atrim=0:{CARD},volume=0.8,aformat=channel_layouts=stereo[a1];"
           f"[m][a0][c][a1]concat=n=2:v=1:a=1[v][a]")
     out = base + "_cta.mp4"; br = "7M" if vertical else "8M"
+    T = dur(src) + CARD                                  # Dec 18: long videos (3 min montage) need a lower bitrate to stay < 90 MB
+    if T * float(br[:-1]) / 8 > 80: br = f"{max(2.0, 80 * 8 / T - 0.25):.2f}M"
     run(["-i", src, "-loop", "1", "-i", card, "-ss", "13.73", "-i", MUS, "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
          "-c:v", "libx264", "-preset", "medium", "-b:v", br, "-maxrate", "9M", "-bufsize", "16M", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "192k", out])

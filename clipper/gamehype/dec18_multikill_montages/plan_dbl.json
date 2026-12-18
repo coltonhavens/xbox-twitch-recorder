@@ -1,0 +1,123 @@
+{
+ "type": "montage",
+ "style": "triple_kills",
+ "music": false,
+ "title": "DOUBLE KILL\nMONTAGE",
+ "name": "2026-12-18_double_kill_montage",
+ "caption": "Six doubles, six different games. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codmontage #gaming",
+ "meaning": "2959779910 MW4 sniper double: one shot, then quick-scope headshot; 2956280074 2 downs + squad wiped (ZERK, GREASYKING); 2939971395 double (SGT_LANA_RHODES, CHILDOFCHRIST); 2944595531 double (SLOWBURN, ROBINOG313); 2945614253 double (QUANTUMQ, SUS9ORCHID); 2938405331 double (.., BLUEBERRY004)",
+ "kills": [
+  {
+   "vod": "2959779910",
+   "hit": 5185.8,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 2.4,
+   "cut": true
+  },
+  {
+   "vod": "2959779910",
+   "hit": 5187.6,
+   "label": "DOUBLE!",
+   "refined": true,
+   "post": 2.2
+  },
+  {
+   "vod": "2956280074",
+   "hit": 1209.2,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 2.4,
+   "cut": true
+  },
+  {
+   "vod": "2956280074",
+   "hit": 1211.7,
+   "label": "DOUBLE!",
+   "refined": true,
+   "post": 2.2
+  },
+  {
+   "vod": "2939971395",
+   "hit": 6984.5,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 2.4,
+   "cut": true
+  },
+  {
+   "vod": "2939971395",
+   "hit": 6987.5,
+   "label": "DOUBLE!",
+   "refined": true,
+   "post": 2.2
+  },
+  {
+   "vod": "2944595531",
+   "hit": 5769,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 3.2,
+   "cut": true,
+   "words": [
+    [
+     "Yeah,",
+     5766.48,
+     5766.7
+    ],
+    [
+     "I",
+     5766.76,
+     5766.84
+    ],
+    [
+     "got",
+     5766.84,
+     5766.96
+    ],
+    [
+     "you.",
+     5766.96,
+     5767.16
+    ]
+   ]
+  },
+  {
+   "vod": "2944595531",
+   "hit": 5772.5,
+   "label": "DOUBLE!",
+   "refined": true,
+   "post": 2.2
+  },
+  {
+   "vod": "2945614253",
+   "hit": 310.5,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 2.4,
+   "cut": true
+  },
+  {
+   "vod": "2945614253",
+   "hit": 313,
+   "label": "DOUBLE!",
+   "refined": true,
+   "post": 2.2
+  },
+  {
+   "vod": "2938405331",
+   "hit": 424.5,
+   "label": "DOWN!",
+   "refined": true,
+   "pre": 2.4,
+   "cut": true
+  },
+  {
+   "vod": "2938405331",
+   "hit": 427,
+   "label": "DOUBLE!",
+   "refined": true,
+   "post": 2.2
+  }
+ ]
+}
