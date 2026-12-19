@@ -759,3 +759,17 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
   Most pool "triples" are 3 downs spread over 15-25 s; tight ones (under ~8 s) were only ~1 in 5.
 - Run ffmpeg with -nostdin (or </dev/null) inside `while read` loops: it eats the loop's input.
 - His mic lines: almost none in these old windows (only "Yeah, I got you" before a double), so the montages are game audio only.
+
+## DAILY GAMING EDIT Dec 19 (VOD 2958328566, Dec 13/14 short stream: 4 MW4 multiplayer games, his mic on)
+- No new stream since Dec 16, so the newest VOD not in done.json was used. Game 2 = Domination on Shipment, VICTORY 200-166, 70 kills / 77 elims /
+  34 deaths, his FIRST GUNSHIP ("This is the first time I've ever got this", "That's my best game yet", "Make a video out of that entire game").
+- Built: hype edit (gamehype/dec19_gunship_70/hype_gunship.json, hype.py) + 70-kill FULL GAME kill reel (cfg_g2.json, reel.py). Work dir /home/claude/w.
+- OWED (VOD kept out of done.json): kill reels for game 1 (Domination DEFEAT 97-200, 31 kills, VOD 0-505) and game 3 (snow-map Domination DEFEAT
+  170-200, 32 kills, VOD ~1420-2100). Game 4 S&D VICTORY 6-5 has 7 elims (no reel).
+- hype.py (dec19 copy): a kill clip can carry a 5th item ["bite", G time] = his real line inside that clip (no separate "say" piece needed).
+- reel.py (dec19 copy): "counter_label". The kill feed shows ELIMINATIONS (77 here: kills 70 + 7, e.g. MAYDAY = enemy streak shot down),
+  so a feed-based counter is labeled ELIMS and jumps to the scoreboard ELIMINATIONS number on the stats screen.
+- Gunship view: feed gold is dim (HSV S~57, V~107). goldcnt.py thresholds S>70/V>120 miss every gunship kill; use S>35/V>80 for that stretch.
+  Gold-line counting (feed crop 110x200 at 15,330, 10 fps) over-counts when a line flickers (one 584.0 event counted 4x): look at before/after feed crops.
+- Gunship shells land ~1 s after the trigger; put callouts/drop on the impact (feed line), not the trigger.
+- Line timings from small.en drift by up to 40 s inside long VAD segments: re-run medium.en on 10-20 s windows for every bite.

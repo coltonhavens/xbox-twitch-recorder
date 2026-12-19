@@ -993,9 +993,34 @@
      2641.4,
      2682.2,
      "run_by_no_scope_plan_hitmarker"
+    ],
+    [
+     688.0,
+     695.4,
+     "dec19_gunship_70 hype (sniper triple + line)"
+    ],
+    [
+     788.2,
+     791.2,
+     "dec19_gunship_70 hype (collateral)"
+    ],
+    [
+     838.7,
+     846.9,
+     "dec19_gunship_70 hype (quickscope triple)"
+    ],
+    [
+     1231.7,
+     1245.4,
+     "dec19_gunship_70 hype (merciless, gunship earned, plane)"
+    ],
+    [
+     1250.2,
+     1302.0,
+     "dec19_gunship_70 hype (gunship kills + triple finish + VICTORY)"
     ]
    ],
-   "note": "Dec 13/14 short stream (S&D multiplayer, snow map). 720p 2.97/3.03 Mbps (one piece 1.04). Transcribed 2026-12-14. Clipped run-by no scope plan -> hitmarker -> death (2641-2682). Unused, likely for the daily hype edit: 1242-1352 'first time I've ever got this... that's my best game yet... make a video out of that entire game' (leave for gamehype); 79-88 'looking for a clip... one on my second shot'; 333-345 'sick clip right there'; 1978 'it's best play'. 552-610 + 1435-1460 private talk with his partner: never use."
+   "note": "Dec 13/14 short stream (S&D multiplayer, snow map). 720p 2.97/3.03 Mbps (one piece 1.04). Transcribed 2026-12-14. Clipped run-by no scope plan -> hitmarker -> death (2641-2682). Unused, likely for the daily hype edit: 1242-1352 'first time I've ever got this... that's my best game yet... make a video out of that entire game' (leave for gamehype); 79-88 'looking for a clip... one on my second shot'; 333-345 'sick clip right there'; 1978 'it's best play'. 552-610 + 1435-1460 private talk with his partner: never use. | 2026-12-19 daily gaming edit: 4 games. G1 Domination (bus map) DEFEAT 97-200, 31 kills/32 elims, VOD 0-505. G2 Domination on SHIPMENT VOD 630-1360 (spawn 658, VICTORY 200-166 at 1299.9, scoreboard 1302-1305): 70 kills, 77 elims, 34 deaths, 2.26, his FIRST GUNSHIP ever (earned 1236.7, plane 1240-1246, gunship 1246-1298, gunship triple 1295.0). Built: hype edit 'first gunship, 70 kill game' + FULL GAME kill reel built, VOD 630-1307. G3 Domination snow map DEFEAT 170-200, 32 kills (AAR ~2104), VOD ~1420-2100: kill reel OWED. G1 kill reel OWED. G4 S&D VICTORY 6-5, 7 elims (no reel). Lines (voice tag lit): 692.3-696.8 'There we go, there's three in a row'; 1241.8-1244.5 'Somehow I got this. This is the first time I've ever got this. Let's go.'; 1247.4-1248.3 'Make that a video'; 1299.9-1301.8 'Let's go dude'; 1304.6-1306.1 'That's my best game yet'; 1339.7-1342.4 'Make a video out of that entire game. That was sick.'"
   },
   "2957740272": {
    "transcribed": true,
@@ -2521,6 +2546,74 @@
    "weapon": "AR + sniper",
    "his_line": "Let's go boys... that's called knowledge (VOD 11095-11116.7)",
    "used_in": "2026-12-19_final_circle_thats_called_knowledge"
+  },
+  {
+   "vod": "2958328566",
+   "game": "Domination Shipment VICTORY 70 kills",
+   "t_first": 689.35,
+   "t_last": 691.15,
+   "n": 3,
+   "kind": "sniper triple (TRIPLE KILL medal)",
+   "victims": [],
+   "weapon": "sniper",
+   "his_line": "There we go, there's three in a row (693.9)",
+   "used_in": "2026-12-19_gunship_70_hype + kill reel"
+  },
+  {
+   "vod": "2958328566",
+   "game": "Domination Shipment VICTORY 70 kills",
+   "t_first": 789.45,
+   "t_last": 789.45,
+   "n": 2,
+   "kind": "collateral (COLLATERAL medal, one bullet)",
+   "victims": [],
+   "weapon": "sniper",
+   "his_line": null,
+   "used_in": "2026-12-19_gunship_70_hype + kill reel"
+  },
+  {
+   "vod": "2958328566",
+   "game": "Domination Shipment VICTORY 70 kills",
+   "t_first": 840.0,
+   "t_last": 843.8,
+   "n": 3,
+   "kind": "quickscope triple (QUICK SCOPE, REVENGE, KINGSLAYER, TRIPLE KILL medal)",
+   "victims": [],
+   "weapon": "sniper",
+   "his_line": null,
+   "used_in": "2026-12-19_gunship_70_hype + kill reel"
+  },
+  {
+   "vod": "2958328566",
+   "game": "Domination Shipment VICTORY 70 kills",
+   "t_first": 1270.9,
+   "t_last": 1272.2,
+   "n": 3,
+   "kind": "gunship triple (kill feed)",
+   "victims": [
+    "[GBG]LOL_N-S-F-W",
+    "[GBG]Sure-Joke",
+    "Howler1"
+   ],
+   "weapon": "gunship",
+   "his_line": null,
+   "used_in": "2026-12-19_gunship_70_hype + kill reel"
+  },
+  {
+   "vod": "2958328566",
+   "game": "Domination Shipment VICTORY 70 kills",
+   "t_first": 1295.0,
+   "t_last": 1295.5,
+   "n": 3,
+   "kind": "gunship triple one shell (kill feed), +1 at 1298.3",
+   "victims": [
+    "[GBG]LOL_N-S-F-W",
+    "Gooseyboy",
+    "[GBG]Sure-Joke"
+   ],
+   "weapon": "gunship 40mm",
+   "his_line": null,
+   "used_in": "2026-12-19_gunship_70_hype + kill reel"
   }
  ],
  "oneshots": [
