@@ -1,0 +1,220 @@
+{
+ "vod": "2958802160",
+ "pieces": [
+  [
+   4114.5,
+   4139.4
+  ]
+ ],
+ "title": "I just ASSASSINATED him...\nand NO KILL?",
+ "setup": "sneaking up behind him...",
+ "setup_until": 2.0,
+ "meaning": "Dec 14 stream, Zodiac Resurgence (game 6). He runs up behind an enemy on the outdoor stairs and does a finishing move (third-person animation ~4118.5-4121.5), gets lit up right after ('Dude, I'm dyin'' 4127), dies, and over the squad screen: 'Got one kill though. Oh, did it give me that kill? I just assassinated him. No way. It didn't give me that, no!' Finisher checked on 0.5 s frames (window a_2958802160_4070_assassinated). Assassinations are an always-clip trigger.",
+ "type": "gameplay",
+ "moods": [
+  [
+   4114.5,
+   4118.5,
+   "calm"
+  ],
+  [
+   4118.5,
+   4122,
+   "shocked"
+  ],
+  [
+   4122,
+   4129.6,
+   "rage"
+  ],
+  [
+   4129.6,
+   4134.8,
+   "shocked"
+  ],
+  [
+   4134.8,
+   4139.4,
+   "rage"
+  ]
+ ],
+ "boost": [
+  [
+   4127.0,
+   4139.3,
+   2.4
+  ]
+ ],
+ "words": [
+  {
+   "w": "FINISHING MOVE!",
+   "s": 4118.6,
+   "e": 4119.9,
+   "spk": "callout"
+  },
+  {
+   "w": "Dude,",
+   "s": 4127.2,
+   "e": 4128.0,
+   "spk": "me"
+  },
+  {
+   "w": "I'm-",
+   "s": 4128.22,
+   "e": 4128.42,
+   "spk": "me"
+  },
+  {
+   "w": "I'm",
+   "s": 4128.42,
+   "e": 4128.82,
+   "spk": "me"
+  },
+  {
+   "w": "dyin'",
+   "s": 4128.82,
+   "e": 4129.36,
+   "spk": "me"
+  },
+  {
+   "w": "Got",
+   "s": 4131.62,
+   "e": 4132.02,
+   "spk": "me"
+  },
+  {
+   "w": "one",
+   "s": 4132.02,
+   "e": 4132.22,
+   "spk": "me"
+  },
+  {
+   "w": "kill",
+   "s": 4132.22,
+   "e": 4132.4,
+   "spk": "me"
+  },
+  {
+   "w": "though.",
+   "s": 4132.4,
+   "e": 4132.96,
+   "spk": "me"
+  },
+  {
+   "w": "Oh,",
+   "s": 4133.38,
+   "e": 4133.78,
+   "spk": "me"
+  },
+  {
+   "w": "did",
+   "s": 4133.78,
+   "e": 4133.94,
+   "spk": "me"
+  },
+  {
+   "w": "it",
+   "s": 4133.94,
+   "e": 4134.04,
+   "spk": "me"
+  },
+  {
+   "w": "give",
+   "s": 4134.04,
+   "e": 4134.18,
+   "spk": "me"
+  },
+  {
+   "w": "me",
+   "s": 4134.18,
+   "e": 4134.32,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 4134.32,
+   "e": 4134.48,
+   "spk": "me"
+  },
+  {
+   "w": "kill?",
+   "s": 4134.48,
+   "e": 4134.76,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 4134.88,
+   "e": 4134.92,
+   "spk": "me"
+  },
+  {
+   "w": "just",
+   "s": 4134.92,
+   "e": 4135.12,
+   "spk": "me"
+  },
+  {
+   "w": "assassinated",
+   "s": 4135.12,
+   "e": 4135.86,
+   "spk": "me"
+  },
+  {
+   "w": "him.",
+   "s": 4135.86,
+   "e": 4136.36,
+   "spk": "me"
+  },
+  {
+   "w": "No",
+   "s": 4136.86,
+   "e": 4137.26,
+   "spk": "me"
+  },
+  {
+   "w": "way.",
+   "s": 4137.26,
+   "e": 4137.76,
+   "spk": "me"
+  },
+  {
+   "w": "It",
+   "s": 4137.76,
+   "e": 4137.96,
+   "spk": "me"
+  },
+  {
+   "w": "didn't",
+   "s": 4137.96,
+   "e": 4138.18,
+   "spk": "me"
+  },
+  {
+   "w": "give",
+   "s": 4138.18,
+   "e": 4138.34,
+   "spk": "me"
+  },
+  {
+   "w": "me",
+   "s": 4138.34,
+   "e": 4138.5,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 4138.5,
+   "e": 4138.88,
+   "spk": "me"
+  },
+  {
+   "w": "no!",
+   "s": 4138.88,
+   "e": 4139.12,
+   "spk": "me"
+  }
+ ],
+ "name": "2026-12-19_assassinated_him_no_kill",
+ "caption": "I just assassinated him and the game didn't give me the kill? Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}

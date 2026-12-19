@@ -282,9 +282,24 @@
      2842.0,
      2861.2,
      "hid_in_the_corner_and_won (plans/2026-12-18)"
+    ],
+    [
+     2307.9,
+     2324.6,
+     "might_as_well_play_a_real_game (plans/2026-12-19)"
+    ],
+    [
+     1001.0,
+     1011.1,
+     "killed_by_a_pistol_chihuahua (piece 1)"
+    ],
+    [
+     1024.45,
+     1037.7,
+     "killed_by_a_pistol_chihuahua (line)"
     ]
    ],
-   "note": "Nov 19-20 stream (60m); nightly run 2026-11-20. 88-450 is business/sales talk (non-gaming). Unused for later: 3331-3346 sniped by a guy on the tower, 'God, what a shot' over killcam (he dies; skipped as I-suck); 2176 single snipe down (DABUS22) 'I got one, sniped him'; 2768-2862 assassination rant + 'I played it like a little bitch and won, clip that' (crude); 1889 down ROSAPERCS + 1900-1917 impact warhead 'first time I've seen a warhead work'; banner downs at 158, 293, 537. 2026-11-24: checked 2303-2325 'robots are not any easier, might as well play a real game' then he gets downed at ~2317 ('no fucking way dude'); good irony candidate, not used yet."
+   "note": "Nov 19-20 stream (60m); nightly run 2026-11-20. 88-450 is business/sales talk (non-gaming). Unused for later: 3331-3346 sniped by a guy on the tower, 'God, what a shot' over killcam (he dies; skipped as I-suck); 2176 single snipe down (DABUS22) 'I got one, sniped him'; 2768-2862 assassination rant + 'I played it like a little bitch and won, clip that' (crude); 1889 down ROSAPERCS + 1900-1917 impact warhead 'first time I've seen a warhead work'; banner downs at 158, 293, 537. 2026-11-24: checked 2303-2325 'robots are not any easier, might as well play a real game' then he gets downed at ~2317 ('no fucking way dude'); good irony candidate, not used yet. 2026-12-19: clipped 2307.9-2324.6 (bots rant, downs MrFlyManThing 2317.8, downed himself ~2319.5). 2026-12-19: clipped death 1001-1011 + chihuahua line 1024.45-1037.7. 2160-2185 \"I got one, sniper\" is mostly talk about a story game (skipped)."
   },
   "2935719309": {
    "transcribed": true,
@@ -590,9 +605,14 @@
      2811.0,
      2837.5,
      "hit_him_with_one_bullet"
+    ],
+    [
+     11076.5,
+     11117.0,
+     "final_circle_thats_called_knowledge (plans/2026-12-19)"
     ]
    ],
-   "note": "Nov 24-25 night stream (3h52m) Warzone Resurgence with randoms Drewjackson70 / unknown96db / packers6912 (later Panda, Richard). Nightly run 2026-11-25. TIMING: Twitch muted fragments 6486-6666 (18 x 10s); the Audio_Only fetch decoded them to nothing, so transcripts/2939971395.json was shifted +180s for every line at/after wav 6486 (cross-correlated video vs wav: offset exactly 180s). The VAD base.en timestamps also drift late in the stream (water-tower line was ~180s later still at ~12620) \u2014 always confirm with a medium.en window. 20-kill VICTORY game ends ~1603 (his personal best). Banner downs: 1011, 1047, 1066, 1080, 1115, 1239, 1304, 1310, 1383.4 GETEMJEL (clipped), 1406, 1439, 1449, 1480, 1487, 1543, 1558, 2075, 2092, 2198, 2304, 2507, 3450, 4114, 4471, 4538, 5184, 5930, 5952, 5964, 5984, 6012, 6909, 6942, 7061, 7221, 7590, 7725, 7883, 7908, 7971/7974 (double), 8203, 8260, 8523, 8594, 8835, 9114, 9138, 9180, 9782, 9816, 10574, 10826, 10852, 11062, 11085, 11461, 11848, 11948, 12013, 12054, 12191, 12207 ('DOUBLED'?), 12588, 12641.5+12647.1 (double, clipped), 12899, 12929, 13454, 13556. headshot_scan not finished on this VOD (too slow on this box) \u2014 scan these for the headshot pool next run. Unused talk (wav times, add 180 after 6486 and check): 199 'getting groceries for your grandma?' roast; 1141-1165 grenade through the window 'he says I'm clear'; 2514-2554 'how do you go from 20 kills to 5, where's my consistency'; 3183 'didn't get a single kill that game'; 7364-7380 'did you see the little juke I did'; 9765-9990 talk about the AI clipper/TikTok (non-gaming); 10917 'clip it, the last two minutes'. 2026-11-26: checked 1120-1172 grenade-through-window (he dies, teammate story; skipped); 11040-11105 VICTORY + 'clip it the last two minutes' (he's downed at ~11067 and a teammate seems to finish the win; who got the last kills unclear, skipped for now); 5980-5987 'Hey Ninja Turtle, what's up? Where's April?' roast after a down ~5984 (medium.en confirms the line; couldn't confirm the turtle skin on a frame, good candidate if checked closer). 2026-11-27: medium.en confirmed 12196-12211 'You like that? Do you like that, Splinter?... you kinda missed, dumbass... forgot I had a grenade instead of a throwing knife' (sniper fight, then he dies and squad is wiped; unused, messy). 10588 'why make it so weak, why can't I just drop somebody' rant unchecked. headshot_scan partial (2075-9816): Mosin downs at 4471, 5930 (popup ~LONGSHOT/one-shot?), 5952, 7908, 8203, 8523 - none confirmed by mag test, none have a sound bite; rest of the stream is mostly the WZ.55 Striga (AR). 2026-11-28: 12994-13001 'you like that green laser' is while SPECTATING (not his fight, skipped); 8260-8280 'finish them both' team callouts (skipped); 7175-7205 nothing usable. 2026-11-29: checked 7185-7235 bounty/'that's embarrassing' (he's hunted, downs one, dies; too confusing for a stranger, skipped); 7860-7990 roof callouts then revive (skipped); 12890-12965 no talk; 11995-12025 downed/pick me up; 7590-7630 team callouts; 8885-8960 'started shooting you instead' while dying (messy); 985-1022 'Sit down' at 1011 down (weak visuals, unused). Medium.en: 5926.5 shot/5927 down BOBSUXD 'That's right you sit down'; 4348-4357 'take your time but also hurry'; 2829-2836 'hit him with at least one bullet'. Downs: 1304.5 RYOMEN SUKUNA, 1311.0 BIGGUNOPS74 (exact)."
+   "note": "Nov 24-25 night stream (3h52m) Warzone Resurgence with randoms Drewjackson70 / unknown96db / packers6912 (later Panda, Richard). Nightly run 2026-11-25. TIMING: Twitch muted fragments 6486-6666 (18 x 10s); the Audio_Only fetch decoded them to nothing, so transcripts/2939971395.json was shifted +180s for every line at/after wav 6486 (cross-correlated video vs wav: offset exactly 180s). The VAD base.en timestamps also drift late in the stream (water-tower line was ~180s later still at ~12620) \u2014 always confirm with a medium.en window. 20-kill VICTORY game ends ~1603 (his personal best). Banner downs: 1011, 1047, 1066, 1080, 1115, 1239, 1304, 1310, 1383.4 GETEMJEL (clipped), 1406, 1439, 1449, 1480, 1487, 1543, 1558, 2075, 2092, 2198, 2304, 2507, 3450, 4114, 4471, 4538, 5184, 5930, 5952, 5964, 5984, 6012, 6909, 6942, 7061, 7221, 7590, 7725, 7883, 7908, 7971/7974 (double), 8203, 8260, 8523, 8594, 8835, 9114, 9138, 9180, 9782, 9816, 10574, 10826, 10852, 11062, 11085, 11461, 11848, 11948, 12013, 12054, 12191, 12207 ('DOUBLED'?), 12588, 12641.5+12647.1 (double, clipped), 12899, 12929, 13454, 13556. headshot_scan not finished on this VOD (too slow on this box) \u2014 scan these for the headshot pool next run. Unused talk (wav times, add 180 after 6486 and check): 199 'getting groceries for your grandma?' roast; 1141-1165 grenade through the window 'he says I'm clear'; 2514-2554 'how do you go from 20 kills to 5, where's my consistency'; 3183 'didn't get a single kill that game'; 7364-7380 'did you see the little juke I did'; 9765-9990 talk about the AI clipper/TikTok (non-gaming); 10917 'clip it, the last two minutes'. 2026-11-26: checked 1120-1172 grenade-through-window (he dies, teammate story; skipped); 11040-11105 VICTORY + 'clip it the last two minutes' (he's downed at ~11067 and a teammate seems to finish the win; who got the last kills unclear, skipped for now); 5980-5987 'Hey Ninja Turtle, what's up? Where's April?' roast after a down ~5984 (medium.en confirms the line; couldn't confirm the turtle skin on a frame, good candidate if checked closer). 2026-11-27: medium.en confirmed 12196-12211 'You like that? Do you like that, Splinter?... you kinda missed, dumbass... forgot I had a grenade instead of a throwing knife' (sniper fight, then he dies and squad is wiped; unused, messy). 10588 'why make it so weak, why can't I just drop somebody' rant unchecked. headshot_scan partial (2075-9816): Mosin downs at 4471, 5930 (popup ~LONGSHOT/one-shot?), 5952, 7908, 8203, 8523 - none confirmed by mag test, none have a sound bite; rest of the stream is mostly the WZ.55 Striga (AR). 2026-11-28: 12994-13001 'you like that green laser' is while SPECTATING (not his fight, skipped); 8260-8280 'finish them both' team callouts (skipped); 7175-7205 nothing usable. 2026-11-29: checked 7185-7235 bounty/'that's embarrassing' (he's hunted, downs one, dies; too confusing for a stranger, skipped); 7860-7990 roof callouts then revive (skipped); 12890-12965 no talk; 11995-12025 downed/pick me up; 7590-7630 team callouts; 8885-8960 'started shooting you instead' while dying (messy); 985-1022 'Sit down' at 1011 down (weak visuals, unused). Medium.en: 5926.5 shot/5927 down BOBSUXD 'That's right you sit down'; 4348-4357 'take your time but also hurry'; 2829-2836 'hit him with at least one bullet'. Downs: 1304.5 RYOMEN SUKUNA, 1311.0 BIGGUNOPS74 (exact). 2026-12-19: clipped final-circle win 11076.5-11117 (door squad wipe ~11078.5, sniper down ~11085.5, VICTORY ~11094.5, \"that's called knowledge\" 11113-11116.7). 11990-12010 \"that was good shootin' over there\" is while downed (weak, skipped)."
   },
   "2944595531": {
    "transcribed": true,
@@ -1013,9 +1033,14 @@
      2407.8,
      2411.8,
      "sniper_friday_one_shot_montage"
+    ],
+    [
+     4114.5,
+     4139.4,
+     "assassinated_him_no_kill (plans/2026-12-19)"
     ]
    ],
-   "note": "Dec 14 stream. Game 2 (Rebirth Island Resurgence Quads, 4TH PLACE, 19 kills, 6.67 K/D, 8605 damage): drop ~1900, end screen ~2527-2532, 'I had 19 kills that game' ~2530. Colton asked (Dec 14) for the whole game as a YouTube video with dead stretches fast-forwarded: built in gamehype/dec14_rebirth_19kill/ (G = VOD 1893-2545). 1815-1892 lobby talk about PowerPoint/a person: never use. ~2683 after the game: not for posting. Dec 15: Colton asked for short clips from the kill-reel game too; 4 vertical clips planned in plans/2026-12-15 (the full-game entry above no longer blocks clips, but these windows are now used). FULL GAME kill reel built (VOD 1893-2545, v5 delivered Dec 15); the full window is NOT blocked for clips. Dec 18 daily task (all 6 games checked by end screen): G1 Zodiac Resurgence 4TH 6 kills 7 deaths (VOD 20-820; kills spread out, no multi-kill; 'I got somebody down with my airstrike' 209), G2 Zodiac 4TH 2 kills (~1000-1720), G3 = the 19-kill Rebirth game (kill reel done), G4 Zodiac 10TH 2 kills (~2600-3020; snowball lines 2747, 3017), G5 Rebirth 7TH 2 kills (~3100-3760; 'Take that snowball' ~3340), G6 Zodiac 10TH 0 kills. No hype edit built: nothing strong outside game 3.",
+   "note": "Dec 14 stream. Game 2 (Rebirth Island Resurgence Quads, 4TH PLACE, 19 kills, 6.67 K/D, 8605 damage): drop ~1900, end screen ~2527-2532, 'I had 19 kills that game' ~2530. Colton asked (Dec 14) for the whole game as a YouTube video with dead stretches fast-forwarded: built in gamehype/dec14_rebirth_19kill/ (G = VOD 1893-2545). 1815-1892 lobby talk about PowerPoint/a person: never use. ~2683 after the game: not for posting. Dec 15: Colton asked for short clips from the kill-reel game too; 4 vertical clips planned in plans/2026-12-15 (the full-game entry above no longer blocks clips, but these windows are now used). FULL GAME kill reel built (VOD 1893-2545, v5 delivered Dec 15); the full window is NOT blocked for clips. Dec 18 daily task (all 6 games checked by end screen): G1 Zodiac Resurgence 4TH 6 kills 7 deaths (VOD 20-820; kills spread out, no multi-kill; 'I got somebody down with my airstrike' 209), G2 Zodiac 4TH 2 kills (~1000-1720), G3 = the 19-kill Rebirth game (kill reel done), G4 Zodiac 10TH 2 kills (~2600-3020; snowball lines 2747, 3017), G5 Rebirth 7TH 2 kills (~3100-3760; 'Take that snowball' ~3340), G6 Zodiac 10TH 0 kills. No hype edit built: nothing strong outside game 3. 2026-12-19: clipped finishing move ~4118.5-4121.5 + \"did it give me that kill? I just assassinated him\" 4133-4139.",
    "transcribed": true
   },
   "2958577219": {
@@ -1818,7 +1843,8 @@
    ],
    "weapon": "SMG + throwing knife",
    "his_line": null,
-   "used_in": null
+   "used_in": null,
+   "note": "2026-12-19: rooftop fight, 2 downs ~1624.8/1627.3 + DOUBLE KILL banner ~1632, fast and clean but no voice in 1616-1635 (his 'easy shots' lines start 1652, already clipped). Double-kill montage material."
   },
   {
    "vod": "2938405331",
@@ -2237,7 +2263,7 @@
    "weapon": "sniper + snowball",
    "his_line": null,
    "used_in": null,
-   "note": "read from the feed, slow"
+   "note": "2026-12-19: rechecked by eye, 4 downs over 28 s with long walks between, no voice (medium.en found no speech in 4551-4594). Too slow for a triple clip under the SPEED RULE; montage/kill reel material only."
   },
   {
    "vod": "2939971395",
@@ -2483,6 +2509,18 @@
    "his_line": null,
    "used_in": "2026-12-18_double_kill_montage (vertical + 16:9)",
    "note": "verified by eye Dec 18 (HUD/DOWNED banner/kill card sheets, 1 s steps)"
+  },
+  {
+   "vod": "2939971395",
+   "game": "Warzone Resurgence final circle, VICTORY 7 kills",
+   "t_first": 11078.4,
+   "t_last": 11085.5,
+   "n": 2,
+   "kind": "door kill + Squad Wiped, then sniper ENEMY DOWNED (count not fully verified)",
+   "victims": [],
+   "weapon": "AR + sniper",
+   "his_line": "Let's go boys... that's called knowledge (VOD 11095-11116.7)",
+   "used_in": "2026-12-19_final_circle_thats_called_knowledge"
   }
  ],
  "oneshots": [
@@ -2797,6 +2835,19 @@
    "his_line": null,
    "used_in": "2026-12-17_triple_threat_thursday_montage",
    "note": "mag count dropped once (checked by eye)"
+  },
+  {
+   "vod": "2934307253",
+   "game": "Warzone Resurgence",
+   "t_shot": 2317.5,
+   "t_down": 2317.8,
+   "victim": "MRFLYMANTHING",
+   "weapon": "scoped rifle (not checked for one shot)",
+   "down_or_kill": "down",
+   "headshot": null,
+   "his_line": "Let's go (2319.0)",
+   "used_in": "2026-12-19_might_as_well_play_a_real_game",
+   "note": "one-shot not confirmed by mag count; logged as used"
   }
  ],
  "scan_pool": {

@@ -1,0 +1,243 @@
+{
+ "vod": "2939971395",
+ "pieces": [
+  [
+   11076.5,
+   11117.0
+  ]
+ ],
+ "title": "Final circle.\n\"That's called KNOWLEDGE\"",
+ "setup": "final circle, hangar...",
+ "setup_until": 1.8,
+ "meaning": "Old stream (Nov 24-25, Warzone Resurgence, VICTORY 7 kills). Final circle in the tank hangar: an enemy opens the door and he drops him at point blank (feed: his line + Squad Wiped ~11078.5, BLOODTHIRSTY medal), sniper ENEMY DOWNED ~11085.5 across the hangar, more shots, VICTORY ~11094.5. Over the win: 'Let's go boys, good job, way to clip it with the last two minutes' then 'Oh damn dude, that's called knowledge, that's called knowledge dude.' Checked on frames + feed crops (window e_2939971395_10990_clip_it).",
+ "type": "gameplay",
+ "moods": [
+  [
+   11076.5,
+   11078.3,
+   "calm"
+  ],
+  [
+   11078.3,
+   11081,
+   "shocked"
+  ],
+  [
+   11081,
+   11094.5,
+   "calm"
+  ],
+  [
+   11094.5,
+   11108.5,
+   "laugh"
+  ],
+  [
+   11108.5,
+   11117,
+   "shocked"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 11078.6,
+   "t1": 11080.6,
+   "box": "feed"
+  },
+  {
+   "t0": 11085.5,
+   "t1": 11087.3,
+   "box": "banner"
+  }
+ ],
+ "boost": [
+  [
+   11094.9,
+   11103.3,
+   2.4
+  ],
+  [
+   11108.7,
+   11116.9,
+   2.4
+  ]
+ ],
+ "words": [
+  {
+   "w": "SQUAD WIPED!",
+   "s": 11078.4,
+   "e": 11079.6,
+   "spk": "callout"
+  },
+  {
+   "w": "DOWN!",
+   "s": 11085.3,
+   "e": 11086.2,
+   "spk": "callout"
+  },
+  {
+   "w": "Let's",
+   "s": 11094.96,
+   "e": 11095.78,
+   "spk": "me"
+  },
+  {
+   "w": "go,",
+   "s": 11095.78,
+   "e": 11096.06,
+   "spk": "me"
+  },
+  {
+   "w": "boys!",
+   "s": 11096.06,
+   "e": 11096.6,
+   "spk": "me"
+  },
+  {
+   "w": "Good",
+   "s": 11096.6,
+   "e": 11098.42,
+   "spk": "me"
+  },
+  {
+   "w": "job",
+   "s": 11098.42,
+   "e": 11098.66,
+   "spk": "me"
+  },
+  {
+   "w": "way",
+   "s": 11098.66,
+   "e": 11098.84,
+   "spk": "me"
+  },
+  {
+   "w": "to",
+   "s": 11098.84,
+   "e": 11099.06,
+   "spk": "me"
+  },
+  {
+   "w": "way",
+   "s": 11099.06,
+   "e": 11099.56,
+   "spk": "me"
+  },
+  {
+   "w": "to",
+   "s": 11099.56,
+   "e": 11100.44,
+   "spk": "me"
+  },
+  {
+   "w": "clip",
+   "s": 11100.44,
+   "e": 11101.4,
+   "spk": "me"
+  },
+  {
+   "w": "it",
+   "s": 11101.4,
+   "e": 11101.86,
+   "spk": "me"
+  },
+  {
+   "w": "with",
+   "s": 11101.86,
+   "e": 11102.32,
+   "spk": "me"
+  },
+  {
+   "w": "the",
+   "s": 11102.32,
+   "e": 11102.42,
+   "spk": "me"
+  },
+  {
+   "w": "last",
+   "s": 11102.42,
+   "e": 11102.6,
+   "spk": "me"
+  },
+  {
+   "w": "two",
+   "s": 11102.6,
+   "e": 11102.78,
+   "spk": "me"
+  },
+  {
+   "w": "minutes.",
+   "s": 11102.78,
+   "e": 11103.14,
+   "spk": "me"
+  },
+  {
+   "w": "Oh,",
+   "s": 11108.86,
+   "e": 11110.22,
+   "spk": "me"
+  },
+  {
+   "w": "oh",
+   "s": 11110.22,
+   "e": 11111.58,
+   "spk": "me"
+  },
+  {
+   "w": "damn",
+   "s": 11111.58,
+   "e": 11112.88,
+   "spk": "me"
+  },
+  {
+   "w": "dude",
+   "s": 11112.88,
+   "e": 11113.16,
+   "spk": "me"
+  },
+  {
+   "w": "that's",
+   "s": 11113.16,
+   "e": 11113.44,
+   "spk": "me"
+  },
+  {
+   "w": "called",
+   "s": 11113.44,
+   "e": 11113.66,
+   "spk": "me"
+  },
+  {
+   "w": "knowledge,",
+   "s": 11113.66,
+   "e": 11114.34,
+   "spk": "me"
+  },
+  {
+   "w": "that's",
+   "s": 11114.34,
+   "e": 11115.02,
+   "spk": "me"
+  },
+  {
+   "w": "called",
+   "s": 11115.02,
+   "e": 11115.26,
+   "spk": "me"
+  },
+  {
+   "w": "knowledge",
+   "s": 11115.26,
+   "e": 11116.04,
+   "spk": "me"
+  },
+  {
+   "w": "dude.",
+   "s": 11116.04,
+   "e": 11116.7,
+   "spk": "me"
+  }
+ ],
+ "name": "2026-12-19_final_circle_thats_called_knowledge",
+ "caption": "Final circle, door opens, squad wiped, then the win. That's called knowledge. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}
