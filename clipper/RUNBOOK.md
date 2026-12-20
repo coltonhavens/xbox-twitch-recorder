@@ -780,3 +780,18 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
 - Fastest way to find clips in an already-transcribed stream: grep the transcript for short reaction lines, fetch a 30-60 s window, run medium.en (vad on) + voicetag.py on it, then a 2 fps full-frame sheet + a 4 fps feed-crop sheet (crop 470x200 at 0,330 for MW4) to read his gold lines. voicetag.py also works on Warzone HUDs.
 - goldcnt.py over-counts badly on a whole MW4 game (138 events for 31 kills): only use it to point at stretches, then read the feed by eye.
 - Still unscanned for multi-kills: VOD 2958328566 game 3 (snow map Domination, 32 kills, ~1420-2100; 1435-1460 is private talk).
+
+## DAILY GAMING EDIT Dec 20 (VOD 2958328566 again: the 2 owed kill reels + a new hype edit from game 3; still no stream newer than Dec 16)
+- Built: hype edit "one bullet, two kills" (G3 snow-map Domination: quick scope, 4 kills in 9.4 s inside a 7-kill life, knife trade, BLOODTHIRSTY,
+  collateral finish = his last kills of the game; DEFEAT 170-200 card) + Full Game Kill Reels G1 (31 kills) and G3 (32 kills). Work folder gamehype/dec20_snow_collat/.
+- MW4 MULTIPLAYER KILL COUNT, FASTEST WAY YET: the victim card under the crosshair prints a red "1ST KILL / 2ND KILL .." label at x~610-670 y~672-690 (720p).
+  card.py = red-label onsets at 10 fps (on xp.py's crop stack), csheet.py = one cell per onset (feed + XP + card). Read the labels: each new label = one kill,
+  and the 1ST/2ND/3RD order shows deaths in between and any missed kill. G1: 31 of 31. Death cards (killer's card, "#1234567", no label) also trigger: skip them.
+- A trade kill (he kills while dying) shows NO card: the death card covers it. G3 was 31 cards vs 32 on the scoreboard; orphan.py (XP pop-ups with no card
+  near) found it: knife kill on FastEddie at G 319.0 (VOD 1739.0), both feed lines on screen. Count it, call it KNIFED!.
+- The scoreboard KILLS column is the number to match (G3: 32 kills, 32 elims, 20 deaths). Elims can equal kills.
+- tesseract OCR on the label was useless (too small/blurred): read the sheets by eye.
+- Collateral freeze: find the muzzle flash at 30 fps (here 640.067) and put the ring on the enemy in the 1920x1080 frame (not the scope center).
+- G3 has private talk at VOD 1435-1460 and 1600-1610 (and he says "damn" 5 times): kept out / bleeped. Game 1 has no lobby drop (stream starts mid-game):
+  the "drop" piece is just the first 8 s of the stream.
+- GHL calendar (read tool) showed no YouTube/TikTok/IG posts scheduled after Dec 20 21:00 UTC at run time, so the reels were planned Dec 21 and Dec 22.
