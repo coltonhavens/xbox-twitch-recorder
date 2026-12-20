@@ -1,0 +1,122 @@
+{
+ "vod": "2958328566",
+ "pieces": [
+  [
+   78.1,
+   90.25
+  ]
+ ],
+ "title": "\"We're looking for a clip\"\n...then ONE SHOT",
+ "meaning": "MW4 Domination on the bus map (Dec 13/14 stream, game 1): he says 'We're looking for a clip, we're looking for a clip' (voice tag lit 78.3-82.7), misses his first sniper shot (~83.5, mag 6->5), then one-shots JG Mellow with the second (~86.3, feed line ~86.75, ONE SHOT ONE KILL 100 XP) and says 'There's one!' (lit 87.7-89). Ends at 90.25, just before he is killed (~90.5).",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "Looking",
+   "s": 78.29,
+   "e": 79.23,
+   "spk": "me"
+  },
+  {
+   "w": "for",
+   "s": 79.23,
+   "e": 79.55,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 79.55,
+   "e": 79.77,
+   "spk": "me"
+  },
+  {
+   "w": "clip",
+   "s": 79.77,
+   "e": 80.01,
+   "spk": "me"
+  },
+  {
+   "w": "we're",
+   "s": 80.01,
+   "e": 80.25,
+   "spk": "me"
+  },
+  {
+   "w": "looking",
+   "s": 80.25,
+   "e": 80.47,
+   "spk": "me"
+  },
+  {
+   "w": "for",
+   "s": 80.47,
+   "e": 80.79,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 80.79,
+   "e": 81.07,
+   "spk": "me"
+  },
+  {
+   "w": "clip",
+   "s": 81.07,
+   "e": 81.29,
+   "spk": "me"
+  },
+  {
+   "w": "ONE SHOT!",
+   "s": 86.3,
+   "e": 87.2,
+   "spk": "callout"
+  },
+  {
+   "w": "There's",
+   "s": 87.75,
+   "e": 88.1,
+   "spk": "me"
+  },
+  {
+   "w": "one!",
+   "s": 88.15,
+   "e": 88.6,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   78.1,
+   83.4,
+   "calm"
+  ],
+  [
+   83.4,
+   86.3,
+   "shocked"
+  ],
+  [
+   86.3,
+   90.25,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 86.9,
+   "t1": 88.9,
+   "box": "feed"
+  }
+ ],
+ "boost": [
+  [
+   78.1,
+   82.8
+  ],
+  [
+   87.6,
+   89.0
+  ]
+ ],
+ "name": "2026-12-20_looking_for_a_clip_one_shot",
+ "caption": "Said we were looking for a clip. Second shot found it. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codclips #gaming"
+}

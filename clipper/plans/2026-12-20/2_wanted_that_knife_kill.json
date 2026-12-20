@@ -1,0 +1,187 @@
+{
+ "vod": "2958577219",
+ "pieces": [
+  [
+   2622.3,
+   2638.4
+  ]
+ ],
+ "title": "Should've shot him.\nI wanted the KNIFE KILL",
+ "setup": "knife out, chasing him...",
+ "setup_until": 2.2,
+ "meaning": "MW4 Domination on the snowy rooftop map (Dec 14 stream, later game, not in the Kill Block hype edit): he chases an enemy across the roof with only his knife out, the guy turns around at ~2628.5 and shoots him dead (~2629), and over the death/respawn he roasts himself: 'Damn it. I should have shot him instead of chasing him. I know, but I wanted it. I wanted that knife kill.' (voice tag lit 2630-2638.7). The death is the story.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "Damn",
+   "s": 2627.38,
+   "e": 2627.98,
+   "spk": "me"
+  },
+  {
+   "w": "it.",
+   "s": 2627.98,
+   "e": 2628.58,
+   "spk": "me"
+  },
+  {
+   "w": "Ah,",
+   "s": 2630.11,
+   "e": 2630.71,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2630.71,
+   "e": 2631.31,
+   "spk": "me"
+  },
+  {
+   "w": "should",
+   "s": 2631.31,
+   "e": 2631.49,
+   "spk": "me"
+  },
+  {
+   "w": "have",
+   "s": 2631.49,
+   "e": 2631.67,
+   "spk": "me"
+  },
+  {
+   "w": "shot",
+   "s": 2631.67,
+   "e": 2631.85,
+   "spk": "me"
+  },
+  {
+   "w": "him",
+   "s": 2631.85,
+   "e": 2632.09,
+   "spk": "me"
+  },
+  {
+   "w": "instead",
+   "s": 2632.09,
+   "e": 2632.41,
+   "spk": "me"
+  },
+  {
+   "w": "of",
+   "s": 2632.41,
+   "e": 2632.65,
+   "spk": "me"
+  },
+  {
+   "w": "chasing",
+   "s": 2632.65,
+   "e": 2632.95,
+   "spk": "me"
+  },
+  {
+   "w": "him.",
+   "s": 2632.95,
+   "e": 2633.25,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2634.11,
+   "e": 2634.71,
+   "spk": "me"
+  },
+  {
+   "w": "know",
+   "s": 2634.71,
+   "e": 2635.09,
+   "spk": "me"
+  },
+  {
+   "w": "but",
+   "s": 2635.09,
+   "e": 2635.31,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2635.31,
+   "e": 2635.53,
+   "spk": "me"
+  },
+  {
+   "w": "wanted",
+   "s": 2635.53,
+   "e": 2635.77,
+   "spk": "me"
+  },
+  {
+   "w": "it.",
+   "s": 2635.77,
+   "e": 2636.07,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2636.07,
+   "e": 2636.29,
+   "spk": "me"
+  },
+  {
+   "w": "wanted",
+   "s": 2636.29,
+   "e": 2636.53,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 2636.53,
+   "e": 2636.81,
+   "spk": "me"
+  },
+  {
+   "w": "knife",
+   "s": 2636.81,
+   "e": 2637.23,
+   "spk": "me"
+  },
+  {
+   "w": "kill",
+   "s": 2637.23,
+   "e": 2637.53,
+   "spk": "me"
+  }
+ ],
+ "fix": {
+  "Know": "know"
+ },
+ "moods": [
+  [
+   2622.3,
+   2628.5,
+   "calm"
+  ],
+  [
+   2628.5,
+   2630.0,
+   "shocked"
+  ],
+  [
+   2630.0,
+   2634.0,
+   "rage"
+  ],
+  [
+   2634.0,
+   2638.4,
+   "laugh"
+  ]
+ ],
+ "boost": [
+  [
+   2627.2,
+   2638.4
+  ]
+ ],
+ "name": "2026-12-20_wanted_that_knife_kill",
+ "caption": "I had a sniper on my back and still chased him with a knife. I wanted that knife kill. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codclips #gaming"
+}

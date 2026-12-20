@@ -1,0 +1,130 @@
+{
+ "vod": "2958328566",
+ "pieces": [
+  [
+   334.9,
+   344.45
+  ]
+ ],
+ "title": "FOUR KILLS\nin 7 seconds",
+ "setup": "just respawned...",
+ "setup_until": 1.2,
+ "meaning": "MW4 Domination on the bus map (Dec 13/14 stream, game 1): right after a respawn he kills Blackhammerrrrr (feed ~336.5), JG Mellow (~337.5), TheFlameQC (~341.9, DOUBLE KILL medal) and TheyAllHateMe (~343.5), all four gold MrHype4202325 lines read by eye, and says 'That's a sick clip right... keep it going' during it (voice tag lit 339.7-347). Clip ends at 344.45, just before he is killed by Blackhammerrrrr at ~344.5.",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "ONE!",
+   "s": 336.15,
+   "e": 336.95,
+   "spk": "callout"
+  },
+  {
+   "w": "TWO!",
+   "s": 337.15,
+   "e": 337.95,
+   "spk": "callout"
+  },
+  {
+   "w": "that's",
+   "s": 339.11,
+   "e": 340.53,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 340.53,
+   "e": 340.57,
+   "spk": "me"
+  },
+  {
+   "w": "sick",
+   "s": 340.57,
+   "e": 341.35,
+   "spk": "me"
+  },
+  {
+   "w": "clip",
+   "s": 341.35,
+   "e": 341.85,
+   "spk": "me"
+  },
+  {
+   "w": "THREE!",
+   "s": 341.55,
+   "e": 342.35,
+   "spk": "callout"
+  },
+  {
+   "w": "right...",
+   "s": 341.85,
+   "e": 342.07,
+   "spk": "me"
+  },
+  {
+   "w": "keep",
+   "s": 342.07,
+   "e": 343.37,
+   "spk": "me"
+  },
+  {
+   "w": "QUAD!",
+   "s": 343.35,
+   "e": 344.15,
+   "spk": "callout"
+  },
+  {
+   "w": "it",
+   "s": 344.2,
+   "e": 344.36,
+   "spk": "me"
+  },
+  {
+   "w": "going",
+   "s": 344.36,
+   "e": 344.68,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   334.9,
+   336.1,
+   "calm"
+  ],
+  [
+   336.1,
+   339.0,
+   "shocked"
+  ],
+  [
+   339.0,
+   341.4,
+   "laugh"
+  ],
+  [
+   341.4,
+   344.45,
+   "shocked"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 337.6,
+   "t1": 339.4,
+   "box": "feed"
+  },
+  {
+   "t0": 342.0,
+   "t1": 344.4,
+   "box": "feed"
+  }
+ ],
+ "boost": [
+  [
+   339.0,
+   344.45
+  ]
+ ],
+ "name": "2026-12-20_four_kills_in_seven_seconds",
+ "caption": "Four kills in seven seconds and I called it a sick clip while it was happening. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codclips #gaming"
+}

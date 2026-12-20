@@ -773,3 +773,10 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
   Gold-line counting (feed crop 110x200 at 15,330, 10 fps) over-counts when a line flickers (one 584.0 event counted 4x): look at before/after feed crops.
 - Gunship shells land ~1 s after the trigger; put callouts/drop on the impact (feed line), not the trigger.
 - Line timings from small.en drift by up to 40 s inside long VAD segments: re-run medium.en on 10-20 s windows for every bite.
+
+## NIGHTLY NOTES Dec 20
+- No stream newer than Dec 16 again: clips came from unused moments in the Dec 13-14 VODs still on Twitch (preview locally, no fetch job needed).
+- The scan pool has no unused verified triple left (all checked Dec 17-18, the good ones are in the Dec 18 montage). Don't re-check it; scan the next new stream instead.
+- Fastest way to find clips in an already-transcribed stream: grep the transcript for short reaction lines, fetch a 30-60 s window, run medium.en (vad on) + voicetag.py on it, then a 2 fps full-frame sheet + a 4 fps feed-crop sheet (crop 470x200 at 0,330 for MW4) to read his gold lines. voicetag.py also works on Warzone HUDs.
+- goldcnt.py over-counts badly on a whole MW4 game (138 events for 31 kills): only use it to point at stretches, then read the feed by eye.
+- Still unscanned for multi-kills: VOD 2958328566 game 3 (snow map Domination, 32 kills, ~1420-2100; 1435-1460 is private talk).

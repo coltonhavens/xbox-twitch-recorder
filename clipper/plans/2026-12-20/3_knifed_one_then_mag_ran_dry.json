@@ -1,0 +1,105 @@
+{
+ "vod": "2957978413",
+ "pieces": [
+  [
+   1153.8,
+   1166.5
+  ]
+ ],
+ "title": "Knifed one...\nthen my mag ran DRY",
+ "meaning": "Warzone Resurgence (Dec 13 stream): inside a warehouse he downs MURDA... with the rifle (~1155.6, ENEMY DOWNED, 240 XP), finishes him with a throwing knife (THROWING KNIFE ELIMINATION ~1156.9), then a second enemy walks in, his mag count runs 13 -> 0 (~1159.5) and he gets downed and killed. Over the death: 'Oh, I'm out of bullets. Damn.' (voice tag lit 1161.3-1166.7).",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "DOWN!",
+   "s": 1155.3,
+   "e": 1156.1,
+   "spk": "callout"
+  },
+  {
+   "w": "KNIFED!",
+   "s": 1156.7,
+   "e": 1157.6,
+   "spk": "callout"
+  },
+  {
+   "w": "EMPTY!",
+   "s": 1159.4,
+   "e": 1160.2,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh,",
+   "s": 1162.96,
+   "e": 1163.32,
+   "spk": "me"
+  },
+  {
+   "w": "I'm",
+   "s": 1163.32,
+   "e": 1163.62,
+   "spk": "me"
+  },
+  {
+   "w": "out",
+   "s": 1163.62,
+   "e": 1163.76,
+   "spk": "me"
+  },
+  {
+   "w": "of",
+   "s": 1163.76,
+   "e": 1163.92,
+   "spk": "me"
+  },
+  {
+   "w": "bullets.",
+   "s": 1163.92,
+   "e": 1164.42,
+   "spk": "me"
+  },
+  {
+   "w": "Damn.",
+   "s": 1165.7,
+   "e": 1166.14,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   1153.8,
+   1155.3,
+   "calm"
+  ],
+  [
+   1155.3,
+   1158.0,
+   "laugh"
+  ],
+  [
+   1158.0,
+   1161.0,
+   "shocked"
+  ],
+  [
+   1161.0,
+   1166.5,
+   "sad"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 1156.0,
+   "t1": 1158.0,
+   "box": "banner"
+  }
+ ],
+ "boost": [
+  [
+   1161.5,
+   1166.5
+  ]
+ ],
+ "name": "2026-12-20_knifed_one_then_mag_ran_dry",
+ "caption": "Downed him, finished him with a throwing knife, then ran out of bullets on the next guy. Play with me: mrhype420.com #callofduty #warzone #mrhype420 #codclips #gaming"
+}
