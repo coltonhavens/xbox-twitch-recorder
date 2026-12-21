@@ -1,0 +1,124 @@
+{
+ "type": "montage",
+ "style": "multi_kill_monday",
+ "music": false,
+ "title": "MULTI-KILL MONDAY\nTRIPLE KILL MONTAGE",
+ "name": "2026-12-21_multi_kill_monday_montage",
+ "caption": "Multi-Kill Monday: three triples, nine kills. New Multi-Kill Monday every week. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codmontage #gaming",
+ "meaning": "Three MW4 triples read by eye in the kill feed. 2958701826 (canyon map Domination) XP 352.27 Anonymous10_12, 354.17 Mina, 356.43 third, dies ~356.75. 2958328566 Shipment 70-kill game: 988.73 LOL_N-S-F-W, 990.17 Gooseyboy, 993.27 SIR_WOODLEG_111; and 1105.27 nobesmob, 1107.8 Howler1 (quick scope), 1109.7 nobesmob. Lines (voice tag lit): 'one more, one more' 1810.3-1811.5.",
+ "kills": [
+  {
+   "vod": "2958701826",
+   "hit": 352.14,
+   "label": "ONE!",
+   "refined": true,
+   "pre": 1.4
+  },
+  {
+   "vod": "2958701826",
+   "hit": 354.04,
+   "label": "TWO!",
+   "refined": true
+  },
+  {
+   "vod": "2958701826",
+   "hit": 356.3,
+   "label": "TRIPLE!",
+   "refined": true,
+   "post": 0.42
+  },
+  {
+   "vod": "2958328566",
+   "hit": 988.6,
+   "label": "ONE!",
+   "refined": true,
+   "pre": 1.2
+  },
+  {
+   "vod": "2958328566",
+   "hit": 990.04,
+   "label": "TWO!",
+   "refined": true
+  },
+  {
+   "vod": "2958328566",
+   "hit": 993.14,
+   "label": "TRIPLE!",
+   "refined": true,
+   "post": 1.9,
+   "zooms": [
+    {
+     "t0": 993.55,
+     "t1": 994.95,
+     "box": "feed"
+    }
+   ]
+  },
+  {
+   "vod": "2958328566",
+   "hit": 1810.2,
+   "label": "",
+   "refined": true,
+   "cut": true,
+   "pre": 0.2,
+   "post": 1.5,
+   "boost": [
+    [
+     1810.0,
+     1811.7,
+     2.6
+    ]
+   ],
+   "words": [
+    [
+     "one",
+     1810.3,
+     1810.6
+    ],
+    [
+     "more,",
+     1810.6,
+     1811.0
+    ],
+    [
+     "one",
+     1811.1,
+     1811.27
+    ],
+    [
+     "more",
+     1811.27,
+     1811.55
+    ]
+   ]
+  },
+  {
+   "vod": "2958328566",
+   "hit": 1105.14,
+   "label": "ONE!",
+   "refined": true,
+   "cut": true,
+   "pre": 1.2
+  },
+  {
+   "vod": "2958328566",
+   "hit": 1107.67,
+   "label": "TWO!",
+   "refined": true
+  },
+  {
+   "vod": "2958328566",
+   "hit": 1109.55,
+   "label": "TRIPLE!",
+   "refined": true,
+   "post": 2.0,
+   "zooms": [
+    {
+     "t0": 1109.95,
+     "t1": 1111.4,
+     "box": "feed"
+    }
+   ]
+  }
+ ]
+}

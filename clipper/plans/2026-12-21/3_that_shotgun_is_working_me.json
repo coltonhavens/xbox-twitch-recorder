@@ -1,0 +1,134 @@
+{
+ "vod": "2958577219",
+ "pieces": [
+  [
+   2714.0,
+   2719.0
+  ],
+  [
+   2729.0,
+   2732.3
+  ],
+  [
+   2739.6,
+   2742.0
+  ],
+  [
+   2745.4,
+   2749.2
+  ]
+ ],
+ "title": "\"That shotgun is\nWORKING me\"",
+ "setup": "one hit and I'm down...",
+ "setup_until": 1.5,
+ "type": "gameplay",
+ "meaning": "Same Domination game: Ambush44 kills him in one hit, he says 'that shotgun is working me' on the death screen (tag lit), then gets 4 kills in the very next life: axe on Bobby Shmurda (2730.93), sniper on Moosed (2740.93), his own shotgun on Ambush44 (2746.67, the guy who killed him) and Dixin Syder (2747.87). Game's cards read 1ST to 4TH KILL.",
+ "words": [
+  {
+   "w": "that",
+   "s": 2716.92,
+   "e": 2717.08,
+   "spk": "me"
+  },
+  {
+   "w": "shotgun",
+   "s": 2717.08,
+   "e": 2717.44,
+   "spk": "me"
+  },
+  {
+   "w": "is",
+   "s": 2717.44,
+   "e": 2717.74,
+   "spk": "me"
+  },
+  {
+   "w": "working",
+   "s": 2717.74,
+   "e": 2718.38,
+   "spk": "me"
+  },
+  {
+   "w": "me",
+   "s": 2718.38,
+   "e": 2718.8,
+   "spk": "me"
+  },
+  {
+   "w": "AXED HIM!",
+   "s": 2730.8,
+   "e": 2731.7,
+   "spk": "callout"
+  },
+  {
+   "w": "TWO!",
+   "s": 2740.8,
+   "e": 2741.6,
+   "spk": "callout"
+  },
+  {
+   "w": "GOT HIM BACK!",
+   "s": 2746.54,
+   "e": 2747.44,
+   "spk": "callout"
+  },
+  {
+   "w": "4 KILLS!",
+   "s": 2747.74,
+   "e": 2748.94,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   2714.0,
+   2715.3,
+   "calm"
+  ],
+  [
+   2715.3,
+   2719.0,
+   "sad"
+  ],
+  [
+   2729.0,
+   2730.8,
+   "calm"
+  ],
+  [
+   2730.8,
+   2732.3,
+   "rage"
+  ],
+  [
+   2739.6,
+   2742.0,
+   "shocked"
+  ],
+  [
+   2745.4,
+   2746.5,
+   "calm"
+  ],
+  [
+   2746.5,
+   2749.2,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 2748.0,
+   "t1": 2749.15,
+   "box": "feed"
+  }
+ ],
+ "boost": [
+  [
+   2716.1,
+   2718.95
+  ]
+ ],
+ "name": "2026-12-21_that_shotgun_is_working_me",
+ "caption": "That shotgun was working me. So I brought mine. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codclips #gaming"
+}

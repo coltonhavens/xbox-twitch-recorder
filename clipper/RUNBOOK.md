@@ -795,3 +795,12 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
 - G3 has private talk at VOD 1435-1460 and 1600-1610 (and he says "damn" 5 times): kept out / bleeped. Game 1 has no lobby drop (stream starts mid-game):
   the "drop" piece is just the first 8 s of the stream.
 - GHL calendar (read tool) showed no YouTube/TikTok/IG posts scheduled after Dec 20 21:00 UTC at run time, so the reels were planned Dec 21 and Dec 22.
+
+## NIGHTLY NOTES Dec 21
+- Still no stream newer than Dec 16 (VOD 2960082655). Two short Dec 14 streams marked "nothing strong" had never been scanned kill by kill: 2958701826 had a
+  6-kill life and two fast triples. "Skimmed" is not "scanned": run card.py on every multiplayer VOD.
+- FAST MULTIPLAYER SCAN: raw .ts -> 30 fps G.mp4 -> gamehype/dec20_snow_collat/xp.py, card.py, csheet.py (one cell per kill card). Keep pieces under ~950 s:
+  xp.py holds every crop in memory and a 19-minute piece was killed at 8 GB. Never run two at once.
+- PyAV here rejects faster-whisper's file reader (metadata_errors): decode with ffmpeg to 16 kHz float and pass the array to transcribe().
+- Montages: a line from the same VOD within ~6 s of the next kill's start gets merged. Put "cut": true on the first kill after a joined line.
+- Unused triple for Triple Threat Thursday: 2958701826 48.6-51.2 (check what is visible first).

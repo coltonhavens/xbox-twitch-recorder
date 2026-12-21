@@ -1,0 +1,136 @@
+{
+ "vod": "2958701826",
+ "pieces": [
+  [
+   1091.3,
+   1094.0
+  ],
+  [
+   1096.3,
+   1104.9
+  ],
+  [
+   1112.1,
+   1115.5
+  ],
+  [
+   1129.4,
+   1132.3
+  ]
+ ],
+ "title": "SIX KILLS\none life",
+ "setup": "count them...",
+ "setup_until": 1.2,
+ "type": "gameplay",
+ "meaning": "MW4 Domination on the bus map, one life, six kills in 38 s: Vo OBLITERATELY 1092.7 (quick scope), JFerg79 1097.33 (quick scope), Vo OBLITERATELY 1099.83 (shotgun), Slimy Lil Dude 1103.6 (shotgun), Vo OBLITERATELY headshot 1113.27 (BLOODTHIRSTY medal), MoonRoxkz 1130.67 (one shot). Game's cards read 1ST to 6TH KILL. His mic is off the whole stream: callouts only.",
+ "words": [
+  {
+   "w": "ONE!",
+   "s": 1092.57,
+   "e": 1093.37,
+   "spk": "callout"
+  },
+  {
+   "w": "TWO!",
+   "s": 1097.2,
+   "e": 1098.0,
+   "spk": "callout"
+  },
+  {
+   "w": "THREE!",
+   "s": 1099.7,
+   "e": 1100.5,
+   "spk": "callout"
+  },
+  {
+   "w": "FOUR!",
+   "s": 1103.47,
+   "e": 1104.37,
+   "spk": "callout"
+  },
+  {
+   "w": "FIVE!",
+   "s": 1113.14,
+   "e": 1113.84,
+   "spk": "callout"
+  },
+  {
+   "w": "BLOODTHIRSTY!",
+   "s": 1113.95,
+   "e": 1115.15,
+   "spk": "callout"
+  },
+  {
+   "w": "SIX!",
+   "s": 1130.54,
+   "e": 1131.94,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   1091.3,
+   1092.5,
+   "calm"
+  ],
+  [
+   1092.5,
+   1094.0,
+   "shocked"
+  ],
+  [
+   1096.3,
+   1099.6,
+   "calm"
+  ],
+  [
+   1099.6,
+   1101,
+   "shocked"
+  ],
+  [
+   1101,
+   1103.4,
+   "calm"
+  ],
+  [
+   1103.4,
+   1104.9,
+   "shocked"
+  ],
+  [
+   1112.1,
+   1113.1,
+   "calm"
+  ],
+  [
+   1113.1,
+   1115.5,
+   "rage"
+  ],
+  [
+   1129.4,
+   1130.5,
+   "calm"
+  ],
+  [
+   1130.5,
+   1132.3,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 1101.0,
+   "t1": 1102.3,
+   "box": "feed"
+  },
+  {
+   "t0": 1103.85,
+   "t1": 1104.85,
+   "box": "feed"
+  }
+ ],
+ "name": "2026-12-21_six_kills_one_life",
+ "caption": "Six kills in one life. Count them. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codclips #gaming"
+}

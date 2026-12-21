@@ -1,0 +1,117 @@
+{
+ "vod": "2958328566",
+ "pieces": [
+  [
+   486.3,
+   500.25
+  ]
+ ],
+ "title": "\"Why am I so SLOW\nright there?\"",
+ "setup": "last seconds of the game...",
+ "setup_until": 1.4,
+ "type": "gameplay",
+ "meaning": "MW4 Domination on the bus map: gets one with the shotgun (488.27), mikefish73 kills him right after, he roasts himself on the respawn ('why am I so slow right there?', tag lit 491.3-496.3), then headshots mikefish73 point blank with the sniper at 498.37 (REVENGE medal). One continuous piece, ends just before the DEFEAT screen.",
+ "words": [
+  {
+   "w": "GOT ONE!",
+   "s": 488.14,
+   "e": 488.94,
+   "spk": "callout"
+  },
+  {
+   "w": "why",
+   "s": 492.05,
+   "e": 492.25,
+   "spk": "me"
+  },
+  {
+   "w": "am",
+   "s": 492.25,
+   "e": 492.39,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 492.39,
+   "e": 492.55,
+   "spk": "me"
+  },
+  {
+   "w": "so",
+   "s": 492.55,
+   "e": 493.2,
+   "spk": "me"
+  },
+  {
+   "w": "slow",
+   "s": 494.51,
+   "e": 495.03,
+   "spk": "me"
+  },
+  {
+   "w": "right",
+   "s": 495.03,
+   "e": 495.29,
+   "spk": "me"
+  },
+  {
+   "w": "there?",
+   "s": 495.29,
+   "e": 495.8,
+   "spk": "me"
+  },
+  {
+   "w": "REVENGE!",
+   "s": 498.24,
+   "e": 499.64,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   486.3,
+   488.1,
+   "calm"
+  ],
+  [
+   488.1,
+   489.2,
+   "shocked"
+  ],
+  [
+   489.2,
+   491.2,
+   "sad"
+  ],
+  [
+   491.2,
+   496.2,
+   "laugh"
+  ],
+  [
+   496.2,
+   498.2,
+   "calm"
+  ],
+  [
+   498.2,
+   500.25,
+   "rage"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 498.75,
+   "t1": 500.1,
+   "box": "feed"
+  }
+ ],
+ "boost": [
+  [
+   491.2,
+   495.9
+  ]
+ ],
+ "name": "2026-12-21_why_am_i_so_slow",
+ "caption": "Why am I so slow right there? Then he saw me again. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codclips #gaming"
+}
