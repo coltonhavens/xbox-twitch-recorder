@@ -885,3 +885,15 @@ Finding the streaks: the earned banner is top-left of center (crop x300-720 y160
 - 70-kill game (G = VOD 2958328566 from 630) use moments: UAV call-in 576.0-577.8 ("UAV REVEAL ASSIST" from 577), sentry out 590.4 -> placed 592.0,
   gunship tablet 608.5-610, plane 610-616. Sentry kills: not confirmed in the feed yet.
 - Builder for one life: gamehype/dec22_matchcut_montage/sample7.py (+ fin7.py; skip pieces under 0.1 s before the concat, they break it).
+
+## HOUSE MIX + JOURNEY FULL GAME (Colton, Dec 22 2026: "why do I have to redo everything for every edit")
+- EVERY edit mixes through clipper/gamehype/housemix.py: music bed 0.10 under the game (fades in over 1.5 s), music 0.02 + game 0.45 under
+  his lines and the announcer, his voice cleaned/compressed x2.4 (~10+ dB over the game). Never hand-write a new mix.
+- New builders must start from the newest approved builder (house framework, house mix, counters, spotlight), not from scratch.
+- Kill truth for a game = the game's own kill cards ("1ST KILL".."10TH KILL", read by eye on csheet.py sheets) + kill-feed ticks for
+  missing ones; check against the game's medals (BLOODTHIRSTY = 5th in a life, MERCILESS = 10th) and the streak pops
+  (here UAV = 4th, SENTRY = 7th, GUNSHIP = 10th). Feed ticks alone missed kills (counter showed 9 at MERCILESS).
+- Full game journey (70-kill Shipment, sent Dec 22, 4:19): hook line -> SHIPMENT/DOMINATION loading screen -> spawn -> every kill in order
+  with THIS LIFE (resets on death) + ELIMS (game total, 77 = scoreboard) -> streak-ending deaths (3+ kill lives) -> UAV earned + tablet ->
+  death with 9 -> last life: UAV, BLOODTHIRSTY, SENTRY earned + placed, MERCILESS, GUNSHIP earned + tablet + plane, 16 gunship kills -> VICTORY.
+  Builder: gamehype/dec22_matchcut_montage/journey_full.py + finF.py (counts in journey_counts.json).
