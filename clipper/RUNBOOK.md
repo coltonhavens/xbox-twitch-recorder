@@ -834,3 +834,17 @@ Colton's recipe:
 7. vertical.sh "MY <N> KILL GAME" "<line 2>" -> vertical.mp4 (blurred fill, under 90 MB). Send it to Colton to watch first; it goes to Drive
    "Approved Videos" only after he OKs it (never Daily Clips).
 A game with fewer than 6 one-shots/multi-kills is too thin for its own video: say so in the report and leave its kills to the nightly clips.
+
+## MATCH-CUT MULTI-KILL MONTAGES (Colton, Dec 22 2026: "the transitions from each clip is flawless... make that like a standard way that we edit all of our multi clips together")
+Montage of doubles/triples/collaterals where every cut joins two moments that LOOK THE SAME: scoped-in -> scoped-in, running -> running with the gun
+in the same spot, same direction of camera move. Hard cut on the matching frame, no transition effect.
+Sample 1 sent Dec 22 (not posted): 70-kill Shipment game (G = VOD 2958328566 from 630): 4 sniper doubles -> collateral (slow-mo) -> quickscope/
+KINGSLAYER triple (slow-mo) -> triple with "There's three in a row" as the payoff, 7 fights, 17 kills, 38 s. Builder: gamehype/dec22_matchcut_montage/
+(cuts.py finds the cuts, mc2.py = matchcut.py + a scope-ring edge term, build.py renders: callouts on the shots, slow-mo on triples/collats,
+N2 music with the drop on the last triple's final shot, his line boosted, vertical blur-fill version).
+How the cut is picked: for each join, search the end of fight A from last kill +0.8 s (medals shown) to +2.1 s, and the start of fight B from
+2.2 s to 0.4 s before its first shot; score every frame pair on gun/viewmodel position (bottom right), camera motion (optical flow),
+whole-screen layout, scope ring edges in the center, and scoped-or-not; take the best pair. Check the 0.4 s around every cut on a strip before
+delivering; a cut that still jumps (scoped -> hip) gets its windows moved by hand.
+Fights from the SAME game and map match best. Still to add: cartoon + kill-feed magnifier, and the scoped detector misses MW4's in-frame scope.
+STATUS: becomes the standard for every multi-kill montage once Colton OKs the samples.
