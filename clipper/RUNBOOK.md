@@ -894,7 +894,7 @@ Finding the streaks: the earned banner is top-left of center (crop x300-720 y160
   missing ones; check against the game's medals (BLOODTHIRSTY = 5th in a life, MERCILESS = 10th) and the streak pops
   (here UAV = 4th, SENTRY = 7th, GUNSHIP = 10th). Feed ticks alone missed kills (counter showed 9 at MERCILESS).
 - Full game journey (70-kill Shipment, sent Dec 22, 4:19): hook line -> SHIPMENT/DOMINATION loading screen -> spawn -> every kill in order
-  with THIS LIFE (resets on death) + ELIMS (game total, 77 = scoreboard) -> streak-ending deaths (3+ kill lives) -> UAV earned + tablet ->
+  with KILL STREAK (resets on death; Colton Dec 22: label it KILL STREAK, not THIS LIFE) + ELIMS (game total, 77 = scoreboard) -> streak-ending deaths (3+ kill lives) -> UAV earned + tablet ->
   death with 9 -> last life: UAV, BLOODTHIRSTY, SENTRY earned + placed, MERCILESS, GUNSHIP earned + tablet + plane, 16 gunship kills -> VICTORY.
   Builder: gamehype/dec22_matchcut_montage/journey_full.py + finF.py (counts in journey_counts.json).
 - OPENING (Colton Dec 22): his best line as a MASSIVE word-by-word title filling the middle of the phone screen (dim the frame under it) ->

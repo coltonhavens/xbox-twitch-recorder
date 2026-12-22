@@ -44,7 +44,7 @@ def counters(a,sp,LEN,fixed=None):
     if fixed is not None: cuts=[(0,LEN,fixed)]
     else:
         ts=sorted({0.0,LEN}|{(k-a)/sp for k in ALL if 0<(k-a)/sp<LEN}); cuts=[(x,y,a+(x+y)/2*sp) for x,y in zip(ts,ts[1:])]
-    s=(f",drawbox=x=1560:y=130:w=330:h=230:color=black@0.55:t=fill,drawtext=fontfile={FONT}:text='THIS LIFE':x=1725-tw/2:y=140:fontsize=34:fontcolor=white")
+    s=(f",drawbox=x=1560:y=130:w=330:h=230:color=black@0.55:t=fill,drawtext=fontfile={FONT}:text='KILL STREAK':x=1725-tw/2:y=140:fontsize=34:fontcolor=white")
     for x,y,t in cuts:
         en=f"enable='between(t,{x:.3f},{y:.3f})'"
         s+=(f",drawtext=fontfile={FONT}:text='{life(t)}':x=1725-tw/2:y=180:fontsize=110:fontcolor=0xFFCD00:borderw=6:bordercolor=black:{en}"
