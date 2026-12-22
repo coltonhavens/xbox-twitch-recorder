@@ -876,3 +876,12 @@ Finding the streaks: the earned banner is top-left of center (crop x300-720 y160
   BLOODTHIRSTY is a judgment call, use it when it's the start of a big life). Triple kills: at most 1-2 per video, the best ones, never every triple.
   Doubles/one-shots never. Goal = pacing: fast, slow, fast, slow, so people keep watching. Space the freezes out (aim for one every ~20-30 s,
   never two back to back unless it's a streak chain like MERCILESS -> GUNSHIP).
+
+## THE FLOW RULE (Colton, Dec 22 2026: "I just want the entire flow of the game from start to finish, what it felt like if you were spectating me live... just keeping the good parts")
+- No length target. The whole game in order, every kill (tight windows, slow parts cut), a counter that counts up (THIS LIFE big + GAME total).
+- Streaks: show EARNED (spotlight + announcer) -> show him USING it (UAV tablet call-in, sentry pulled out and placed, gunship tablet + plane
+  flying in) -> show what it does (gunship kills one after another). Never skip from the banner to the next highlight.
+- Highlights only SLOW the flow down; they never replace kills. Deaths shown only when they end a streak (3+ kills).
+- 70-kill game (G = VOD 2958328566 from 630) use moments: UAV call-in 576.0-577.8 ("UAV REVEAL ASSIST" from 577), sentry out 590.4 -> placed 592.0,
+  gunship tablet 608.5-610, plane 610-616. Sentry kills: not confirmed in the feed yet.
+- Builder for one life: gamehype/dec22_matchcut_montage/sample7.py (+ fin7.py; skip pieces under 0.1 s before the concat, they break it).
