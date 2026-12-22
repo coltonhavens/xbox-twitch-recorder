@@ -847,4 +847,17 @@ How the cut is picked: for each join, search the end of fight A from last kill +
 whole-screen layout, scope ring edges in the center, and scoped-or-not; take the best pair. Check the 0.4 s around every cut on a strip before
 delivering; a cut that still jumps (scoped -> hip) gets its windows moved by hand.
 Fights from the SAME game and map match best. Still to add: cartoon + kill-feed magnifier, and the scoped detector misses MW4's in-frame scope.
-STATUS: becomes the standard for every multi-kill montage once Colton OKs the samples.
+STATUS: APPROVED Dec 22 ("this is good... you did great"): the standard way to join multi-kills in every montage and game edit.
+
+## THE JOURNEY EDIT: GAME IN ORDER WITH EVERY KILLSTREAK (Colton, Dec 22 2026: "show me when I reach each kill streak... then show the endgame total kills and K/D... every time I get a UAV or something better, that makes it feel like I'm on the journey, like watching me actually play live")
+Standard for every vertical game edit from now on (it upgrades VERTICAL GAME EDIT above). Example: gamehype/dec22_matchcut_montage/build3.py
+(70-kill Shipment game, 89 s, sent Dec 22): the game IN TIME ORDER:
+1. Multi-kills (triples+ in slow-mo, kill-feed magnifier on every multi-kill, callouts on the shots), joined with MATCH CUTS (section above).
+2. EVERY KILLSTREAK the moment it pops ("UAV EARNED!", "GUNSHIP EARNED!" 3D callout over the game's own banner), then the streak in use
+   (call-in + his line, gunship kills with GUNSHIP TRIPLE slow-mo). UAV or better always gets shown.
+3. End: VICTORY/DEFEAT screen with his line, then a stats card over the scoreboard: result + score, TOTAL KILLS, DEATHS, K/D (= kills / deaths
+   from the scoreboard, e.g. 70/34 = 2.06; the scoreboard's own ratio is ELIM/D), plus the game's headline (FIRST GUNSHIP EVER).
+4. Music: N2 first drop on the first kill, the 96.05 drop on the biggest finish; ducked under his lines. Then cta.py (PLAY WITH ME + end card).
+Finding the streaks: the earned banner is top-left of center (crop x300-720 y160-360 at 720p, 2 fps): tesseract --psm 11, look for
+"TO USE OR HOLD TO CHANGE" / UAV / GUNSHIP / COUNTER / CRUISE etc. (Shipment game: UAV 219.4, UAV 562.3, GUNSHIP 606.7 G seconds).
+"PORTABLE RADAR READY" (bottom right) is a field upgrade, not a killstreak.
