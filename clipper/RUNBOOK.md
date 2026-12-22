@@ -804,3 +804,10 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
 - PyAV here rejects faster-whisper's file reader (metadata_errors): decode with ffmpeg to 16 kHz float and pass the array to transcribe().
 - Montages: a line from the same VOD within ~6 s of the next kill's start gets merged. Put "cut": true on the first kill after a joined line.
 - Unused triple for Triple Threat Thursday: 2958701826 48.6-51.2 (check what is visible first).
+
+## NIGHTLY NOTES Dec 22
+- Still no stream newer than Dec 16 (VOD 2960082655). Only 4 VODs left on Twitch (2959458530, 2959549470, 2959779910, 2960082655); they expire in the next day or two, after that every preview needs a fetch-windows job.
+- 2959549470 (mic ON) is now mined out: card.py over the whole 593 s (G = the local window, symlinked as G.mp4) + voicetag.py found one more story, the end of the 7-kill quad life (clipped). Nothing else with his voice.
+- 2959458530 lines checked with voicetag + medium.en: 'snipe his b***-ass, oh nice' ~990 is while SPECTATING (not his gameplay), 'Who just sniped that?' 720.6 is about a teammate going down: both skipped. Bomb glider down at 442.3 (LORD_ACE_MADDOG) has no line.
+- fetch-windows job for one window took ~3 min end to end (artifact zip via gh api .../actions/artifacts/<id>/zip).
+- Unused for later: 2958701826 4th kill 63.3 (scope shot, then he dies to an explosion at 64.5), doubles 380.0/380.6 and 629/631.4 (visibility not checked).

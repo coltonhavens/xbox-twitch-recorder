@@ -1,0 +1,71 @@
+{
+ "vod": "2958701826",
+ "start": 46.4,
+ "end": 53.2,
+ "title": "SHOTGUN TRIPLE\nin three seconds",
+ "type": "gameplay",
+ "meaning": "MW4 Domination (Dec 14 stream, game 1, DEFEAT), shotgun triple in one fight: Rome1277 (shot 48.08), tatimagician (49.6), Slimy Lil Dude (51.07), three gold-bar MrHype4202325 lines in the feed by 51.0, all three enemies visible in front of him (checked on the fetch-windows copy Dec 22). He survives at low health. His mic is OFF the whole stream: callouts only. Twitch VOD expired: renders from the Drive copy.",
+ "words": [
+  {
+   "w": "ONE!",
+   "s": 48.08,
+   "e": 49.3,
+   "spk": "callout"
+  },
+  {
+   "w": "TWO!",
+   "s": 49.6,
+   "e": 50.5,
+   "spk": "callout"
+  },
+  {
+   "w": "THREE!",
+   "s": 51.0,
+   "e": 51.9,
+   "spk": "callout"
+  },
+  {
+   "w": "TRIPLE KILL!",
+   "s": 51.9,
+   "e": 53.2,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   46.4,
+   48.0,
+   "calm"
+  ],
+  [
+   48.0,
+   49.5,
+   "shocked"
+  ],
+  [
+   49.5,
+   51.0,
+   "shocked"
+  ],
+  [
+   51.0,
+   53.2,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 51.3,
+   "t1": 53.1,
+   "box": "feed"
+  }
+ ],
+ "memes": [
+  {
+   "t": 51.2,
+   "kind": "smoked"
+  }
+ ],
+ "name": "2026-12-22_three_kills_three_seconds",
+ "caption": "Shotgun out. Three kills in three seconds. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codclips #gaming"
+}

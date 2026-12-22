@@ -1,0 +1,176 @@
+{
+ "vod": "2959549470",
+ "pieces": [
+  [
+   218.8,
+   222.3
+  ],
+  [
+   227.8,
+   231.2
+  ],
+  [
+   237.6,
+   247.4
+  ]
+ ],
+ "title": "SEVEN kills, one life\nthen this guy...",
+ "setup": "already 4 kills this life",
+ "setup_until": 1.4,
+ "type": "gameplay",
+ "meaning": "MW4 Domination VICTORY 200-111 (Dec 15 short stream), the end of a 7-kill life: kills 1-4 (191-207.5) were the Dec 18 quad clip; here he gets shot at by someone he didn't see ('Oh, how did I not see that guy?' 219.7, voice tag lit), takes the 5TH KILL at 229.4 (card 229.7), then the 6TH (238.9) and 7TH (241.2) 2.3 s apart (game cards 5TH/6TH/7TH KILL, DAILY CHALLENGE 5 kills without dying), then Drankgy1 (his 3rd victim at 199.0) kills him at 244.5 and he says 'Ah, you m*****f***er' 245-246.3 (voice tag lit).",
+ "words": [
+  {
+   "w": "Oh,",
+   "s": 219.66,
+   "e": 220.3,
+   "spk": "me"
+  },
+  {
+   "w": "how",
+   "s": 220.34,
+   "e": 220.44,
+   "spk": "me"
+  },
+  {
+   "w": "did",
+   "s": 220.44,
+   "e": 220.56,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 220.56,
+   "e": 220.7,
+   "spk": "me"
+  },
+  {
+   "w": "not",
+   "s": 220.7,
+   "e": 220.82,
+   "spk": "me"
+  },
+  {
+   "w": "see",
+   "s": 220.82,
+   "e": 221.06,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 221.06,
+   "e": 221.28,
+   "spk": "me"
+  },
+  {
+   "w": "guy?",
+   "s": 221.28,
+   "e": 221.9,
+   "spk": "me"
+  },
+  {
+   "w": "FIVE!",
+   "s": 229.45,
+   "e": 230.6,
+   "spk": "callout"
+  },
+  {
+   "w": "SIX!",
+   "s": 238.9,
+   "e": 240.0,
+   "spk": "callout"
+  },
+  {
+   "w": "SEVEN!",
+   "s": 241.2,
+   "e": 242.6,
+   "spk": "callout"
+  },
+  {
+   "w": "PAYBACK",
+   "s": 244.5,
+   "e": 244.95,
+   "spk": "callout"
+  },
+  {
+   "w": "Ah,",
+   "s": 244.97,
+   "e": 245.6,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 245.87,
+   "e": 245.99,
+   "spk": "me"
+  },
+  {
+   "w": "m*****f***er.",
+   "s": 245.99,
+   "e": 246.7,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   218.8,
+   219.6,
+   "calm"
+  ],
+  [
+   219.6,
+   222.3,
+   "shocked"
+  ],
+  [
+   227.8,
+   229.3,
+   "calm"
+  ],
+  [
+   229.3,
+   231.2,
+   "laugh"
+  ],
+  [
+   237.6,
+   238.8,
+   "calm"
+  ],
+  [
+   238.8,
+   244.4,
+   "shocked"
+  ],
+  [
+   244.4,
+   247.4,
+   "rage"
+  ]
+ ],
+ "boost": [
+  [
+   219.5,
+   222.0
+  ],
+  [
+   244.9,
+   246.8
+  ]
+ ],
+ "bleep": [
+  [
+   246.05,
+   246.65
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 241.7,
+   "t1": 243.4,
+   "box": "feed"
+  }
+ ],
+ "name": "2026-12-22_seven_kills_then_this_guy",
+ "caption": "Seven kills in one life. Then the guy I killed earlier came back for me. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codclips #gaming"
+}
