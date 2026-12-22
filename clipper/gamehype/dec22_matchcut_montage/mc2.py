@@ -5,6 +5,7 @@ best_cut(srcX, endX, srcY, startY, end_win=(-0.1, 0.7), start_win=(-0.8, 0.4)) -
 import subprocess
 import numpy as np
 import cv2
+from scope import scoped as _sc
 
 W, H, FPS = 320, 180, 30
 
@@ -21,7 +22,7 @@ def feats(fr):
         gun = (gun - gun.mean()) / (gun.std() + 1e-3)
         c = f[H // 2 - 30:H // 2 + 30, W // 2 - 30:W // 2 + 30].astype(np.float32)
         ring = f[H // 2 - 70:H // 2 + 70, W // 2 - 90:W // 2 + 90].astype(np.float32)
-        scoped = float(ring.mean() < 0.6 * f.mean() + 10 and c.mean() > ring.mean())   # dark ring around a lighter center
+        scoped = float(_sc(f))
         if prev is None: flow = np.zeros(2, np.float32)
         else:
             fl = cv2.calcOpticalFlowFarneback(prev, f, None, 0.5, 2, 15, 2, 5, 1.1, 0)
@@ -47,7 +48,7 @@ def best_cut(srcX, endX, srcY, startY, end_win=(-0.1, 0.7), start_win=(-0.8, 0.4
             look = float(np.mean((gx - gy) ** 2))                     # gun/viewmodel position
             motion = float(np.linalg.norm(fx - fy)) / 3.0             # camera motion direction/speed
             layout = float(np.mean((lx - ly) ** 2))                    # whole-screen layout (scope circle vs open view)
-            score = look + motion + 1.2 * layout + 2.0 * abs(sx - sy) + 0.8 * float(np.mean((cx - cy) ** 2))
+            score = look + motion + 1.2 * layout + 5.0 * abs(sx - sy) + 0.8 * float(np.mean((cx - cy) ** 2))
             if score < best[0]: best = (score, i, j)
     s, i, j = best
     return round(a0 + (i - 1) / FPS, 3), round(b0 + (j - 1) / FPS, 3), round(s, 3)
