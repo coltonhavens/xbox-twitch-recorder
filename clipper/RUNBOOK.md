@@ -897,3 +897,6 @@ Finding the streaks: the earned banner is top-left of center (crop x300-720 y160
   with THIS LIFE (resets on death) + ELIMS (game total, 77 = scoreboard) -> streak-ending deaths (3+ kill lives) -> UAV earned + tablet ->
   death with 9 -> last life: UAV, BLOODTHIRSTY, SENTRY earned + placed, MERCILESS, GUNSHIP earned + tablet + plane, 16 gunship kills -> VICTORY.
   Builder: gamehype/dec22_matchcut_montage/journey_full.py + finF.py (counts in journey_counts.json).
+- OPENING (Colton Dec 22): his best line as a MASSIVE word-by-word title filling the middle of the phone screen (dim the frame under it) ->
+  2-3 multi-kills back to back -> the big moment + his line (gunship: "Somehow I got this...") -> the game's own loading screen with the
+  announcer ("Shipment... DOMINATION!" + one line on what's coming) -> then the game from the spawn. Builder: dec22_matchcut_montage/opening.py.
