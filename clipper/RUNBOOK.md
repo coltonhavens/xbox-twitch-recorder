@@ -861,3 +861,14 @@ Standard for every vertical game edit from now on (it upgrades VERTICAL GAME EDI
 Finding the streaks: the earned banner is top-left of center (crop x300-720 y160-360 at 720p, 2 fps): tesseract --psm 11, look for
 "TO USE OR HOLD TO CHANGE" / UAV / GUNSHIP / COUNTER / CRUISE etc. (Shipment game: UAV 219.4, UAV 562.3, GUNSHIP 606.7 G seconds).
 "PORTABLE RADAR READY" (bottom right) is a field upgrade, not a killstreak.
+
+## STREAK / MEDAL SPOTLIGHT (Colton, Dec 22 2026, testing): highlight the GAME's own banner, never our own text
+"I like when you highlight in the middle of the screen... box it and then zoom in. But some boxes are cutting off half of the text. Be consistent."
+- MW4 draws streak banners (UAV / SENTRY / GUNSHIP + "PRESS .. TO USE OR HOLD TO CHANGE") and medal banners (BLOODTHIRSTY / MERCILESS /
+  TRIPLE KILL ..) in FIXED places at the top center. Use fixed boxes, not OCR boxes: streak = 600x250 centered (960,295) at 1080p,
+  medal = 560x140 centered (960,248). Never box the small medal list right of the crosshair (tiny, messy).
+- Freeze ~0.3 s AFTER the banner pops (fully drawn), punch in so the box sits dead center (pad the frame so it never clamps),
+  dim + desaturate everything else, box drawn after the zoom, then the announcer line ("UAV... ACQUIRED!").
+- Builder: gamehype/dec22_matchcut_montage/spot3.py (spot) + spot4.py (6-cut demo). Banner times for the 70-kill game: UAV 219.6, BLOODTHIRSTY 237.3,
+  TRIPLE KILL 420.6, SENTRY 589.45, MERCILESS 605.1, GUNSHIP 607.45 (G seconds).
+- Show Colton a short demo (a few cuts) before running any new effect on a whole video.
