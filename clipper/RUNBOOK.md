@@ -872,3 +872,4 @@ Finding the streaks: the earned banner is top-left of center (crop x300-720 y160
 - Builder: gamehype/dec22_matchcut_montage/spot3.py (spot) + spot4.py (6-cut demo). Banner times for the 70-kill game: UAV 219.6, BLOODTHIRSTY 237.3,
   TRIPLE KILL 420.6, SENTRY 589.45, MERCILESS 605.1, GUNSHIP 607.45 (G seconds).
 - Show Colton a short demo (a few cuts) before running any new effect on a whole video.
+- ONLY KILLSTREAKS get the spotlight (Colton Dec 22: "we don't need it for the triple kill or the double kills, just for the kill streaks"): UAV, SENTRY, GUNSHIP and any other streak he earns. Triples/doubles keep slow-mo + kill-feed magnifier, no freeze.
