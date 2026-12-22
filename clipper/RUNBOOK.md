@@ -817,3 +817,20 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
 - AIM FOR 4+ KILLS PER CLIP. Build each clip around a whole life or a whole fight: join every kill of that life with "pieces" (cut the walking, keep each kill whole), so a 3-kill moment becomes 4-6 kills when the same life has more. A clip with only 2-3 kills needs a strong line of his or a standout play (collateral, quick scope, knife) to carry it.
 - DON'T END ON THE LAST BULLET. Hold until the medal (DOUBLE/TRIPLE KILL) and XP pop-ups have shown; they can come 2-4 s after the kill (2026-12-22_three_kills_seven_seconds ended at 4231.0, its TRIPLE KILL medal showed at 4232.65). If he dies right after, either show the death (~1 s, it's part of the story) or end ~1.5 s before it, never on the frame before it (2026-12-20 four kills ended 344.45, killed 344.5: looked like it was cut mid-fight).
 - SLOW-MO ON WEAPON SWITCHES: sniper kill -> swap to shotgun/pistol -> kill gets 0.5x from the first kill to the second shot (example: VOD 2958328566 sniper kill 336.25, shotgun out 337.0, shotgun kill ~337.5). render_plan.py has no slow-mo yet (make_montage.py does): add a "slowmo" option before using it in nightly clips.
+
+## VERTICAL GAME EDIT: EVERY GAME, WIN OR LOSE (Colton, Dec 22 2026: "Can we do this with all games I play even if I lose")
+For the Daily MrHype420 gaming edits task (and any run that processes a new stream). One ~60-100 s vertical TikTok/IG video per finished game,
+VICTORY or DEFEAT, any mode. First one: 70-kill Shipment game (VOD 2958328566 game 2, G = VOD 630), 27 kills, 1:35, sent to Colton Dec 22 to watch
+(not posted, not in Daily Clips). Builder: gamehype/dec22_vertical_game/ (reel_v.py = reel.py + "pre"/"post" keys, cfg_g2v.json, vertical.sh).
+Colton's recipe:
+1. MUSIC + HOT MICS: N2 dubstep under everything, ducked under his real lines (voice tag lit), lines boosted with 3D captions.
+2. HOOK: 3 cool kills of that game (best last), title "MY <N> KILL GAME" + a second line (FIRST GUNSHIP EVER, LOST BY 2, ...).
+3. THE GAME START: ~6 s of the spawn/drop so viewers know the game began.
+4. THE EDITS: every one-shot kill and every double, triple, collateral and streak multi-kill. If that is more than ~30 kills, keep the best ~25-30
+   (all multi-kills first, then the cleanest one-shots, then lines). Windows 1.6 s before the shot to 1.6 s after (hold for medals), kills <1.2 s apart merge.
+5. TRIPLES AND BETTER IN SLOW-MO (0.5x over the finishing shot; cfg "slow"), kill-feed magnifier on multi-kills.
+6. Kill counter = the game's real running total (it jumps across cuts; label ELIMS if the feed counts eliminations). End on the result screen
+   (VICTORY or DEFEAT scoreboard) with his line about the game, then the mrhype420.com card.
+7. vertical.sh "MY <N> KILL GAME" "<line 2>" -> vertical.mp4 (blurred fill, under 90 MB). Send it to Colton to watch first; it goes to Drive
+   "Approved Videos" only after he OKs it (never Daily Clips).
+A game with fewer than 6 one-shots/multi-kills is too thin for its own video: say so in the report and leave its kills to the nightly clips.
