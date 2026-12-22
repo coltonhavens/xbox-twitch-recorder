@@ -900,3 +900,10 @@ Finding the streaks: the earned banner is top-left of center (crop x300-720 y160
 - OPENING (Colton Dec 22): his best line as a MASSIVE word-by-word title filling the middle of the phone screen (dim the frame under it) ->
   2-3 multi-kills back to back -> the big moment + his line (gunship: "Somehow I got this...") -> the game's own loading screen with the
   announcer ("Shipment... DOMINATION!" + one line on what's coming) -> then the game from the spawn. Builder: dec22_matchcut_montage/opening.py.
+
+## MONTAGE TRIPLES MUST SHOW THE GAME'S MEDAL (Colton, Dec 22 2026, after the Multi-Kill Monday montage posted)
+"It's so weak... we picked like the worst ones... some are just my gun and kills three in a row... if they did get triple kills we need to see
+the TRIPLE KILL logo so people know the game called it a triple kill."
+- A piece in a triple-kill montage must include the game's own TRIPLE KILL (or better) medal on screen. No medal visible = not in the montage.
+- Pick the BEST triples (fast, enemies visible, his voice/medal), not just any feed-counted three. More clips is better (he has plenty).
+- He'd like a stronger triple montage later (not urgent; the posted one stays up).
