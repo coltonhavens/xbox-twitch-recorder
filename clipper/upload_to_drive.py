@@ -37,7 +37,10 @@ for path in files:
         print("already in Drive:", name); continue
     mime = "video/mp4" if name.endswith(".mp4") else "text/plain"
     media = MediaFileUpload(path, mimetype=mime, resumable=True, chunksize=8 * 1024 * 1024)
-    req = api.files().create(body={"name": name, "parents": [day]}, media_body=media, fields="id,size")
+    if have:   # same name, new content (a fixed caption or re-edit): replace it, never leave two files with one name
+        req = api.files().update(fileId=have["id"], media_body=media, fields="id,size")
+    else:
+        req = api.files().create(body={"name": name, "parents": [day]}, media_body=media, fields="id,size")
     resp = None
     while resp is None:
         _, resp = req.next_chunk(num_retries=5)

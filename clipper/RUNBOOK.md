@@ -944,3 +944,6 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
 - Colton loved it ("Yes!") and asked for a "payback feels good" moment: added a 2.8 s freeze on the last kill (feed magnifier showing the names) with
   massive "PAYBACK" / "FEELS GOOD" (green) + the HeyGen Wade announcer saying it (pitch -3, bass, echo). Revenge clips end on a beat like that.
   Scheduled via drivejobs/2026-12-23_same_3_guys_schedule.json (Daily Clips/2026-12-23).
+- Colton on the caption: lead with the feeling, not the play-by-play ("When payback feels good", not "killed by Bobby and 3 guys several times").
+  Headline + caption now "When payback / FEELS GOOD"; the deaths stay as on-screen callouts. Relatable meme-style captions ("When ...") for story clips.
+- upload_to_drive.py now REPLACES a same-name file whose size changed (fixed captions / re-edits), instead of adding a second file with the same name.
