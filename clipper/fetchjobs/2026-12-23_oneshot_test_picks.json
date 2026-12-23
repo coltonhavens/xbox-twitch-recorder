@@ -1,0 +1,9 @@
+{"windows":[
+ {"vod":"2958328566","start":678.0,"end":698.0,"name":"p1_shipment_triple_2s"},
+ {"vod":"2958328566","start":778.0,"end":798.0,"name":"p2_shipment_collateral"},
+ {"vod":"2958328566","start":828.0,"end":850.0,"name":"p3_shipment_qs_kingslayer_triple"},
+ {"vod":"2959549470","start":64.0,"end":88.0,"name":"p4_dom_three_snipes"},
+ {"vod":"2959549470","start":314.0,"end":336.0,"name":"p5_dom_double"},
+ {"vod":"2958701826","start":680.0,"end":698.0,"name":"p6_canyon_single"},
+ {"vod":"2958577219","start":2630.0,"end":2648.0,"name":"p7_rooftops_single"}
+]}
