@@ -941,3 +941,6 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
 - Context test Dec 23 (gamehype/context_tests/same_3_guys.json, not posted): the shotgun clip re-done with its context. Reading every KILLED BY card in the
   84 s before it showed 7 deaths to 3 players (Bobby x3, Dixin x1, Ambush44 x3), and the next life he killed all 3. That's the story the old
   clip missed. Method: OCR "KILLED BY" at 2 fps, then read the killer names by eye from crops; callouts "#N NAME (AGAIN)" (max ~16 chars or they overflow).
+- Colton loved it ("Yes!") and asked for a "payback feels good" moment: added a 2.8 s freeze on the last kill (feed magnifier showing the names) with
+  massive "PAYBACK" / "FEELS GOOD" (green) + the HeyGen Wade announcer saying it (pitch -3, bass, echo). Revenge clips end on a beat like that.
+  Scheduled via drivejobs/2026-12-23_same_3_guys_schedule.json (Daily Clips/2026-12-23).
