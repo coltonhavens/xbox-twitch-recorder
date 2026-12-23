@@ -964,3 +964,7 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
   6. Variable reward: not every clip gets the full stack. Every 4th-5th gets a bigger one (longer slow-mo, double replay, crowd roar). Best clip last, end loops back to the first shot.
 - Five styles (pick per test): 1 ONE TAP Counter (beat-synced, counter, loop), 2 Slow Truth (real speed then 0.25x replay with tracer), 3 The Ladder (singles -> doubles -> triples -> quad, tier cards), 4 Rank It (side by side, comment LEFT/RIGHT, bracket), 5 Hype Broadcast (scorebug, replays, two HeyGen announcer voices, cartoon).
 - HeyGen: announcer voice lines only, short, never imitate a real person.
+- TOP-TIER CLIP (Colton Dec 23): "I shot 3 different times, zoomed out each shot and did not miss a single shot... this is the highest clip for what I'm looking for."
+  Separate scope-ins per kill + one bullet per kill + zero misses (mag count proves it) beats a fast spray triple or a collateral. Same tier: the Paris Domination three-snipe TRIPLE KILL (VOD 2959549470 ~75-79).
+- 5-style test built on that clip (VOD 2958328566, fetch window 828-850; shots 9.176/12.045/14.047, ammo 6>5>4>3, banner 17.74):
+  gamehype/oneshot_styles/ (engine.py = dopamine stack renderer, styles.py v1..v5). HeyGen voices: Wade (announcer), Lewis (color). Waiting on Colton's pick.
