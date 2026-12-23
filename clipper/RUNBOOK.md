@@ -248,7 +248,7 @@ triples, squad wipes). Example plan: `clipper/examples_sniper_multikill_2026-12-
 The day = the day the montage POSTS (Mountain time). Only the daily montage is themed; the 5 clips stay mixed.
 | Day | Name | What's in it |
 |---|---|---|
-| Mon | MULTI-KILL MONDAY | triple kills, each triple from ONE fight |
+| Mon | (no theme, Colton Dec 23) | NO forced montage. Monday = just the best clips. A triple montage only if 3+ triples with the game's TRIPLE KILL medal exist; otherwise none |
 | Tue | ONE SHOT TUESDAY | sniper one-shot downs (confirmed downs, not finishers) |
 | Wed | HEADSHOT WEDNESDAY | sniper headshots that DOWN the enemy (pool needs 4+ unused, else one-shots) |
 | Thu | TRIPLE THREAT THURSDAY | triple kills, each from ONE fight |
@@ -918,3 +918,21 @@ the TRIPLE KILL logo so people know the game called it a triple kill."
 - Style MULTI-KILL ONLY: doubles/triples+ only, game medal visible, match cuts.
 - Full rules: gamehype/SKILL_cod-skill-play-edits.md
 - 70-kill journey posted Dec 23 ~01:21 UTC to TikTok @mrhype4208 + IG @mrhype_420 reel via GHL. YouTube needs the Mac command (title).
+
+
+## EVERY CLIP NEEDS CONTEXT: A STORY, NOT A MOMENT (Colton, Dec 23 2026; read before picking ANY clip)
+Colton watched the posted clips: "you just show me die but there's no context... just me dying and sucking isn't worth a share."
+Bad examples that posted:
+- "That shotgun was working me. So I brought mine" showed ONE death to the shotgun, then the knife. No proof the shotgun was working him.
+- "Said we were looking for a clip. Second shot found it" = says "looking for a clip", misses, dies. Not a clip.
+Rules (on top of the SKILL FILTER in gamehype/SKILL_cod-skill-play-edits.md):
+1. Every clip is SETUP -> PAYOFF. A stranger who never saw the stream must get in the first 3 s why it's a video, and get a payoff at the end.
+2. The headline/caption claim must be SHOWN. "That shotgun was working me" = show EVERY death to that shotgun (cut across lives/minutes,
+   small "1", "2", "3" death stack), THEN the revenge. "Looking for a clip" = show him saying it 2-3 times + the misses, THEN the punchline.
+3. A death alone is never a clip. Deaths only as part of a story: repeated fails building to a meme/relatable punchline, a streak ending,
+   or the setup for revenge. One death + one line = cut it.
+4. Search wider than one fight: the setup can be minutes earlier in the same game (same enemy, same gun, same line repeated). Use the kill
+   feed (same enemy name) and the transcript (same line said again) to find it.
+5. Montage Monday is gone: Monday is just the best clips. Fewer clips that pass these rules beat 3-5 weak ones; if only 1-2 pass, make 1-2 and say so.
+6. In the nightly report, give each clip's story in one line (setup -> payoff). If you can't write it, don't make the clip.
+STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put it in Daily Clips/2026-12-23 (+ .txt caption) for the Mac poster.

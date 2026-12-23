@@ -23,6 +23,15 @@ deaths that end nothing, "why am I so slow" moments with no payoff.
 Talking is a BONUS laid over skill play, never the reason for the clip.
 A clip that fails the filter is not made. Fewer, better clips beat filler.
 
+## 0b. CONTEXT: EVERY CLIP IS A STORY (Colton, Dec 23 2026)
+- SETUP -> PAYOFF. A stranger gets why it's a video in the first 3 s and gets a payoff at the end.
+- Show what the line claims. "That shotgun was working me" = every death to that shotgun first (death 1, 2, 3), then the revenge.
+  "Looking for a clip" = him saying it 2-3 times + the misses, then the punchline.
+- A single death is never a clip. Deaths only as setup (revenge), as a repeated-fail meme, or as a streak ending.
+- Look minutes back in the same game for the setup: same enemy in the feed, same line in the transcript.
+- No forced theme days (Montage Monday is gone). If only 1-2 clips pass, make 1-2.
+- Write the story in one line before cutting. Can't write it = don't make it.
+
 ## 1. STYLE A: STREAK RUN (one life, spawn to payoff)
 
 The whole video is ONE life: the life where he built the big streak.

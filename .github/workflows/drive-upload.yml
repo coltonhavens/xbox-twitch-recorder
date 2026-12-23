@@ -1,6 +1,7 @@
 name: Save approved videos to Drive
 # Push clipper/drivejobs/<name>.json {"folder","sub","files":[{"name","url","sha256"}]}: saves finished edits to
-# <stream archive folder>/<folder>/<sub>/ in Colton's Drive. NOT "Daily Clips": the Mac poster auto-posts what it finds there.
+# <stream archive folder>/<folder>/<sub>/ in Colton's Drive. "Daily Clips" only when Colton asks for an edit to be scheduled
+# (the Mac poster auto-posts what it finds there); then also add {"name":"<same>.txt","text":"<caption>"}.
 on:
   push:
     branches: [clipper]
@@ -31,6 +32,8 @@ jobs:
           j = json.load(open(sys.argv[1])); os.makedirs("out"); paths = []
           for x in j["files"]:
               p = os.path.join("out", os.path.basename(x["name"]))
+              if "text" in x:   # inline caption file (<name>.txt for the Mac poster)
+                  open(p, "w").write(x["text"]); paths.append(p); continue
               data = urllib.request.urlopen(urllib.request.Request(x["url"], headers={"User-Agent": "Mozilla/5.0"}), timeout=120).read()
               if hashlib.sha256(data).hexdigest() != x["sha256"]: raise SystemExit("checksum mismatch: " + x["name"])
               open(p, "wb").write(data); paths.append(p)
