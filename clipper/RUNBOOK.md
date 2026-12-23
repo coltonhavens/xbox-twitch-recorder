@@ -974,3 +974,4 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
 - One a day, vertical, full plays (one kill is fine), any kill type: snipes, throwing knives, snowballs, pistols. Ledger key "rankit" tracks used plays.
 - Rank It 1 built Dec 23 (Shipment snipes), not posted yet.
 - The Dec 22 "collateral" on Shipment (VOD 2958328566 ~789) is NOT a collateral: scoped kill (ammo 7>6) then a hip shot kill (6>5) = DOUBLE KILL.
+- ONE TAKE RULE (Colton Dec 23, after the cinematic tests): "you're skipping darkness into the next clip, which doesn't allow my brain to know that it's all in the same clip". Inside one play: never cut to black, never skip time, no title cards between kills. Only speed ramps (slow-mo, short fast-forward through dead running) and in-place freezes. Black/titles only after the play ends. Builder: gamehype/oneshot_styles/cine2.py take().

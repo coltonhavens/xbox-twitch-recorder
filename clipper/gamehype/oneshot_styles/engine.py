@@ -144,7 +144,8 @@ def wav(path):
 def mono2(x): return np.stack([x, x], 1).astype(np.float32) if x.ndim == 1 else x
 def add(buf, x, t, g=1.0):
     x = mono2(x); i = int(t * SR)
-    if i >= len(buf): return
+    if i < 0: x = x[-i:]; i = 0
+    if i >= len(buf) or len(x) == 0: return
     j = min(len(buf), i + len(x)); buf[i:j] += x[:j - i] * g
 def lowpass_window(x, t0, t1, fc, sr=SR):
     i0, i1 = int(t0 * sr), int(t1 * sr); sos = butter(2, fc, "low", fs=sr, output="sos")

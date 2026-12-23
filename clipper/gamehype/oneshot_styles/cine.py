@@ -291,5 +291,6 @@ def c5():
         return gamebuf(game, dur, 0.8) + mus + stack(dur, L)
     return E.render(tl.p, fx, out("C5_whip_and_roll.mp4"), audio)
 
-for v in WANT:
-    d = globals()[v](); print(v, round(d, 2), "s")
+if __name__ == "__main__":
+    for v in WANT:
+        d = globals()[v](); print(v, round(d, 2), "s")
