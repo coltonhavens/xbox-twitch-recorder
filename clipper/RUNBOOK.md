@@ -968,3 +968,9 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
   Separate scope-ins per kill + one bullet per kill + zero misses (mag count proves it) beats a fast spray triple or a collateral. Same tier: the Paris Domination three-snipe TRIPLE KILL (VOD 2959549470 ~75-79).
 - 5-style test built on that clip (VOD 2958328566, fetch window 828-850; shots 9.176/12.045/14.047, ammo 6>5>4>3, banner 17.74):
   gamehype/oneshot_styles/ (engine.py = dopamine stack renderer, styles.py v1..v5). HeyGen voices: Wade (announcer), Lewis (color). Waiting on Colton's pick.
+
+## RANK IT = DAILY VIDEO (Colton, Dec 23 2026: "v4 is super fun... the others feel cheesy and lame... let's try making a video a day doing just that")
+- Skill: clipper/gamehype/SKILL_rank-it.md (sent to Colton as mrhype420-rank-it). Builder: gamehype/oneshot_styles/rankit.py config.json OUT.mp4.
+- One a day, vertical, full plays (one kill is fine), any kill type: snipes, throwing knives, snowballs, pistols. Ledger key "rankit" tracks used plays.
+- Rank It 1 built Dec 23 (Shipment snipes), not posted yet.
+- The Dec 22 "collateral" on Shipment (VOD 2958328566 ~789) is NOT a collateral: scoped kill (ammo 7>6) then a hip shot kill (6>5) = DOUBLE KILL.

@@ -3443,5 +3443,32 @@
   "file": "clipper/scan_results/2026-12-15_backfill.json",
   "run": "Actions run 49442276328 (artifacts scan-<vod> with contact sheets, kept 14 days)",
   "note": "Automatic candidates from banner/medal scan of 50 streams (Nov 16 - Dec 14, 70 h). NOT verified: check every one by eye (sheet + kill feed) before clipping; then mark verified/used_in. Counts per entry can be off by one (two downs at once, or a teammate's line). 2026-12-20: every triple-or-better candidate in both pool files was fetched and checked by eye on Dec 17-18 (fetchjobs 2026-12-17_triples + 2026-12-18_multikill_montages); the 12 real ones are in the Dec 18 TRIPLE KILL MONTAGE (used within 2 weeks), the rest were not real tight triples. No unused verified pool triple is left until a new stream is scanned."
- }
+ },
+ "rankit": [
+  {
+   "date": "2026-12-23",
+   "theme": "Shipment snipes (MW4 Domination, VOD 2958328566)",
+   "status": "built, not posted",
+   "panels": [
+    {
+     "vod": "2958328566",
+     "a": 688.2,
+     "b": 692.0,
+     "note": "3 snipes in 2 s, ammo 7>4"
+    },
+    {
+     "vod": "2958328566",
+     "a": 788.4,
+     "b": 793.6,
+     "note": "scoped kill then hip shot (not a collateral), ammo 7>5"
+    },
+    {
+     "vod": "2958328566",
+     "a": 836.6,
+     "b": 842.8,
+     "note": "3 quickscopes, KINGSLAYER, ammo 6>3"
+    }
+   ]
+  }
+ ]
 }

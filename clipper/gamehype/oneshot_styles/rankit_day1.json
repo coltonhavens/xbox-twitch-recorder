@@ -1,0 +1,5 @@
+{"title":"RANK THESE","sub":"Same game. Same sniper. Which one?",
+ "panels":[
+  {"src":"/home/claude/work/oneshot_test/raw/p1_shipment_triple_2s.mp4","a":10.2,"b":14.0,"keys":[11.28,12.18,13.2],"label":"3 SNIPES IN 2 SECONDS"},
+  {"src":"/home/claude/work/oneshot_test/raw/p2_shipment_collateral.mp4","a":10.4,"b":15.6,"keys":[11.44,14.88],"label":"SCOPED, THEN HIP SHOT"},
+  {"src":"/home/claude/work/oneshot_test/raw/p3_shipment_qs_kingslayer_triple.mp4","a":8.6,"b":14.8,"keys":[9.176,12.045,14.047],"label":"3 QUICKSCOPES, 0 MISSES"}]}
