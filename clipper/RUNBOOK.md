@@ -989,3 +989,6 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
 - Clean unused MP sniper plays are nearly gone (checked Dec 23: VOD 2945830890's scanner "triples/quad" are AR/SMG fights with deaths, not usable).
   New streams are the main source now; if a day has no 3 clean plays, skip that day and say so (never pad).
 - After day 5: read views and retention per style (GHL get-posts insights / platform stats) and report which did best.
+- CAPTIONS for the K5/K3 videos (Colton Dec 23): always ask them to watch to the end AND to comment, sniper-lover angle. Examples:
+  "Sniping was my first love. Watch till the last one and rate it 1 to 10 in the comments." /
+  "If you love sniping clips, watch to the end and rate the last one 1 to 10." Vary the line daily, keep the end + comment ask.
