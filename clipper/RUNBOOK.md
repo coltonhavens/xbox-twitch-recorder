@@ -910,3 +910,11 @@ the TRIPLE KILL logo so people know the game called it a triple kill."
 - KILL STREAK COUNTER MUST RESET ON EVERY DEATH (Colton Dec 22): deaths come from "KILLED BY" OCR + the killer's death cards, AND every
   "1ST KILL" card means he died after his previous kill (add a reset before that kill if no death was found). The counter's cut points
   include the death times, not just the kills. Check a few resets on frames before delivering (0 right before each new life's first kill).
+
+## SKILL PLAY EDITS (Dec 23 2026, Colton: "we need more stuff that shows my skill play")
+- SKILL FILTER on every clip: on-screen multi-kill, streak earned/working, rare medal, clutch or hard shot. No "just streaming" clips.
+- New style STREAK RUN: one life, spawn to payoff streak to VICTORY. Tool: gamehype/streak_run.py (cuts it from a journey edit).
+  First one: Dec 22 Shipment final life (10 straight -> GUNSHIP -> 16 gunship kills), 99 s, w/mc/sr/sr_16_cta.mp4 + sr_V_cta.mp4.
+- Style MULTI-KILL ONLY: doubles/triples+ only, game medal visible, match cuts.
+- Full rules: gamehype/SKILL_cod-skill-play-edits.md
+- 70-kill journey posted Dec 23 ~01:21 UTC to TikTok @mrhype4208 + IG @mrhype_420 reel via GHL. YouTube needs the Mac command (title).
