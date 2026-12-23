@@ -1,0 +1,260 @@
+{
+ "vod": "2958577219",
+ "pieces": [
+  [
+   2628.0,
+   2631.0
+  ],
+  [
+   2642.0,
+   2645.0
+  ],
+  [
+   2665.5,
+   2668.5
+  ],
+  [
+   2683.5,
+   2686.5
+  ],
+  [
+   2690.5,
+   2693.5
+  ],
+  [
+   2706.0,
+   2709.0
+  ],
+  [
+   2713.0,
+   2719.0
+  ],
+  [
+   2729.0,
+   2732.3
+  ],
+  [
+   2739.6,
+   2742.0
+  ],
+  [
+   2745.4,
+   2749.2
+  ]
+ ],
+ "title": "Killed 7 times by\nTHE SAME 3 GUYS",
+ "setup": "84 seconds on one rooftop...",
+ "setup_until": 1.5,
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "#1 BOBBY",
+   "s": 2629.7,
+   "e": 2630.9,
+   "spk": "callout"
+  },
+  {
+   "w": "#2 DIXIN",
+   "s": 2643.7,
+   "e": 2644.9,
+   "spk": "callout"
+  },
+  {
+   "w": "#3 BOBBY AGAIN",
+   "s": 2667.2,
+   "e": 2668.4,
+   "spk": "callout"
+  },
+  {
+   "w": "#4 BOBBY AGAIN",
+   "s": 2685.2,
+   "e": 2686.4,
+   "spk": "callout"
+  },
+  {
+   "w": "#5 AMBUSH",
+   "s": 2692.2,
+   "e": 2693.4,
+   "spk": "callout"
+  },
+  {
+   "w": "#6 AMBUSH AGAIN",
+   "s": 2707.7,
+   "e": 2708.9,
+   "spk": "callout"
+  },
+  {
+   "w": "#7 AMBUSH AGAIN",
+   "s": 2714.7,
+   "e": 2716.6,
+   "spk": "callout"
+  },
+  {
+   "w": "that",
+   "s": 2716.92,
+   "e": 2717.08,
+   "spk": "me"
+  },
+  {
+   "w": "shotgun",
+   "s": 2717.08,
+   "e": 2717.44,
+   "spk": "me"
+  },
+  {
+   "w": "is",
+   "s": 2717.44,
+   "e": 2717.74,
+   "spk": "me"
+  },
+  {
+   "w": "working",
+   "s": 2717.74,
+   "e": 2718.38,
+   "spk": "me"
+  },
+  {
+   "w": "me",
+   "s": 2718.38,
+   "e": 2718.8,
+   "spk": "me"
+  },
+  {
+   "w": "GOT BOBBY BACK!",
+   "s": 2730.8,
+   "e": 2731.9,
+   "spk": "callout"
+  },
+  {
+   "w": "TWO!",
+   "s": 2740.8,
+   "e": 2741.6,
+   "spk": "callout"
+  },
+  {
+   "w": "GOT AMBUSH BACK!",
+   "s": 2746.54,
+   "e": 2747.6,
+   "spk": "callout"
+  },
+  {
+   "w": "AND DIXIN! ALL 3!",
+   "s": 2747.74,
+   "e": 2749.1,
+   "spk": "callout"
+  }
+ ],
+ "moods": [
+  [
+   2628.0,
+   2629.8,
+   "calm"
+  ],
+  [
+   2629.8,
+   2631.0,
+   "sad"
+  ],
+  [
+   2642.0,
+   2643.8,
+   "calm"
+  ],
+  [
+   2643.8,
+   2645.0,
+   "sad"
+  ],
+  [
+   2665.5,
+   2667.3,
+   "calm"
+  ],
+  [
+   2667.3,
+   2668.5,
+   "sad"
+  ],
+  [
+   2683.5,
+   2685.3,
+   "calm"
+  ],
+  [
+   2685.3,
+   2686.5,
+   "sad"
+  ],
+  [
+   2690.5,
+   2692.3,
+   "calm"
+  ],
+  [
+   2692.3,
+   2693.5,
+   "sad"
+  ],
+  [
+   2706.0,
+   2707.8,
+   "calm"
+  ],
+  [
+   2707.8,
+   2709.0,
+   "sad"
+  ],
+  [
+   2713.0,
+   2714.6,
+   "calm"
+  ],
+  [
+   2714.6,
+   2719.0,
+   "sad"
+  ],
+  [
+   2729.0,
+   2730.8,
+   "calm"
+  ],
+  [
+   2730.8,
+   2732.3,
+   "rage"
+  ],
+  [
+   2739.6,
+   2742.0,
+   "shocked"
+  ],
+  [
+   2745.4,
+   2746.5,
+   "calm"
+  ],
+  [
+   2746.5,
+   2749.2,
+   "laugh"
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 2748.0,
+   "t1": 2749.15,
+   "box": "feed"
+  }
+ ],
+ "boost": [
+  [
+   2716.1,
+   2718.95
+  ]
+ ],
+ "name": "test_context_same_3_guys",
+ "caption": "Killed 7 times by the same 3 guys. Next life I got all 3 back. Play with me: mrhype420.com #callofduty #mw4 #mrhype420 #codclips #gaming",
+ "meaning": "Context re-edit test (Colton Dec 23). VOD 2958577219 rooftop Domination: deaths read by eye on KILLED BY cards: Bobby Shmurda 2630/2667.5/2685.5, Dixin Syder 2644, Ambush44 2692.5/2708/2715 (hits 6,7,1). Next life: axe Bobby 2730.93, sniper Moosed 2740.93, shotgun Ambush44 2746.67, Dixin Syder 2747.87."
+}

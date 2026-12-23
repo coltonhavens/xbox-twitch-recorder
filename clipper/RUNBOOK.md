@@ -938,3 +938,6 @@ Rules (on top of the SKILL FILTER in gamehype/SKILL_cod-skill-play-edits.md):
 5. Montage Monday is gone: Monday is just the best clips. Fewer clips that pass these rules beat 3-5 weak ones; if only 1-2 pass, make 1-2 and say so.
 6. In the nightly report, give each clip's story in one line (setup -> payoff). If you can't write it, don't make the clip.
 STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put it in Daily Clips/2026-12-23 (+ .txt caption) for the Mac poster.
+- Context test Dec 23 (gamehype/context_tests/same_3_guys.json, not posted): the shotgun clip re-done with its context. Reading every KILLED BY card in the
+  84 s before it showed 7 deaths to 3 players (Bobby x3, Dixin x1, Ambush44 x3), and the next life he killed all 3. That's the story the old
+  clip missed. Method: OCR "KILLED BY" at 2 fps, then read the killer names by eye from crops; callouts "#N NAME (AGAIN)" (max ~16 chars or they overflow).
