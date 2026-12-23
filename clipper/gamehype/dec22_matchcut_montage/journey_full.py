@@ -43,7 +43,7 @@ def counters(a,sp,LEN,fixed=None):
     life=lambda t: sum(1 for k in ALL if max([x for x in DD if x<t],default=0)<k<=t); game=lambda t: sum(1 for k in ALL if k<=t)
     if fixed is not None: cuts=[(0,LEN,fixed)]
     else:
-        ts=sorted({0.0,LEN}|{(k-a)/sp for k in ALL if 0<(k-a)/sp<LEN}); cuts=[(x,y,a+(x+y)/2*sp) for x,y in zip(ts,ts[1:])]
+        ts=sorted({0.0,LEN}|{(k-a)/sp for k in ALL+DD if 0<(k-a)/sp<LEN}); cuts=[(x,y,a+(x+y)/2*sp) for x,y in zip(ts,ts[1:])]
     s=(f",drawbox=x=1560:y=130:w=330:h=230:color=black@0.55:t=fill,drawtext=fontfile={FONT}:text='KILL STREAK':x=1725-tw/2:y=140:fontsize=34:fontcolor=white")
     for x,y,t in cuts:
         en=f"enable='between(t,{x:.3f},{y:.3f})'"

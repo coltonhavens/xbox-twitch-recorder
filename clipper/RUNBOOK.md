@@ -907,3 +907,6 @@ the TRIPLE KILL logo so people know the game called it a triple kill."
 - A piece in a triple-kill montage must include the game's own TRIPLE KILL (or better) medal on screen. No medal visible = not in the montage.
 - Pick the BEST triples (fast, enemies visible, his voice/medal), not just any feed-counted three. More clips is better (he has plenty).
 - He'd like a stronger triple montage later (not urgent; the posted one stays up).
+- KILL STREAK COUNTER MUST RESET ON EVERY DEATH (Colton Dec 22): deaths come from "KILLED BY" OCR + the killer's death cards, AND every
+  "1ST KILL" card means he died after his previous kill (add a reset before that kill if no death was found). The counter's cut points
+  include the death times, not just the kills. Check a few resets on frames before delivering (0 right before each new life's first kill).
