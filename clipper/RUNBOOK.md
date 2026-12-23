@@ -952,3 +952,15 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
 - Still no stream newer than Dec 16; Twitch now lists only 2960082655 (mic off, singles: mined). Every preview needs a fetch-windows job (~4 min).
 - Story hunt via transcript lines ("same guy", "same team", "again") + KILLED BY cards: 2954745284 ~822 and 2958962421 ~4360 have no revenge/punchline on screen (see ledger notes). 0 clips made: nothing passed the context rule.
 - Warzone feed lines scroll: read them from a 420x260 crop at (0,300) on 720p frames, 2 fps, not a fixed 60 px strip.
+
+## ONE-SHOT DOPAMINE MONTAGES (Colton, Dec 23 2026: "one shot clips and triple or double kills with a one shot are the entire reason I even play... I should want to binge watch these... create the most dopamine effect for each video clip")
+- Pool: ONLY clean one-shot kills / one-shot downs (and doubles/triples where every kill is one shot). Must SEE one bullet + hitmarker + feed/DOWNED banner. Vet every clip by eye. No blurry stretches, no posted clips.
+- Every clip gets the DOPAMINE STACK (tension -> release -> reward):
+  1. Tension 0.6-1.0 s before the shot: music low-pass sweep + riser, slight slow-down (100% -> 70%), vignette closes, game audio ducks. Nothing else happening.
+  2. Release ON the beat drop: speed ramp to 30% on impact then back to 100%, 2-4 frame freeze, 1-frame white flash, 2-frame RGB split, punch-in 115% easing out, decaying screen shake.
+  3. Reward layers (sound first): boosted real gunshot + sub-bass hit + reward chime on the hitmarker + whoosh into the next clip. Game's own medal/banner enlarged (never our own fake medal). Kill-feed magnifier. Counter ticks with a pop.
+  4. One-word 3D pop ("ONE TAP", "NO SCOPE", "DOUBLE") only if true on screen. His real hype line beats any announcer.
+  5. Zero dead air: next payoff within ~2 s. Hard cut everything between.
+  6. Variable reward: not every clip gets the full stack. Every 4th-5th gets a bigger one (longer slow-mo, double replay, crowd roar). Best clip last, end loops back to the first shot.
+- Five styles (pick per test): 1 ONE TAP Counter (beat-synced, counter, loop), 2 Slow Truth (real speed then 0.25x replay with tracer), 3 The Ladder (singles -> doubles -> triples -> quad, tier cards), 4 Rank It (side by side, comment LEFT/RIGHT, bracket), 5 Hype Broadcast (scorebug, replays, two HeyGen announcer voices, cartoon).
+- HeyGen: announcer voice lines only, short, never imitate a real person.
