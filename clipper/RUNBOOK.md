@@ -977,3 +977,15 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
 - ONE TAKE RULE (Colton Dec 23, after the cinematic tests): "you're skipping darkness into the next clip, which doesn't allow my brain to know that it's all in the same clip". Inside one play: never cut to black, never skip time, no title cards between kills. Only speed ramps (slow-mo, short fast-forward through dead running) and in-place freezes. Black/titles only after the play ends. Builder: gamehype/oneshot_styles/cine2.py take().
 - Colton's picks (Dec 23): K5 roll + flare is the favorite, K3 heartbeat (blurred/grey until the shot, color snaps back) second: "makes it easier to see what is happening". Don't write "no misses" on screen, the picture shows it.
   3-play test: gamehype/oneshot_styles/cine3.py (combined source + plays json; canyon double VOD 2958701826 ~380, Paris triple 2959549470 ~75, Shipment quickscope triple 2958328566 ~837). Plays join with a whip (K5) or a hard cut (K3).
+
+## K5 / K3 STYLE TEST: 10 VIDEOS (Colton, Dec 23 2026: "make and post 10 videos total using each style... one video a day of each... if they both work after 10 videos we will just keep doing both")
+- Each day: ONE set of 3 clean plays (one-shot kills/downs, multi-kills best, separate maps if possible), cut twice: K5 roll + flare and K3 heartbeat.
+  Builder: gamehype/oneshot_styles/cine3.py (combined source + plays.json; env HEADLINE, TAG, COMB_LEN, CTA=1 -> *_final.mp4 with the mrhype420.com card).
+  Branding: white headline box top (short hook, true), green "MrHype420" + "PLAY WITH ME: MRHYPE420.COM" bottom bar, cta.py end card. No "no misses" text.
+- Posting: automatic, Colton chose it. Upload to Higgsfield (media_upload + PUT with If-None-Match: * + media_confirm), then a drivejob into
+  "Daily Clips/<date>/" with a .txt caption per video: the Mac poster schedules it to @mrhype4208 / @mrhype_420 / MRHYPE 420. File names start
+  style_test_dayN_k5_... / _k3_... so the results can be compared. Log in ledger.json "style_test".
+- Day 1 (Dec 23): canyon double (2958701826 ~380) + Shipment 3 snipes in 2 s + Shipment quickscope triple. Headline "WATCH THE LAST ONE".
+- Clean unused MP sniper plays are nearly gone (checked Dec 23: VOD 2945830890's scanner "triples/quad" are AR/SMG fights with deaths, not usable).
+  New streams are the main source now; if a day has no 3 clean plays, skip that day and say so (never pad).
+- After day 5: read views and retention per style (GHL get-posts insights / platform stats) and report which did best.

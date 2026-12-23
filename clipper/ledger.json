@@ -3468,7 +3468,42 @@
      "b": 842.8,
      "note": "3 quickscopes, KINGSLAYER, ammo 6>3"
     }
-   ]
+   ],
+   "note": "plays 1 and 3 also used in style_test day 1"
   }
- ]
+ ],
+ "style_test": {
+  "started": "2026-12-23",
+  "plan": "10 videos: 5 days x (K5 roll+flare, K3 heartbeat), same 3 plays per day, posted via Daily Clips (Mac poster). Compare views/retention after day 5; if both work keep both (Colton).",
+  "days": [
+   {
+    "day": 1,
+    "date": "2026-12-23",
+    "files": [
+     "style_test_day1_k5_roll_flare.mp4",
+     "style_test_day1_k3_heartbeat.mp4"
+    ],
+    "plays": [
+     {
+      "vod": "2958701826",
+      "a": 378.0,
+      "b": 385.5,
+      "note": "canyon sniper double, DOUBLE KILL"
+     },
+     {
+      "vod": "2958328566",
+      "a": 687.9,
+      "b": 692.5,
+      "note": "Shipment 3 snipes in 2 s"
+     },
+     {
+      "vod": "2958328566",
+      "a": 836.6,
+      "b": 846.5,
+      "note": "Shipment 3 quickscopes, KINGSLAYER, TRIPLE KILL"
+     }
+    ]
+   }
+  ]
+ }
 }

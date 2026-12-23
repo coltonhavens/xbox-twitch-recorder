@@ -12,7 +12,23 @@ sys.argv = [sys.argv[0], COMB, OUTD]          # cine.py reads argv at import
 import cine as C
 from cine import E, TL, FR, SR, roll, flare, whip, edge_blur, heartbeat, breath, ring, sub_drop, stack, gamebuf, lp
 PLAYS = json.load(open(PJ))
-E.load(COMB, 0, 28.0)
+HEAD = os.environ.get("HEADLINE", "")
+from PIL import Image, ImageDraw
+def headline_box(txt):
+    f = E.font(E.POPP, 64); lines = txt.split("|"); ws = [f.getlength(l) for l in lines]
+    w = int(max(ws) + 80); h = 40 + 80 * len(lines)
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, w - 1, h - 1], 28, fill=(255, 255, 255, 245))
+    for i, l in enumerate(lines): d.text(((w - ws[i]) / 2, 22 + 80 * i), l, font=f, fill=(0, 0, 0, 255))
+    return im
+BRAND = []
+if HEAD: BRAND.append((headline_box(HEAD), 540, 150, 1.0))
+BRAND += [(E.text3d("MrHype420", 86, (40, 220, 90), depth=6, stroke=5), 540, 1715, 1.0),
+          (E.flat("PLAY WITH ME: MRHYPE420.COM", 42, E.WHT), 540, 1830, 1.0)]
+def brand(e):
+    e["overlays"] = e.get("overlays", []) + BRAND; return e
+E.load(COMB, 0, float(os.environ.get("COMB_LEN", "28")) + 0.5)
+TAG = os.environ.get("TAG", "")
 
 def plays_tl(tl, tens, tens_sp, post, post_sp, gap_sp, run_sp, hold=0.35):
     for k, p in enumerate(PLAYS):
@@ -22,8 +38,11 @@ def plays_tl(tl, tens, tens_sp, post, post_sp, gap_sp, run_sp, hold=0.35):
             tl.play(s - tens, s, tens_sp); tl.mark(f"imp{k}_{i}")
             tl.play(s, s + post, post_sp); t = s + post
         tl.play(t, S[-1] + 0.6); tl.mark(f"run{k}")
-        tl.play(S[-1] + 0.6, p["ban"] - 0.12, run_sp); tl.play(p["ban"] - 0.12, p["ban"])
-        tl.mark(f"ban{k}"); tl.freeze(p["ban"], hold); tl.play(p["ban"], p["ban"] + 0.4); tl.mark(f"end{k}")
+        if p.get("ban"):
+            tl.play(S[-1] + 0.6, p["ban"] - 0.12, run_sp); tl.play(p["ban"] - 0.12, p["ban"])
+            tl.mark(f"ban{k}"); tl.freeze(p["ban"], hold); tl.play(p["ban"], p["ban"] + 0.4)
+        else: tl.play(S[-1] + 0.6, S[-1] + 0.9); tl.mark(f"ban{k}")
+        tl.mark(f"end{k}")
     return [tl.m[f"imp{k}_{i}"] for k, p in enumerate(PLAYS) for i in range(len(p["shots"]))]
 
 def out(n): os.makedirs(OUTD, exist_ok=True); return os.path.join(OUTD, n)
@@ -49,7 +68,7 @@ def m5():
                 e["zoom"] = 1 + 0.15 * math.exp(-dt / 0.15); e["rgb"] = int(10 * math.exp(-dt / 0.1))
             if 0 <= dt < 0.05: e["flash"] = 0.5
         e["post"] = lambda m, w=wp, r=rl, f=fl: flare(roll(whip(m, w), r), f)
-        return e
+        return brand(e)
     def audio(game, dur):
         m = E.wav(E.CL + "/music/phonk_1.mp3"); st = 13.77 - last; mus = np.zeros((int(dur * SR) + 1, 2), np.float32)
         seg = m[int(max(0, st) * SR):]; o = int(max(0, -st) * SR); nn = min(len(seg), len(mus) - o); mus[o:o + nn] = seg[:nn]
@@ -61,7 +80,7 @@ def m5():
         for j in joins: L.append((E.sfx_whoosh(0.35), j - 0.18, 1.2))
         for k in range(n): L.append((E.sfx_whoosh(0.4), M[f"run{k}"], 0.6))
         return gamebuf(game, dur, 0.8) + mus * 0.32 + stack(dur, L)
-    return E.render(tl.p, fx, out("M5_roll_flare_3_plays.mp4"), audio)
+    return E.render(tl.p, fx, out(f"M5_roll_flare{TAG}.mp4"), audio)
 
 def m3():
     tl = TL(); imps = plays_tl(tl, 0.15, 0.5, 0.4, 0.35, 1.0, 2.5); M = tl.m; n = len(PLAYS)
@@ -81,7 +100,7 @@ def m3():
             dt = t - x
             if 0 <= dt < 0.08: e["flash"] = 0.55
             if 0 <= dt < 0.5: e["zoom"] = 1 + 0.1 * math.exp(-dt / 0.15); e["shake"] = (10 * math.exp(-dt / 0.1) * math.sin(dt * 90), 8 * math.exp(-dt / 0.1) * math.cos(dt * 70))
-        return e
+        return brand(e)
     def audio(game, dur):
         g = gamebuf(game, dur, 1.0); muff = lp(g, 450) * 0.55
         mask = np.ones(len(g), np.float32)
@@ -91,7 +110,11 @@ def m3():
         L = [(heartbeat(bpm, dur - 0.5), 0, 1.0)]
         for x in imps: L += [(breath(0.9), x - 1.0, 0.8), (ring(1.4), x + 0.02, 1.0), (sub_drop(0.9), x, 0.7)]
         return muff * mask + g * (1 - mask) * 1.1 + stack(dur, L)
-    return E.render(tl.p, fx, out("M3_heartbeat_3_plays.mp4"), audio)
+    return E.render(tl.p, fx, out(f"M3_heartbeat{TAG}.mp4"), audio)
 
+sys.path.insert(0, E.CL + "/gamehype"); import cta
 for v in WANT:
     d = globals()[v](); print(v, round(d, 2), "s")
+    if os.environ.get("CTA"):
+        f = out(f"{'M5_roll_flare' if v == 'm5' else 'M3_heartbeat'}{TAG}.mp4"); cta.do(f, True, add_tag=False)
+        os.replace(f.replace(".mp4", "_cta.mp4"), f.replace(".mp4", "_final.mp4"))
