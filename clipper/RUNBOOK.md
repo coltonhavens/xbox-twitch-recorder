@@ -1,3 +1,5 @@
+# READ FIRST: clipper/SKILL_clip-needs-context.md (every clip needs a setup -> payoff story, Colton Dec 23 2026).
+
 # MrHype420 daily clipper — runbook for the daily Claude run
 
 Goal: **5 new vertical Call of Duty clips per day** from Colton's Twitch streams (twitch.tv/mrhype420),
