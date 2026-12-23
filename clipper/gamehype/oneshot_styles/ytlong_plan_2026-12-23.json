@@ -1,0 +1,15 @@
+{"plays":[
+ {"src":"/home/claude/work/yt/raw/h_frosty_collat_4351.mp4","a":7.9,"b":10.0,"shots":[8.48],"hook":true,"hook_text":"ONE BULLET. THREE KILLS."},
+ {"src":"/home/claude/work/oneshot_test/raw/p7_rooftops_single.mp4","a":7.7,"b":9.9,"shots":[8.98],"title":"MW4 SIGNAL 50 SNIPER MONTAGE","chapter":"ONE SHOT. ONE KILL.","chapter_sub":"Signal 50 quickscopes"},
+ {"src":"/home/claude/work/oneshot_test/raw/p6_canyon_single.mp4","a":8.3,"b":10.4,"shots":[9.28]},
+ {"src":"/home/claude/work/k53/raw/q1_canyon_double_380.mp4","a":11.0,"b":13.5,"shots":[11.945,12.813],"ban":16.5},
+ {"src":"/home/claude/work/oneshot_test/raw/p2_shipment_collateral.mp4","a":10.4,"b":15.4,"shots":[11.44,14.88]},
+ {"src":"/home/claude/work/yt/raw/e_canyon_triple_352.mp4","a":8.4,"b":13.7,"shots":[9.18,11.18,13.31],"chapter":"TRIPLE KILLS","chapter_sub":"three snipes, one life"},
+ {"src":"/home/claude/work/yt/raw/f_frosty_triple_4222.mp4","a":8.8,"b":16.6,"shots":[9.38,12.55,16.05]},
+ {"src":"/home/claude/work/oneshot_test/raw/p1_shipment_triple_2s.mp4","a":10.2,"b":13.9,"shots":[11.28,12.18,13.2]},
+ {"src":"/home/claude/work/oneshot_test/raw/p4_dom_three_snipes.mp4","a":10.7,"b":15.8,"shots":[11.645,13.714,15.115],"ban":18.8},
+ {"src":"/home/claude/work/yt/raw/j_dom_collat_379.mp4","a":7.9,"b":9.6,"shots":[8.61],"chapter":"COLLATERALS","chapter_sub":"one bullet, more than one kill"},
+ {"src":"/home/claude/work/yt/raw/i_snow_collat_2060.mp4","a":8.4,"b":10.3,"shots":[9.15]},
+ {"src":"/home/claude/work/yt/raw/h_frosty_collat_4351.mp4","a":22.1,"b":23.9,"shots":[23.02]},
+ {"src":"/home/claude/work/oneshot_test/raw/p3_shipment_qs_kingslayer_triple.mp4","a":8.55,"b":15.0,"shots":[9.176,12.045,14.047],"ban":17.74,"style":"k3","chapter":"THE BEST ONE","chapter_sub":"3 quickscopes, KINGSLAYER"}
+]}

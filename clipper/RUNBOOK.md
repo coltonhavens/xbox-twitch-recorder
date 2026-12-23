@@ -992,3 +992,15 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
 - CAPTIONS for the K5/K3 videos (Colton Dec 23): always ask them to watch to the end AND to comment, sniper-lover angle. Examples:
   "Sniping was my first love. Watch till the last one and rate it 1 to 10 in the comments." /
   "If you love sniping clips, watch to the end and rate the last one 1 to 10." Vary the line daily, keep the end + comment ask.
+
+## YOUTUBE LONG-FORM SNIPER MONTAGE, 1 A DAY (Colton, Dec 23 2026: "do this but for a full youtube video... 2 to 5 min... keyword driven SEO and AEO... 1 a day")
+- Builder: gamehype/oneshot_styles/ytlong.py plan.json OUTDIR (16:9, K5 roll + flare per play, instant REPLAY of each shot after the play at 0.3x,
+  K3 heartbeat on the finale, chapter lower-thirds, hook cold open, MrHype420 tag + PLAY WITH ME line, N2 bed, cta.py 16:9 card). Example plan: ytlong_plan_2026-12-23.json.
+- Needs ~13+ clean plays for ~2:15. First one (Dec 23) used every clean verified MP Signal 50 play on hand, so the next ones need new streams
+  (or a Warzone chapter from the verified Mosin one-shot downs in ledger "oneshots"). Never pad; skip the day and say so.
+- SEO/AEO: weapon name from the HUD (his MP sniper is the Signal 50), game "MW4 / Modern Warfare 4", what happens (quickscopes, triple kills, collaterals).
+  Title <= 90 chars with the main keyword first. Description: answer line first, chapters (first 0:00, each >= 10 s), short Q&A lines people search
+  (what sniper, what a quickscope is, what a collateral is), "Play with me: mrhype420.com", twitch.tv/MrHype420, 3 hashtags. Tags list. Thumbnail 1280x720
+  (big 2-3 word hook from the best play + "MW4 SIGNAL 50"). Map names only when sure (official list: Cachette, Coal, Lithium, Lotus, Mumbai, Munition,
+  Nautical, Reactor U92, Rooftops, Sentry, Silkworm, Transit 213, Kill Block).
+- Posted to YouTube MRHYPE 420 only (long-form) through the Mac command with the title field.
