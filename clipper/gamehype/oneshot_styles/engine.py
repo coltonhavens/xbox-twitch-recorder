@@ -204,12 +204,22 @@ def render(pieces, fx, out, audio_fn, layout="square"):
     for k, st in enumerate(ts):
         t = k / FPS; e = fx(t, st); fr = SRC.frame(st)
         if layout == "square":
-            canvas = background(fr, st)
+            canvas = np.zeros((H, W, 3), np.uint8) if e.get("bg") == "black" else background(fr, st)
             z = e.get("zoom", 1.0); sx, sy = e.get("shake", (0, 0)); cx, cy = e.get("center", (640, 360))
-            main = square_crop(fr, cx + sx, cy + sy, e.get("side", 720) / z)
+            fw, fh = e.get("frame", (1080, 1080))
+            if (fw, fh) == (1080, 1080):
+                main = square_crop(fr, cx + sx, cy + sy, e.get("side", 720) / z)
+            else:
+                ch = 720 / z; cw = ch * fw / fh
+                if cw > 1280: cw = 1280 / z; ch = cw * fh / fw
+                x0 = int(np.clip(cx + sx - cw / 2, 0, 1280 - cw)); y0c = int(np.clip(cy + sy - ch / 2, 0, 720 - ch))
+                main = cv2.resize(fr[y0c:y0c + int(ch), x0:x0 + int(cw)], (fw, fh), interpolation=cv2.INTER_CUBIC)
             main = sharpen(main, 0.45)
-            main = grade(main, e.get("grade")); main = vignette(main, e.get("vig", 0)); main = rgb_split(main, e.get("rgb", 0))
-            canvas[e.get("y0", 420):e.get("y0", 420) + 1080] = main
+            main = grade(main, e.get("grade"))
+            if e.get("post"): main = e["post"](main)
+            main = vignette(main, e.get("vig", 0)); main = rgb_split(main, e.get("rgb", 0))
+            y0 = e.get("y0", (H - fh) // 2); canvas[y0:y0 + fh] = main
+            if e.get("bars"): canvas[:e["bars"]] = 0; canvas[H - e["bars"]:] = 0
         else:
             canvas = e["compose"](fr, st, t)
         for m in e.get("mags", []): magnifier(canvas, SRC.frame(m.get("src_t", st)), m["box"], m["dst"], m["w"], m.get("border", (0, 214, 255)))
