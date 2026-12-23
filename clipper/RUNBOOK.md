@@ -947,3 +947,8 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
 - Colton on the caption: lead with the feeling, not the play-by-play ("When payback feels good", not "killed by Bobby and 3 guys several times").
   Headline + caption now "When payback / FEELS GOOD"; the deaths stay as on-screen callouts. Relatable meme-style captions ("When ...") for story clips.
 - upload_to_drive.py now REPLACES a same-name file whose size changed (fixed captions / re-edits), instead of adding a second file with the same name.
+
+## NIGHTLY NOTES Dec 23
+- Still no stream newer than Dec 16; Twitch now lists only 2960082655 (mic off, singles: mined). Every preview needs a fetch-windows job (~4 min).
+- Story hunt via transcript lines ("same guy", "same team", "again") + KILLED BY cards: 2954745284 ~822 and 2958962421 ~4360 have no revenge/punchline on screen (see ledger notes). 0 clips made: nothing passed the context rule.
+- Warzone feed lines scroll: read them from a 420x260 crop at (0,300) on 720p frames, 2 fps, not a fixed 60 px strip.
