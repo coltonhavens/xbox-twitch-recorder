@@ -1,0 +1,67 @@
+{
+ "vertical": true,
+ "drop_at": 1.0,
+ "headline": "WATCH TILL THE END",
+ "plays": [
+  {
+   "src": "/home/claude/work/tk/st/s_2955990978_3936.mp4",
+   "a": 11.4,
+   "b": 12.3,
+   "shots": [
+    11.85
+   ],
+   "hook": true,
+   "hook_text": "3 KNIVES. 4 SECONDS.",
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/tk/st/s_2951673665_2618.mp4",
+   "a": 7.0,
+   "b": 10.9,
+   "shots": [
+    7.95,
+    10.3
+   ],
+   "title": "MW4 THROWING KNIFE STREAKS",
+   "chapter": "KNIFE STREAKS",
+   "chapter_sub": "knife after knife, one life",
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/tk/st/s_2956337061_2548.mp4",
+   "a": 7.4,
+   "b": 15.0,
+   "shots": [
+    8.14,
+    11.98,
+    14.28
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/tk/st/s_2955990978_3936.mp4",
+   "a": 7.0,
+   "b": 12.6,
+   "shots": [
+    7.98,
+    10.38,
+    11.85
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/tk/st/s_2951673665_5543.mp4",
+   "a": 7.0,
+   "b": 19.3,
+   "shots": [
+    8.14,
+    13.28,
+    17.65,
+    18.56
+   ],
+   "chapter": "THE LONGEST RUN",
+   "chapter_sub": "4 knives, one life",
+   "replay": false
+  }
+ ]
+}
