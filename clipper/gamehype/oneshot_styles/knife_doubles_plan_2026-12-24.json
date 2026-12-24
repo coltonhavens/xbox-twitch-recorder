@@ -1,0 +1,45 @@
+{
+ "vertical": true,
+ "drop_at": 1.0,
+ "headline": "WATCH TILL THE END",
+ "plays": [
+  {
+   "src": "/home/claude/work/tk/st/s_2951673665_2618.mp4",
+   "a": 8.4,
+   "b": 11.6,
+   "shots": [
+    9.7,
+    10.7
+   ],
+   "hook": true,
+   "hook_text": "TWO KNIVES. TWO KILLS.",
+   "title": "MW4 THROWING KNIFE DOUBLE KILLS",
+   "replay": true,
+   "replay_after": true
+  },
+  {
+   "src": "/home/claude/work/tk/st/s_2955990978_3936.mp4",
+   "a": 7.6,
+   "b": 12.2,
+   "shots": [
+    8.8,
+    11.4
+   ],
+   "chapter": "KNIFE DOUBLES",
+   "chapter_sub": "two throws, two kills",
+   "replay": true,
+   "replay_after": true
+  },
+  {
+   "src": "/home/claude/work/tk/st/s_2951673665_5543.mp4",
+   "a": 16.6,
+   "b": 19.5,
+   "shots": [
+    17.6,
+    18.6
+   ],
+   "replay": true,
+   "replay_after": true
+  }
+ ]
+}
