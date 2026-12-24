@@ -1,0 +1,989 @@
+{
+ "vertical": false,
+ "drop_at": 1.0,
+ "music_vol": 0.2,
+ "plays": [
+  {
+   "src": "/home/claude/work/tk/st/s_2951673665_5543.mp4",
+   "a": 17.2,
+   "b": 17.8,
+   "shots": [
+    17.65
+   ],
+   "hook": true,
+   "hook_text": "THROWING KNIVES? WATCH TILL THE END",
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_11186.mp4",
+   "a": 5.34,
+   "b": 8.04,
+   "shots": [
+    7.14
+   ],
+   "replay": false,
+   "chapter": "CLOSE RANGE",
+   "chapter_sub": "in their face",
+   "title": "100+ THROWING KNIFE KILLS"
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_11373.mp4",
+   "a": 5.18,
+   "b": 7.88,
+   "shots": [
+    6.98
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_12127.mp4",
+   "a": 5.41,
+   "b": 8.11,
+   "shots": [
+    7.21
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_1334.mp4",
+   "a": 5.24,
+   "b": 7.94,
+   "shots": [
+    7.04
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_2253.mp4",
+   "a": 5.48,
+   "b": 8.18,
+   "shots": [
+    7.28
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_2512.mp4",
+   "a": 5.34,
+   "b": 8.04,
+   "shots": [
+    7.14
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_2523.mp4",
+   "a": 5.51,
+   "b": 8.21,
+   "shots": [
+    7.31
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_4038.mp4",
+   "a": 5.48,
+   "b": 8.18,
+   "shots": [
+    7.28
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_4068.mp4",
+   "a": 5.54,
+   "b": 8.24,
+   "shots": [
+    7.34
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_4712.mp4",
+   "a": 5.24,
+   "b": 7.94,
+   "shots": [
+    7.04
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_4861.mp4",
+   "a": 5.08,
+   "b": 7.78,
+   "shots": [
+    6.88
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_5630.mp4",
+   "a": 5.31,
+   "b": 8.01,
+   "shots": [
+    7.11
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_6330.mp4",
+   "a": 5.11,
+   "b": 7.81,
+   "shots": [
+    6.91
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_6716.mp4",
+   "a": 6.01,
+   "b": 8.71,
+   "shots": [
+    7.81
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_7193.mp4",
+   "a": 5.54,
+   "b": 8.24,
+   "shots": [
+    7.34
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_9097.mp4",
+   "a": 5.44,
+   "b": 8.14,
+   "shots": [
+    7.24
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2951673665_9214.mp4",
+   "a": 5.48,
+   "b": 8.18,
+   "shots": [
+    7.28
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2952625718_2287.mp4",
+   "a": 4.84,
+   "b": 7.54,
+   "shots": [
+    6.64
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2955228694_2924.mp4",
+   "a": 5.08,
+   "b": 7.78,
+   "shots": [
+    6.88
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2955990978_3004.mp4",
+   "a": 5.08,
+   "b": 7.78,
+   "shots": [
+    6.88
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2955990978_3370.mp4",
+   "a": 5.61,
+   "b": 8.31,
+   "shots": [
+    7.41
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2956101972_1877.mp4",
+   "a": 5.44,
+   "b": 8.14,
+   "shots": [
+    7.24
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2956337061_1184.mp4",
+   "a": 5.31,
+   "b": 8.01,
+   "shots": [
+    7.11
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2956337061_2548.mp4",
+   "a": 5.44,
+   "b": 8.14,
+   "shots": [
+    7.24
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2956388876_2795.mp4",
+   "a": 5.51,
+   "b": 8.21,
+   "shots": [
+    7.31
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2956388876_348.mp4",
+   "a": 5.24,
+   "b": 7.94,
+   "shots": [
+    7.04
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2957740272_3701.mp4",
+   "a": 4.78,
+   "b": 7.48,
+   "shots": [
+    6.58
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2958577219_1283.mp4",
+   "a": 5.18,
+   "b": 7.88,
+   "shots": [
+    6.98
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2958577219_2021.mp4",
+   "a": 5.34,
+   "b": 8.04,
+   "shots": [
+    7.14
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2958577219_2086.mp4",
+   "a": 5.24,
+   "b": 7.94,
+   "shots": [
+    7.04
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2958577219_2183.mp4",
+   "a": 5.31,
+   "b": 8.01,
+   "shots": [
+    7.11
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/CLOSE_MP_2959549470_269.mp4",
+   "a": 5.28,
+   "b": 7.98,
+   "shots": [
+    7.08
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_1268.mp4",
+   "a": 5.48,
+   "b": 8.18,
+   "shots": [
+    7.28
+   ],
+   "replay": false,
+   "chapter": "MID RANGE",
+   "chapter_sub": "across the room"
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_1763.mp4",
+   "a": 5.51,
+   "b": 8.21,
+   "shots": [
+    7.31
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_2574.mp4",
+   "a": 5.48,
+   "b": 8.18,
+   "shots": [
+    7.28
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_2663.mp4",
+   "a": 5.54,
+   "b": 8.24,
+   "shots": [
+    7.34
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_3270.mp4",
+   "a": 5.31,
+   "b": 8.01,
+   "shots": [
+    7.11
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_4702.mp4",
+   "a": 5.2,
+   "b": 7.9,
+   "shots": [
+    7.0
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_5382.mp4",
+   "a": 5.64,
+   "b": 8.34,
+   "shots": [
+    7.44
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_6253.mp4",
+   "a": 4.78,
+   "b": 7.48,
+   "shots": [
+    6.58
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_6289.mp4",
+   "a": 5.68,
+   "b": 8.38,
+   "shots": [
+    7.48
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_6963.mp4",
+   "a": 5.38,
+   "b": 8.08,
+   "shots": [
+    7.18
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_7742.mp4",
+   "a": 5.51,
+   "b": 8.21,
+   "shots": [
+    7.31
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_8590.mp4",
+   "a": 5.14,
+   "b": 7.84,
+   "shots": [
+    6.94
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_9114.mp4",
+   "a": 5.54,
+   "b": 8.24,
+   "shots": [
+    7.34
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_9137.mp4",
+   "a": 5.41,
+   "b": 8.11,
+   "shots": [
+    7.21
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_9153.mp4",
+   "a": 5.2,
+   "b": 7.9,
+   "shots": [
+    7.0
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_9640.mp4",
+   "a": 5.41,
+   "b": 8.11,
+   "shots": [
+    7.21
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_9776.mp4",
+   "a": 5.44,
+   "b": 8.14,
+   "shots": [
+    7.24
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2951673665_9873.mp4",
+   "a": 5.2,
+   "b": 7.9,
+   "shots": [
+    7.0
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2953821005_110.mp4",
+   "a": 5.51,
+   "b": 8.21,
+   "shots": [
+    7.31
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2954152641_1088.mp4",
+   "a": 5.48,
+   "b": 8.18,
+   "shots": [
+    7.28
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2954152641_1277.mp4",
+   "a": 5.54,
+   "b": 8.24,
+   "shots": [
+    7.34
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955228694_209.mp4",
+   "a": 5.21,
+   "b": 7.91,
+   "shots": [
+    7.01
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955228694_234.mp4",
+   "a": 5.38,
+   "b": 8.08,
+   "shots": [
+    7.18
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955228694_3426.mp4",
+   "a": 5.41,
+   "b": 8.11,
+   "shots": [
+    7.21
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955228694_462.mp4",
+   "a": 5.48,
+   "b": 8.18,
+   "shots": [
+    7.28
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_3164.mp4",
+   "a": 5.58,
+   "b": 8.28,
+   "shots": [
+    7.38
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_3186.mp4",
+   "a": 5.51,
+   "b": 8.21,
+   "shots": [
+    7.31
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_3320.mp4",
+   "a": 4.91,
+   "b": 7.61,
+   "shots": [
+    6.71
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_3328.mp4",
+   "a": 5.48,
+   "b": 8.18,
+   "shots": [
+    7.28
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_4019.mp4",
+   "a": 5.24,
+   "b": 7.94,
+   "shots": [
+    7.04
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_4062.mp4",
+   "a": 5.28,
+   "b": 7.98,
+   "shots": [
+    7.08
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_4102.mp4",
+   "a": 5.31,
+   "b": 8.01,
+   "shots": [
+    7.11
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_4196.mp4",
+   "a": 5.48,
+   "b": 8.18,
+   "shots": [
+    7.28
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_4226.mp4",
+   "a": 5.28,
+   "b": 7.98,
+   "shots": [
+    7.08
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_4504.mp4",
+   "a": 5.04,
+   "b": 7.74,
+   "shots": [
+    6.84
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_4588.mp4",
+   "a": 5.41,
+   "b": 8.11,
+   "shots": [
+    7.21
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_4828.mp4",
+   "a": 4.24,
+   "b": 6.94,
+   "shots": [
+    6.04
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2955990978_4847.mp4",
+   "a": 5.51,
+   "b": 8.21,
+   "shots": [
+    7.31
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2956101972_387.mp4",
+   "a": 5.11,
+   "b": 7.81,
+   "shots": [
+    6.91
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2956101972_441.mp4",
+   "a": 5.34,
+   "b": 8.04,
+   "shots": [
+    7.14
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2956337061_2587.mp4",
+   "a": 5.48,
+   "b": 8.18,
+   "shots": [
+    7.28
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2956337061_2611.mp4",
+   "a": 5.11,
+   "b": 7.81,
+   "shots": [
+    6.91
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2956337061_2634.mp4",
+   "a": 5.48,
+   "b": 8.18,
+   "shots": [
+    7.28
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2956388876_1931.mp4",
+   "a": 4.98,
+   "b": 7.68,
+   "shots": [
+    6.78
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2956388876_1981.mp4",
+   "a": 5.38,
+   "b": 8.08,
+   "shots": [
+    7.18
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2956388876_3151.mp4",
+   "a": 5.31,
+   "b": 8.01,
+   "shots": [
+    7.11
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2956388876_3434.mp4",
+   "a": 5.44,
+   "b": 8.14,
+   "shots": [
+    7.24
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2956388876_394.mp4",
+   "a": 5.28,
+   "b": 7.98,
+   "shots": [
+    7.08
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2958328566_446.mp4",
+   "a": 5.34,
+   "b": 8.04,
+   "shots": [
+    7.14
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2958577219_2193.mp4",
+   "a": 5.28,
+   "b": 7.98,
+   "shots": [
+    7.08
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2958577219_2277.mp4",
+   "a": 5.54,
+   "b": 8.24,
+   "shots": [
+    7.34
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2958577219_2888.mp4",
+   "a": 5.41,
+   "b": 8.11,
+   "shots": [
+    7.21
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2958577219_850.mp4",
+   "a": 5.34,
+   "b": 8.04,
+   "shots": [
+    7.14
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2958722806_297.mp4",
+   "a": 5.21,
+   "b": 7.91,
+   "shots": [
+    7.01
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2959549470_190.mp4",
+   "a": 5.48,
+   "b": 8.18,
+   "shots": [
+    7.28
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2959549470_503.mp4",
+   "a": 5.44,
+   "b": 8.14,
+   "shots": [
+    7.24
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2959779910_4030.mp4",
+   "a": 5.68,
+   "b": 8.38,
+   "shots": [
+    7.48
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2959779910_4092.mp4",
+   "a": 5.31,
+   "b": 8.01,
+   "shots": [
+    7.11
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2959779910_4178.mp4",
+   "a": 5.64,
+   "b": 8.34,
+   "shots": [
+    7.44
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/MID_MP_2959779910_4880.mp4",
+   "a": 5.04,
+   "b": 7.74,
+   "shots": [
+    6.84
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_MP_2945830890_15765.mp4",
+   "a": 5.34,
+   "b": 8.04,
+   "shots": [
+    7.14
+   ],
+   "replay": false,
+   "chapter": "LONG THROWS",
+   "chapter_sub": "from way out"
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_MP_2945830890_16316.mp4",
+   "a": 5.51,
+   "b": 8.21,
+   "shots": [
+    7.31
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_MP_2951673665_2680.mp4",
+   "a": 5.61,
+   "b": 8.31,
+   "shots": [
+    7.41
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_MP_2951673665_2877.mp4",
+   "a": 6.75,
+   "b": 9.45,
+   "shots": [
+    8.55
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_MP_2951673665_5483.mp4",
+   "a": 5.44,
+   "b": 8.14,
+   "shots": [
+    7.24
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_MP_2955228694_605.mp4",
+   "a": 5.11,
+   "b": 7.81,
+   "shots": [
+    6.91
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_MP_2955990978_3153.mp4",
+   "a": 4.91,
+   "b": 7.61,
+   "shots": [
+    6.71
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_MP_2955990978_4705.mp4",
+   "a": 6.08,
+   "b": 8.78,
+   "shots": [
+    7.88
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_MP_2956337061_809.mp4",
+   "a": 5.51,
+   "b": 8.21,
+   "shots": [
+    7.31
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_WZ_KNIFE_DOWN_2931992210_6767.mp4",
+   "a": 3.44,
+   "b": 6.14,
+   "shots": [
+    5.24
+   ],
+   "replay": false,
+   "chapter": "WARZONE",
+   "chapter_sub": "the knife drops him"
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_WZ_KNIFE_DOWN_2939971395_2633.mp4",
+   "a": 4.61,
+   "b": 7.31,
+   "shots": [
+    6.41
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/tk/st/s_2951673665_2618.mp4",
+   "a": 7.0,
+   "b": 10.9,
+   "shots": [
+    7.95,
+    10.3
+   ],
+   "replay": false,
+   "chapter": "DOUBLES AND STREAKS",
+   "chapter_sub": "knife after knife"
+  },
+  {
+   "src": "/home/claude/work/tk/st/s_2955990978_3936.mp4",
+   "a": 7.0,
+   "b": 12.5,
+   "shots": [
+    8.0,
+    10.35,
+    11.87
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/tk/st/s_2951673665_5543.mp4",
+   "a": 7.0,
+   "b": 19.3,
+   "shots": [
+    8.14,
+    13.28,
+    17.65,
+    18.56
+   ],
+   "replay": false
+  }
+ ]
+}

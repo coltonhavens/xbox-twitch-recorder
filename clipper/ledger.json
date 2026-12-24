@@ -3574,5 +3574,17 @@
     "2951673665 5543 snow double (finale)"
    ]
   }
+ ],
+ "knife_youtube_long": [
+  {
+   "date": "2026-12-24",
+   "plan": "gamehype/oneshot_styles/knife_youtube_long_2026-12-24.json",
+   "length": "5:08",
+   "plays": 107,
+   "kills": "100+",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/e8dd06c9-7205-4573-9252-4bde62ec0734.mp4",
+   "thumb": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/fbd72d49-57c7-4ec9-800a-02943b80f14d.jpg",
+   "posted": false
+  }
  ]
 }
