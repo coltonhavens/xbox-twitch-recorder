@@ -40,3 +40,6 @@ The other four test styles (counter, slow replay, tier ladder, fake broadcast) f
 - TikTok @mrhype4208, Instagram @mrhype_420 (Reel), YouTube MRHYPE 420 (Short) via the mrhype420-cod-poster rules, never other accounts.
 - Schedule it at least 6 hours after the day's hype edit.
 - Caption: one short line in his voice that asks for the vote ("Which one was cleanest? A, B or C") + "Play with me: mrhype420.com" + 3-5 hashtags (#callofduty #mw4 or #warzone #mrhype420 #codclips #gaming). YouTube title: "Rank These: <theme> | COD Multiplayer" (or Call of Duty Warzone), max 90 characters. No em dashes, no made-up claims.
+
+## Dopamine look on every edit (Colton, Dec 24 2026)
+Every edit made with this skill gets the Sniper Montage K5 hit stack on each kill (white flash, camera roll, anamorphic flare, punch zoom, colour split, bass hit + chime), a slow-mo one-shot hook with the music slam on the shot, slow-mo/replay only on the hook and collaterals, real speed everywhere else. See RUNBOOK DEC 10 STANDING RULES. Don't re-edit old videos.

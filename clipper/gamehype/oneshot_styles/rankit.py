@@ -39,6 +39,34 @@ def state(i, t):
     return (P[i]["b"] - 0.04 if t >= b else P[i]["a"]), False
 KEY_OUT = [[seq[i][0] + (k - P[i]["a"]) for k in P[i]["keys"]] for i in range(3)]
 
+# K5 DOPAMINE HIT STACK (Colton Dec 24 2026: "I want all my edits to have the dopamine added on it... I like it the best"):
+# same look as the Sniper Montage (ytlong.py K5): white flash, camera roll, anamorphic flare, punch zoom, colour split on every kill.
+def _roll(img, deg):
+    if abs(deg) < 0.05: return img
+    h, w = img.shape[:2]; M = cv2.getRotationMatrix2D((w / 2, h / 2), deg, 1 + abs(deg) * 0.02)
+    return cv2.warpAffine(img, M, (w, h), borderMode=cv2.BORDER_REFLECT)
+def _flare(img, a):
+    if a <= 0.01: return img
+    h, w = img.shape[:2]; f = img.astype(np.float32); y = np.arange(h)[:, None]; cy = h * 0.5
+    streak = np.exp(-((y - cy) / 5) ** 2) * a; glow = np.exp(-((y - cy) / 45) ** 2) * a * 0.25
+    f += (streak + glow)[..., None] * np.array([255, 190, 90], np.float32); return np.clip(f, 0, 255).astype(np.uint8)
+def _zoom(img, z):
+    if z <= 1.002: return img
+    h, w = img.shape[:2]; ch, cw = int(h / z), int(w / z); y0, x0 = (h - ch) // 2, (w - cw) // 2
+    return cv2.resize(img[y0:y0 + ch, x0:x0 + cw], (w, h), interpolation=cv2.INTER_LINEAR)
+def _rgb(img, px):
+    if px < 1: return img
+    o = img.copy(); o[:, px:, 2] = img[:, :-px, 2]; o[:, :-px, 0] = img[:, px:, 0]; return o
+def k5_hit(im, dts):
+    live = [(i, d) for i, d in enumerate(dts) if 0 <= d < 0.7]
+    if not live: return im
+    i, dt = min(live, key=lambda x: x[1])
+    im = _zoom(im, 1 + 0.15 * np.exp(-dt / 0.15))
+    im = _flare(_roll(im, (6 if i % 2 == 0 else -6) * np.exp(-dt / 0.18)), 0.9 * np.exp(-dt / 0.12))
+    im = _rgb(im, int(12 * np.exp(-dt / 0.1)))
+    if dt < 0.05: im = cv2.addWeighted(im, 0.5, np.full_like(im, 255), 0.5, 0)
+    return im
+
 def panel(fr):
     y0 = (720 - 593) // 2; return E.sharpen(cv2.resize(fr[y0:y0 + 593, :], (1080, PH), interpolation=cv2.INTER_CUBIC), 0.4)
 
@@ -47,10 +75,7 @@ def compose(_fr, _st, t):
     for i in range(3):
         st, live = state(i, t); im = panel(SRCS[i].frame(st))
         hits = KEY_OUT[i] + ([ALL_KILL] if t >= T_ALL else [])
-        for h in hits:
-            dt = t - h
-            if 0 <= dt < 0.1: im = cv2.addWeighted(im, 0.3, np.full_like(im, 255), 0.7, 0)
-            elif 0.1 <= dt < 0.2: im = cv2.addWeighted(im, 0.7, np.full_like(im, 255), 0.3, 0)
+        im = k5_hit(im, [t - h for h in hits])
         if not live: im = (im * 0.35).astype(np.uint8)
         c[Y[i]:Y[i] + PH] = im
         cv2.rectangle(c, (0, Y[i]), (E.W - 1, Y[i] + PH - 1), (0, 214, 255) if live else (70, 70, 70), 6)

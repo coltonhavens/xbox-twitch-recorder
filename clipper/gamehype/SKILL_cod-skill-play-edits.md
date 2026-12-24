@@ -93,3 +93,6 @@ Gaming accounts only: TikTok @mrhype4208, Instagram @mrhype_420 (reel), YouTube 
 Never Facebook, LinkedIn, coltonhavens6, @coltonhavens YouTube. See mrhype420-cod-poster.
 The GHL connector cannot set a YouTube title; YouTube goes through the Mac command with
 youtubePostDetails.title. Captions: plain, his voice, no em dashes, end with mrhype420.com.
+
+## Dopamine look on every edit (Colton, Dec 24 2026)
+Every edit made with this skill gets the Sniper Montage K5 hit stack on each kill (white flash, camera roll, anamorphic flare, punch zoom, colour split, bass hit + chime), a slow-mo one-shot hook with the music slam on the shot, slow-mo/replay only on the hook and collaterals, real speed everywhere else. See RUNBOOK DEC 10 STANDING RULES. Don't re-edit old videos.

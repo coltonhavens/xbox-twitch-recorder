@@ -62,3 +62,6 @@ plan.json (times in each source file, seconds):
 - Vertical Shorts: automatic. Higgsfield upload (media_upload, curl PUT with -H "If-None-Match: *", media_confirm), then a drivejob into
   Drive "Daily Clips/<date>/" with a .txt caption: the Mac poster schedules it to TikTok @mrhype4208, Instagram @mrhype_420, YouTube MRHYPE 420.
 - Never any other account.
+
+## Dopamine look on every edit (Colton, Dec 24 2026)
+Every edit made with this skill gets the Sniper Montage K5 hit stack on each kill (white flash, camera roll, anamorphic flare, punch zoom, colour split, bass hit + chime), a slow-mo one-shot hook with the music slam on the shot, slow-mo/replay only on the hook and collaterals, real speed everywhere else. See RUNBOOK DEC 10 STANDING RULES. Don't re-edit old videos.
