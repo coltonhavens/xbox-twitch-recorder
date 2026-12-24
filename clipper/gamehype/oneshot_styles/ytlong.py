@@ -33,7 +33,8 @@ def render_play(k, p):
     E.load(p["src"], max(0, p["a"] - 1.0), max(p["b"], (p.get("ban") or 0) + 0.5) + 1.6)
     S = p["shots"]; k3 = p.get("style") == "k3"
     tens, tens_sp, post, post_sp, gap_sp = (0.15, 0.5, 0.4, 0.35, 1.0) if k3 else (0.1, 0.6, 0.25, 0.3, 1.25)
-    slow = bool(p.get("replay") or p.get("hook"))      # Colton Dec 24: slow-mo ONLY on collaterals; everything else real speed
+    slow = bool(p.get("hook") or (p.get("replay") and not p.get("replay_after")))   # Colton Dec 24: slow-mo ONLY on collaterals; everything else real speed
+    # "replay_after": true = play at real speed, then the slow-mo replay (Colton Dec 24: long-shot throwing knives "slow motion after the fact")
     if not slow: tens_sp = post_sp = gap_sp = 1.0
     tl = TL(); t = p["a"]
     if p.get("hook"):            # cold open: the shot itself in slow motion, then the play from the top
