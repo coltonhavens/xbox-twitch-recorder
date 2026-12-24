@@ -81,7 +81,7 @@ def compose(_fr, _st, t):
         # KILL FEED MAGNIFIER (Colton Dec 24 2026): multi-kill / collateral panels show the game's kill feed enlarged while live
         ks = P[i]["keys"]
         if live and (len(ks) >= 2 or P[i].get("collateral")) and st >= ks[0] + 0.12 and t < T_ALL + ALL_LEN:
-            E.magnifier(c, SRCS[i].frame(st), P[i].get("feed", [0, 360, 360, 480]), (790, Y[i] + 112), 520, (216, 182, 41))
+            E.magnifier(c, SRCS[i].frame(st), P[i].get("feed", [0, 360, 360, 480]), (884, Y[i] + 78), 360, (216, 182, 41))   # small on Rank It (Colton Dec 24: "a little smaller")
         cv2.rectangle(c, (0, Y[i]), (E.W - 1, Y[i] + PH - 1), (0, 214, 255) if live else (70, 70, 70), 6)
     if t >= T_ALL + ALL_LEN: c = (c * 0.45).astype(np.uint8)
     return c
