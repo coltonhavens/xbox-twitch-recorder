@@ -43,3 +43,6 @@ The other four test styles (counter, slow replay, tier ladder, fake broadcast) f
 
 ## Dopamine look on every edit (Colton, Dec 24 2026)
 Every edit made with this skill gets the Sniper Montage K5 hit stack on each kill (white flash, camera roll, anamorphic flare, punch zoom, colour split, bass hit + chime), a slow-mo one-shot hook with the music slam on the shot, slow-mo/replay only on the hook and collaterals, real speed everywhere else. See RUNBOOK DEC 10 STANDING RULES. Don't re-edit old videos.
+
+## Kill feed magnifier (Colton, Dec 24 2026)
+Multi-kill panels (2+ keys, or "collateral": true) show the game's kill feed enlarged in the panel's top-right corner from the first kill while the panel is live. Automatic in rankit.py; set "feed" for non-MW4-multiplayer HUDs.

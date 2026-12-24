@@ -27,6 +27,14 @@ BRAND += [(E.text3d("MrHype420", 86, (40, 220, 90), depth=6, stroke=5), 540, 171
           (E.flat("PLAY WITH ME: MRHYPE420.COM", 42, E.WHT), 540, 1830, 1.0)]
 def brand(e):
     e["overlays"] = e.get("overlays", []) + BRAND; return e
+# KILL FEED MAGNIFIER (Colton Dec 24 2026: "let's do it to all videos"): the game's kill feed enlarged on every multi-kill play,
+# from its first hit to the end of the play. PLAYS.json may set "feed": [x0,y0,x1,y1] (1280x720) for other HUDs, "collateral": true for 1-shot doubles.
+FEED_MP = [0, 360, 360, 480]
+def feed_mag(e, t, st, M):
+    for k, p in enumerate(PLAYS):
+        if (len(p["shots"]) >= 2 or p.get("collateral")) and M[f"imp{k}_0"] + 0.12 <= t < M[f"end{k}"]:
+            e["mags"] = [{"box": p.get("feed", FEED_MP), "dst": (540, 540), "w": 760, "src_t": st, "border": (216, 182, 41)}]
+    return e
 E.load(COMB, 0, float(os.environ.get("COMB_LEN", "28")) + 0.5)
 TAG = os.environ.get("TAG", "")
 
@@ -68,7 +76,7 @@ def m5():
                 e["zoom"] = 1 + 0.15 * math.exp(-dt / 0.15); e["rgb"] = int(10 * math.exp(-dt / 0.1))
             if 0 <= dt < 0.05: e["flash"] = 0.5
         e["post"] = lambda m, w=wp, r=rl, f=fl: flare(roll(whip(m, w), r), f)
-        return brand(e)
+        return brand(feed_mag(e, t, st, M))
     def audio(game, dur):
         m = E.wav(E.CL + "/music/phonk_1.mp3"); st = 13.77 - last; mus = np.zeros((int(dur * SR) + 1, 2), np.float32)
         seg = m[int(max(0, st) * SR):]; o = int(max(0, -st) * SR); nn = min(len(seg), len(mus) - o); mus[o:o + nn] = seg[:nn]
@@ -100,7 +108,7 @@ def m3():
             dt = t - x
             if 0 <= dt < 0.08: e["flash"] = 0.55
             if 0 <= dt < 0.5: e["zoom"] = 1 + 0.1 * math.exp(-dt / 0.15); e["shake"] = (10 * math.exp(-dt / 0.1) * math.sin(dt * 90), 8 * math.exp(-dt / 0.1) * math.cos(dt * 70))
-        return brand(e)
+        return brand(feed_mag(e, t, st, M))
     def audio(game, dur):
         g = gamebuf(game, dur, 1.0); muff = lp(g, 450) * 0.55
         mask = np.ones(len(g), np.float32)
