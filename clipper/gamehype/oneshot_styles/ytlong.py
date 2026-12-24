@@ -36,7 +36,7 @@ def render_play(k, p):
     else:
         tl.play(t, p["b"]); tl.mark("run"); tl.mark("ban")
     tl.mark("rep")
-    if p.get("replay", True):     # instant replay after the play (never inside it): each shot again at 0.3x, closer
+    if p.get("replay", False):    # instant replay only for one-bullet multi-kills (collaterals), Colton Dec 24
         for i, s in enumerate(S):
             tl.play(s - 0.35, s, 0.3); tl.mark(f"rimp{i}"); tl.freeze(s + 0.034, 0.15); tl.play(s, s + 0.35, 0.3)
     tl.mark("end"); M = tl.m

@@ -994,7 +994,9 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
   "If you love sniping clips, watch to the end and rate the last one 1 to 10." Vary the line daily, keep the end + comment ask.
 
 ## YOUTUBE LONG-FORM SNIPER MONTAGE, 1 A DAY (Colton, Dec 23 2026: "do this but for a full youtube video... 2 to 5 min... keyword driven SEO and AEO... 1 a day")
-- Builder: gamehype/oneshot_styles/ytlong.py plan.json OUTDIR (16:9, K5 roll + flare per play, instant REPLAY of each shot after the play at 0.3x,
+- REPLAY RULE (Colton Dec 24): instant replay + extra slow-mo ONLY on one-bullet multi-kills (collateral doubles/triples), the top-rank clips.
+  Every other play runs at regular speed with the K5 edits (no replay). In plan.json set "replay": true only on those plays.
+- Builder: gamehype/oneshot_styles/ytlong.py plan.json OUTDIR (16:9, K5 roll + flare per play, instant REPLAY (collaterals only) at 0.3x,
   K3 heartbeat on the finale, chapter lower-thirds, hook cold open, MrHype420 tag + PLAY WITH ME line, N2 bed, cta.py 16:9 card). Example plan: ytlong_plan_2026-12-23.json.
 - Needs ~13+ clean plays for ~2:15. First one (Dec 23) used every clean verified MP Signal 50 play on hand, so the next ones need new streams
   (or a Warzone chapter from the verified Mosin one-shot downs in ledger "oneshots"). Never pad; skip the day and say so.
