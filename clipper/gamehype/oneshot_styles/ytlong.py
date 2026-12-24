@@ -10,14 +10,24 @@ PLAN, OUTD = sys.argv[1], sys.argv[2]
 sys.argv = [sys.argv[0], json.load(open(PLAN))["plays"][0]["src"], OUTD]
 import cine as C
 from cine import E, TL, SR, roll, flare, whip, edge_blur, heartbeat, breath, ring, sub_drop, stack, gamebuf, lp, spaced, fade
-E.W, E.H = 1920, 1080
-FR = (1920, 1080)
 plan = json.load(open(PLAN)); os.makedirs(OUTD, exist_ok=True)
-TAG = E.text3d("MrHype420", 54, (40, 220, 90), depth=4, stroke=4)
-TAG2 = E.flat("PLAY WITH ME: MRHYPE420.COM", 28, E.WHT)
+VERT = bool(plan.get("vertical"))          # vertical Short version: 1080x1920, 4:5 game frame, text in the top/bottom bars
+if VERT:
+    E.W, E.H = 1080, 1920; FR = (1080, 1350)
+    POS = dict(tag=(540, 1715), tag2=(540, 1830), hook=(540, 150), title=(540, 150), lt=(540, 1480), lt2=(540, 1560), rep=(540, 330), hook_sz=78, title_sz=64)
+    TAG = E.text3d("MrHype420", 86, (40, 220, 90), depth=6, stroke=5); TAG2 = E.flat("PLAY WITH ME: MRHYPE420.COM", 42, E.WHT)
+else:
+    E.W, E.H = 1920, 1080; FR = (1920, 1080)
+    POS = dict(tag=(140, 1030), tag2=(1700, 1040), hook=(960, 160), title=(960, 150), lt=(960, 900), lt2=(960, 985), rep=(110, 60), hook_sz=110, title_sz=84)
+    TAG = E.text3d("MrHype420", 54, (40, 220, 90), depth=4, stroke=4); TAG2 = E.flat("PLAY WITH ME: MRHYPE420.COM", 28, E.WHT)
 
+from PIL import Image as _I, ImageDraw as _D
+def _headbox(txt):
+    f = E.font(E.POPP, 58); w = int(f.getlength(txt) + 70); im = _I.new("RGBA", (w, 110), (0, 0, 0, 0)); d = _D.Draw(im)
+    d.rounded_rectangle([0, 0, w - 1, 109], 26, fill=(255, 255, 255, 245)); d.text((35, 18), txt, font=f, fill=(0, 0, 0, 255)); return im
+HEADBOX = _headbox(plan["headline"]) if plan.get("headline") else None
 def lower_third(txt, sub=None):
-    return [(E.flat(txt, 54, E.WHT, E.POPP, bg=(200, 30, 30)), 960, 900, 1.0)] + ([(E.flat(sub, 34, E.WHT, E.POPP, bg=(15, 15, 25)), 960, 985, 1.0)] if sub else [])
+    return [(E.flat(txt, 54, E.WHT, E.POPP, bg=(200, 30, 30)), *POS["lt"], 1.0)] + ([(E.flat(sub, 34, E.WHT, E.POPP, bg=(15, 15, 25)), *POS["lt2"], 1.0)] if sub else [])
 
 def render_play(k, p):
     E.load(p["src"], max(0, p["a"] - 1.0), max(p["b"], (p.get("ban") or 0) + 0.5) + 1.6)
@@ -74,11 +84,13 @@ def render_play(k, p):
             e["post"] = lambda m, w=wp, r=rl, f=fl: flare(roll(whip(m, w), r), f)
         if M["rep"] <= t < M["end"]:
             e["zoom"] = e.get("zoom", 1.0) * 1.3; e.setdefault("grade", {})["sat"] = 1.25
-        ov = [(TAG, 140, 1030, 1.0), (TAG2, 1700, 1040, 1.0)]
-        if M["rep"] <= t < M["end"]: ov.append((E.flat("REPLAY", 40, E.WHT, E.POPP, bg=(200, 30, 30)), 110, 60, 1.0))
+        ov = [(TAG, *POS["tag"], 1.0), (TAG2, *POS["tag2"], 1.0)]
+        if M["rep"] <= t < M["end"]: ov.append((E.flat("REPLAY", 40, E.WHT, E.POPP, bg=(200, 30, 30)), *POS["rep"], 1.0))
         if p.get("hook") and t < M.get("hookend", 0) + 0.6:
-            ov.append((E.text3d(p["hook_text"], 110, E.WHT), 960, 160, E.pop_scale(t - 0.1)))
-        if p.get("title") and 0.3 <= t < 3.3: ov.append((E.text3d(p["title"], 84, E.YEL), 960, 150, E.pop_scale(t - 0.3)))
+            ov.append((E.text3d(p["hook_text"], POS["hook_sz"], E.WHT), *POS["hook"], E.pop_scale(t - 0.1)))
+        if p.get("title") and 0.3 <= t < 3.3: ov.append((E.text3d(p["title"], POS["title_sz"], E.YEL), *POS["title"], E.pop_scale(t - 0.3)))
+        if VERT and plan.get("headline") and not (p.get("hook") and t < M.get("hookend", 0) + 0.6) and not (p.get("title") and 0.3 <= t < 3.3):
+            ov.append((HEADBOX, 540, 150, 1.0))
         if p.get("chapter") and t < 2.6: ov += lower_third(p["chapter"], p.get("chapter_sub"))
         e["overlays"] = ov; return e
     def audio(game, dur):
@@ -127,5 +139,5 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", joined, "-f", "f32le", "-ar
                 "-c:v", "libx264", "-preset", "medium", "-b:v", br, "-maxrate", "8M", "-bufsize", "12M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
                 "-shortest", "-movflags", "+faststart", final], check=True)
 sys.path.insert(0, E.CL + "/gamehype"); import cta
-cta.do(final, False, add_tag=False)
+cta.do(final, VERT, add_tag=False)
 print("total", round(total + cta.CARD, 1), "s")

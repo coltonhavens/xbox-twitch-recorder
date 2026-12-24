@@ -3514,6 +3514,43 @@
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/4d82ac4f-a3e5-496e-b544-369b7616492e.mp4",
    "plan": "gamehype/oneshot_styles/ytlong_plan_2026-12-23.json",
    "note": "used every clean verified MP Signal 50 play we had (13 plays); next long videos need new streams or the Warzone Mosin pool; v2 Dec 24: replays only on the collaterals (Colton)"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "MW4 Sniper Montage: Signal 50 Quickscopes, Triple Kills & Collaterals | Modern Warfare 4",
+   "length_s": 66.4,
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/1d746da7-87eb-45e9-8d22-3bb3bd64308f.mp4",
+   "plan": "gamehype/oneshot_styles/ytlong_plan_2026-12-24_v3.json",
+   "note": "v3 = the approved version to post (replaces v1/v2, which were never posted)"
+  }
+ ],
+ "montage_rotations": [
+  {
+   "date": "2026-12-24",
+   "rotation": "r1",
+   "theme": "full montage (v3 order)",
+   "hook": "h triple collateral",
+   "plays": 13,
+   "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-24_r1.json",
+   "posted": "Daily Clips/2026-12-24 (Mac poster)"
+  },
+  {
+   "date": "2026-12-24",
+   "rotation": "r2",
+   "theme": "triples only",
+   "hook": "h triple collateral",
+   "plays": 6,
+   "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-24_r2.json",
+   "posted": "Daily Clips/2026-12-24 (Mac poster)"
+  },
+  {
+   "date": "2026-12-24",
+   "rotation": "r3",
+   "theme": "collaterals only, triple collateral last",
+   "hook": "h2 double collateral",
+   "plays": 4,
+   "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-24_r3.json",
+   "posted": "Daily Clips/2026-12-24 (Mac poster)"
   }
  ]
 }

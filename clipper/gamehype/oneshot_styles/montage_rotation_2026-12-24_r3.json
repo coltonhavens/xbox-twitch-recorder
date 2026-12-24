@@ -1,0 +1,45 @@
+{
+ "vertical": true,
+ "drop_at": 1.0,
+ "headline": "ONE BULLET. MULTIPLE KILLS.",
+ "plays": [
+  {
+   "src": "/home/claude/work/yt/raw/h_frosty_collat_4351.mp4",
+   "a": 22.1,
+   "b": 23.9,
+   "shots": [
+    23.02
+   ],
+   "replay": false,
+   "hook": true,
+   "hook_text": "ONE BULLET. TWO KILLS."
+  },
+  {
+   "src": "/home/claude/work/yt/raw/j_dom_collat_379.mp4",
+   "a": 7.9,
+   "b": 9.6,
+   "shots": [
+    8.61
+   ],
+   "replay": true
+  },
+  {
+   "src": "/home/claude/work/yt/raw/i_snow_collat_2060.mp4",
+   "a": 8.4,
+   "b": 10.3,
+   "shots": [
+    9.15
+   ],
+   "replay": true
+  },
+  {
+   "src": "/home/claude/work/yt/raw/h_frosty_collat_4351.mp4",
+   "a": 7.9,
+   "b": 10.0,
+   "shots": [
+    8.48
+   ],
+   "replay": true
+  }
+ ]
+}

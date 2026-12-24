@@ -1,0 +1,76 @@
+{
+ "vertical": true,
+ "drop_at": 1.0,
+ "headline": "WHICH TRIPLE IS BEST?",
+ "plays": [
+  {
+   "src": "/home/claude/work/yt/raw/h_frosty_collat_4351.mp4",
+   "a": 7.9,
+   "b": 10.0,
+   "shots": [
+    8.48
+   ],
+   "hook": true,
+   "hook_text": "ONE BULLET. THREE KILLS.",
+   "replay": true
+  },
+  {
+   "src": "/home/claude/work/yt/raw/e_canyon_triple_352.mp4",
+   "a": 8.4,
+   "b": 13.7,
+   "shots": [
+    9.18,
+    11.18,
+    13.31
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/yt/raw/f_frosty_triple_4222.mp4",
+   "a": 8.8,
+   "b": 16.6,
+   "shots": [
+    9.38,
+    12.55,
+    16.05
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/oneshot_test/raw/p1_shipment_triple_2s.mp4",
+   "a": 10.2,
+   "b": 13.9,
+   "shots": [
+    11.28,
+    12.18,
+    13.2
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/oneshot_test/raw/p4_dom_three_snipes.mp4",
+   "a": 10.7,
+   "b": 15.8,
+   "shots": [
+    11.645,
+    13.714,
+    15.115
+   ],
+   "ban": 18.8,
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/oneshot_test/raw/p3_shipment_qs_kingslayer_triple.mp4",
+   "a": 8.55,
+   "b": 15.0,
+   "shots": [
+    9.176,
+    12.045,
+    14.047
+   ],
+   "ban": 17.74,
+   "style": "k3",
+   "replay": false
+  }
+ ]
+}

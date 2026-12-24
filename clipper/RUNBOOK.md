@@ -1010,3 +1010,7 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
   (big 2-3 word hook from the best play + "MW4 SIGNAL 50"). Map names only when sure (official list: Cachette, Coal, Lithium, Lotus, Mumbai, Munition,
   Nautical, Reactor U92, Rooftops, Sentry, Silkworm, Transit 213, Kill Block).
 - Posted to YouTube MRHYPE 420 only (long-form) through the Mac command with the title field.
+- SNIPER MONTAGE = SKILL (Colton Dec 24: "This video is fantastic. Make it a skill."): clipper/gamehype/SKILL_sniper-montage.md (sent as mrhype420-sniper-montage).
+  ytlong.py now also makes the vertical Short ("vertical": true, "headline"). Dec 24: v3 16:9 to YouTube (Mac command) + 3 vertical rotations
+  (full, triples only, collaterals only) queued in Daily Clips/2026-12-24. Rotations are logged in ledger.json "montage_rotations"; reuse of clips is fine,
+  never repeat an order. Until he streams again (January), keep rotating the verified plays.
