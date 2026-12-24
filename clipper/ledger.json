@@ -3551,6 +3551,24 @@
    "plays": 4,
    "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-24_r3.json",
    "posted": "Daily Clips/2026-12-24 (Mac poster)"
+  },
+  {
+   "date": "2026-12-24",
+   "rotation": "r4",
+   "theme": "singles and doubles, then collaterals",
+   "hook": "i snow collateral (ONE BULLET. TWO KILLS.)",
+   "plays": 7,
+   "order": [
+    "i_snow hook",
+    "p6",
+    "p7",
+    "q1",
+    "p2",
+    "j_dom",
+    "h_frosty 8.48"
+   ],
+   "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-24_r4.json",
+   "posted": "Daily Clips/2026-12-24 (Mac poster)"
   }
  ],
  "knife_rankit": [
@@ -3560,6 +3578,14 @@
    "A": "2945830890 15765 long throw S&D (yard)",
    "B": "2945830890 16316 long throw S&D (hallway)",
    "C": "2951673665 double 5560.6/5561.5 snow"
+  },
+  {
+   "date": "2026-12-24",
+   "queued": "Daily Clips/2026-12-24/rankit_throwing_knives_2026-12-24.mp4",
+   "config": "rankit_knife_2.json",
+   "A": "2955990978 3153 long throw",
+   "B": "2956388876 3152 two hatchets one life",
+   "C": "2955990978 3936 three knives in 4 s"
   }
  ],
  "knife_shorts": [
@@ -3572,6 +3598,19 @@
     "2951673665 2618 double",
     "2955990978 3936 triple",
     "2951673665 5543 snow double (finale)"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "queued": "Daily Clips/2026-12-24/throwing_knife_2026-12-24.mp4",
+   "plan": "knife_short_2026-12-24_k2.json",
+   "hook": "2956337061 2548 third knife (3 KNIVES. 6 SECONDS.)",
+   "plays": [
+    "2951673665 2680 two long knives",
+    "2956337061 809 long",
+    "2951673665 2877 long knife then snipe",
+    "2956388876 3152 two hatchets",
+    "2956337061 2548 three knives (finale)"
    ]
   }
  ],
@@ -3586,5 +3625,1264 @@
    "thumb": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/fbd72d49-57c7-4ec9-800a-02943b80f14d.jpg",
    "posted": false
   }
- ]
+ ],
+ "knife_vault": [
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_11186",
+   "impact": 11186.64,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_11373",
+   "impact": 11373.48,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_12127",
+   "impact": 12127.31,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_1334",
+   "impact": 1334.84,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_2253",
+   "impact": 2253.68,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_2512",
+   "impact": 2512.64,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_2523",
+   "impact": 2523.91,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_4038",
+   "impact": 4039.08,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_4068",
+   "impact": 4068.44,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_4712",
+   "impact": 4712.74,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_4861",
+   "impact": 4860.88,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_5630",
+   "impact": 5630.61,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_6330",
+   "impact": 6330.71,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_6716",
+   "impact": 6717.41,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_7193",
+   "impact": 7194.14,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_9097",
+   "impact": 9097.64,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "CLOSE_MP_2951673665_9214",
+   "impact": 9214.58,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2952625718",
+   "name": "CLOSE_MP_2952625718_2287",
+   "impact": 2287.14,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955228694",
+   "name": "CLOSE_MP_2955228694_2924",
+   "impact": 2924.58,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "CLOSE_MP_2955990978_3004",
+   "impact": 3004.38,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "CLOSE_MP_2955990978_3370",
+   "impact": 3371.31,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956101972",
+   "name": "CLOSE_MP_2956101972_1877",
+   "impact": 1877.54,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956337061",
+   "name": "CLOSE_MP_2956337061_1184",
+   "impact": 1184.51,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956337061",
+   "name": "CLOSE_MP_2956337061_2548",
+   "impact": 2548.44,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956388876",
+   "name": "CLOSE_MP_2956388876_2795",
+   "impact": 2795.41,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956388876",
+   "name": "CLOSE_MP_2956388876_348",
+   "impact": 348.24,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2957740272",
+   "name": "CLOSE_MP_2957740272_3701",
+   "impact": 3700.98,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2958577219",
+   "name": "CLOSE_MP_2958577219_1283",
+   "impact": 1283.48,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2958577219",
+   "name": "CLOSE_MP_2958577219_2021",
+   "impact": 2021.24,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2958577219",
+   "name": "CLOSE_MP_2958577219_2086",
+   "impact": 2086.84,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2958577219",
+   "name": "CLOSE_MP_2958577219_2183",
+   "impact": 2183.31,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2959549470",
+   "name": "CLOSE_MP_2959549470_269",
+   "impact": 269.28,
+   "rating": "CLOSE",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_1268",
+   "impact": 1268.78,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_1763",
+   "impact": 1763.91,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_2574",
+   "impact": 2574.68,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_2663",
+   "impact": 2663.74,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_3270",
+   "impact": 3270.21,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_4702",
+   "impact": 4702.1,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_5382",
+   "impact": 5382.44,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_6253",
+   "impact": 6252.58,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_6289",
+   "impact": 6289.58,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_6963",
+   "impact": 6963.68,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_7742",
+   "impact": 7742.71,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_8590",
+   "impact": 8590.04,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_9114",
+   "impact": 9114.64,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_9137",
+   "impact": 9138.11,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_9153",
+   "impact": 9153.7,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_9640",
+   "impact": 9641.01,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_9776",
+   "impact": 9776.24,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "MID_MP_2951673665_9873",
+   "impact": 9873.4,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2953821005",
+   "name": "MID_MP_2953821005_110",
+   "impact": 110.71,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2954152641",
+   "name": "MID_MP_2954152641_1088",
+   "impact": 1088.58,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2954152641",
+   "name": "MID_MP_2954152641_1277",
+   "impact": 1278.14,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955228694",
+   "name": "MID_MP_2955228694_209",
+   "impact": 209.11,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955228694",
+   "name": "MID_MP_2955228694_234",
+   "impact": 234.28,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955228694",
+   "name": "MID_MP_2955228694_3426",
+   "impact": 3426.21,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955228694",
+   "name": "MID_MP_2955228694_462",
+   "impact": 462.68,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_3164",
+   "impact": 3164.48,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_3186",
+   "impact": 3186.71,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_3320",
+   "impact": 3320.61,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_3328",
+   "impact": 3328.58,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_4019",
+   "impact": 4019.84,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_4062",
+   "impact": 4062.18,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_4102",
+   "impact": 4102.31,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_4196",
+   "impact": 4197.18,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_4226",
+   "impact": 4226.58,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_4504",
+   "impact": 4504.04,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_4588",
+   "impact": 4588.21,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_4828",
+   "impact": 4827.84,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "MID_MP_2955990978_4847",
+   "impact": 4847.71,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956101972",
+   "name": "MID_MP_2956101972_387",
+   "impact": 387.71,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956101972",
+   "name": "MID_MP_2956101972_441",
+   "impact": 441.54,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956337061",
+   "name": "MID_MP_2956337061_2587",
+   "impact": 2587.48,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956337061",
+   "name": "MID_MP_2956337061_2611",
+   "impact": 2610.91,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956337061",
+   "name": "MID_MP_2956337061_2634",
+   "impact": 2634.78,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956388876",
+   "name": "MID_MP_2956388876_1931",
+   "impact": 1931.68,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956388876",
+   "name": "MID_MP_2956388876_1981",
+   "impact": 1981.58,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956388876",
+   "name": "MID_MP_2956388876_3151",
+   "impact": 3152.01,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956388876",
+   "name": "MID_MP_2956388876_3434",
+   "impact": 3435.14,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956388876",
+   "name": "MID_MP_2956388876_394",
+   "impact": 394.88,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2958328566",
+   "name": "MID_MP_2958328566_446",
+   "impact": 447.04,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2958577219",
+   "name": "MID_MP_2958577219_2193",
+   "impact": 2193.88,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2958577219",
+   "name": "MID_MP_2958577219_2277",
+   "impact": 2277.74,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2958577219",
+   "name": "MID_MP_2958577219_2888",
+   "impact": 2888.41,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2958577219",
+   "name": "MID_MP_2958577219_850",
+   "impact": 850.64,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2958722806",
+   "name": "MID_MP_2958722806_297",
+   "impact": 297.91,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2959549470",
+   "name": "MID_MP_2959549470_190",
+   "impact": 191.08,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2959549470",
+   "name": "MID_MP_2959549470_503",
+   "impact": 503.44,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2959779910",
+   "name": "MID_MP_2959779910_4030",
+   "impact": 4030.68,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2959779910",
+   "name": "MID_MP_2959779910_4092",
+   "impact": 4092.91,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2959779910",
+   "name": "MID_MP_2959779910_4178",
+   "impact": 4178.44,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2959779910",
+   "name": "MID_MP_2959779910_4880",
+   "impact": 4880.44,
+   "rating": "MID",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2945830890",
+   "name": "LONG_MP_2945830890_15765",
+   "impact": 15765.34,
+   "rating": "LONG",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2945830890",
+   "name": "LONG_MP_2945830890_16316",
+   "impact": 16316.91,
+   "rating": "LONG",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "LONG_MP_2951673665_2680",
+   "impact": 2681.11,
+   "rating": "LONG",
+   "kind": "MP",
+   "maneuver": "2 knives in 2.5 s",
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-24 throwing_knife_2026-12-24"
+   ],
+   "note": "two knife kills 2.5 s apart (window 4.94 and 7.41)"
+  },
+  {
+   "vod": "2951673665",
+   "name": "LONG_MP_2951673665_2877",
+   "impact": 2877.3,
+   "rating": "LONG",
+   "kind": "MP",
+   "maneuver": "knife then a sniper kill 1.35 s later",
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-24 throwing_knife_2026-12-24"
+   ],
+   "note": "Dec 24 eye check: XP onset 8.55 was the sniper kill, the knife hit is ~7.2 in the window"
+  },
+  {
+   "vod": "2951673665",
+   "name": "LONG_MP_2951673665_5483",
+   "impact": 5483.24,
+   "rating": "LONG",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955228694",
+   "name": "LONG_MP_2955228694_605",
+   "impact": 605.21,
+   "rating": "LONG",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "LONG_MP_2955990978_3153",
+   "impact": 3153.11,
+   "rating": "LONG",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-24 rankit_throwing_knives_2026-12-24 (A)"
+   ]
+  },
+  {
+   "vod": "2955990978",
+   "name": "LONG_MP_2955990978_4705",
+   "impact": 4705.98,
+   "rating": "LONG",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2956337061",
+   "name": "LONG_MP_2956337061_809",
+   "impact": 810.01,
+   "rating": "LONG",
+   "kind": "MP",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-24 throwing_knife_2026-12-24"
+   ]
+  },
+  {
+   "vod": "2931992210",
+   "name": "LONG_WZ_KNIFE_DOWN_2931992210_6767",
+   "impact": 6765.54,
+   "rating": "LONG",
+   "kind": "WZ_KNIFE_DOWN",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2939971395",
+   "name": "LONG_WZ_KNIFE_DOWN_2939971395_2633",
+   "impact": 2632.71,
+   "rating": "LONG",
+   "kind": "WZ_KNIFE_DOWN",
+   "maneuver": null,
+   "used_in": [
+    "2026-12-24 knife YouTube long (5:08)"
+   ]
+  },
+  {
+   "vod": "2951673665",
+   "name": "s_2951673665_2618",
+   "impact": 2618.25,
+   "impacts": [
+    2618.25,
+    2620.6
+   ],
+   "rating": "DOUBLE",
+   "kind": "MP",
+   "maneuver": "2 knives one life",
+   "used_in": [
+    "2026-12-25 throwing_knife_doubles_1",
+    "2026-12-24 knife YouTube long (5:08)"
+   ],
+   "note": null
+  },
+  {
+   "vod": "2955990978",
+   "name": "s_2955990978_3936",
+   "impact": 3936.28,
+   "impacts": [
+    3936.28,
+    3938.68,
+    3940.15
+   ],
+   "rating": "STREAK",
+   "kind": "MP",
+   "maneuver": "3 knives in 4 s, one life",
+   "used_in": [
+    "2026-12-25 throwing_knife_doubles_1",
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-24 rankit_throwing_knives_2026-12-24 (C)"
+   ],
+   "note": null
+  },
+  {
+   "vod": "2951673665",
+   "name": "s_2951673665_5543",
+   "impact": 5543.14,
+   "impacts": [
+    5543.14,
+    5548.28,
+    5552.65,
+    5553.56
+   ],
+   "rating": "STREAK",
+   "kind": "MP",
+   "maneuver": "4 knives one life (snow), last two in 0.9 s",
+   "used_in": [
+    "2026-12-25 throwing_knife_doubles_1",
+    "2026-12-24 knife YouTube long (5:08)"
+   ],
+   "note": null
+  },
+  {
+   "vod": "2956337061",
+   "name": "s_2956337061_2548",
+   "impact": 2548.44,
+   "impacts": [
+    2548.44,
+    2552.28,
+    2554.58
+   ],
+   "rating": "STREAK",
+   "kind": "MP",
+   "maneuver": "3 knives in 6 s, one life (ship)",
+   "used_in": [
+    "2026-12-24 throwing_knife_2026-12-24"
+   ],
+   "note": "Dec 24 run: checked by eye (feed + XP)"
+  },
+  {
+   "vod": "2956388876",
+   "name": "s_2956388876_3152",
+   "impact": 3152.01,
+   "impacts": [
+    3152.01,
+    3157.92
+   ],
+   "rating": "DOUBLE",
+   "kind": "MP",
+   "maneuver": "2 hatchets one life",
+   "used_in": [
+    "2026-12-24 throwing_knife_2026-12-24",
+    "2026-12-24 rankit_throwing_knives_2026-12-24 (B)"
+   ],
+   "note": "Dec 24 run: checked by eye"
+  },
+  {
+   "vod": "2956388876",
+   "name": "s_2956388876_3435",
+   "impact": 3435.14,
+   "impacts": [
+    3435.14,
+    3441.42
+   ],
+   "rating": "DOUBLE",
+   "kind": "MP",
+   "maneuver": "2 knives one life, 6 s apart",
+   "used_in": [],
+   "note": "Dec 24 run: checked by eye"
+  },
+  {
+   "vod": "2955990978",
+   "name": "s_2955990978_4705",
+   "impact": 4705.98,
+   "impacts": [
+    4705.98,
+    4711.92
+   ],
+   "rating": "DOUBLE",
+   "kind": "MP",
+   "maneuver": "long throw then a second knife ~6 s later",
+   "used_in": [],
+   "note": "one life likely, not fully confirmed"
+  }
+ ],
+ "knife_vault_note": "Built Dec 24 from fetchjobs/2026-12-24_knife_vault.json (110 Drive windows, impacts from knife_impact_xp.py) + streak checks. Streak candidates rejected Dec 24: 2951673665 2592 + 6963 (video corruption), 2956337061 2634 (middle kill is MELEE), 2956101972 441 (shotgun kills between knives), 2959779910 4093 (dies right after). XP onset can pick a gun kill (2877): check each impact by eye before use."
 }
