@@ -1022,3 +1022,12 @@ Pool checked by eye (fetchjobs/2026-12-24_throwing_knife_pool.json, 16 windows, 
 - Warzone finishers (knife on an already-downed enemy, label them as finishers): 2938405331 ~376.6 (after a sniper down), 2959458530 ~1521.9.
 - REJECTED: 2956337061 2338.9 (game says MELEE KILL), 2958328566 1739 (trade, he dies), 2945830890 Gun Game (he dies), 2938405331 2027 (no kill visible), others are SMG fights or unclear.
 v1 = plans knife_montage_plan_2026-12-24_v1.json, vertical 28.9 s. Only ~6 clean knife plays exist, so one Short, no 16:9 long video until he streams more knife kills in January.
+
+## THROWING KNIFE VAULT (Dec 24 2026)
+Colton: "we should always be finding throwing knife kills on a regular basis and creating a collection of those in a Google Drive".
+- Scanner: clipper/knife_feed_scan.py (kill feed, 3 fps, template kit/knife_icon.png + his yellow name left + red enemy right; melee scores ~0.4 and is skipped). Run it on whole streams with clipper/knifejobs/<name>.json {"vods": [...]} -> knife-scan.yml (artifacts knife-<vod>: <vod>_knife.json + sheets). It misses Warzone feed lines in some HUDs (2938405331 376 was not caught).
+- First pass Dec 24 over 57 streams: 186 feed lines -> ~108 MP throwing knife kills, 2 real Warzone knife DOWNS (2931992210 6767.3 prone in flowers, 2939971395 2633.3), ~45 Warzone finishes (NOT wanted), rest bad/unclear. 2951673665 (~50) and 2955990978 (~20) are knife-heavy MP streams; 2951673665 has heavy video corruption in places.
+- KEEP: MP knife/hatchet kills he threw; Warzone knife throws that down/kill a STANDING enemy. NEVER: Warzone finishes on downed enemies ("those aren't impressive"), melee, trades, unclear.
+- COOL FACTOR (Colton): distance and maneuvers score extra: long throws, jumping off stairs and turning to hit, turning while being shot, low health, 1vX, through smoke, knife then more kills.
+- Drive: fetchjobs with "drive": {"folder": "Throwing Knife Vault", "sub": ...} (fetch-windows.yml uploads the windows under the MrHype420 archive folder / Throwing Knife Vault). Names start LONG_/MID_/CLOSE_. Never "Daily Clips" (auto-posted).
+- Montage v2 (knife_montage_plan_2026-12-24_v2.json, 36 s vertical): balcony hook, LONG THROWS (2945830890 15765, 2955990978 4705, 2945830890 16316, 2955990978 3153), WARZONE KNIFE DOWNS (2931992210 6767, 2939971395 2633), 2954152641 1277 quickscope then hatchet, finale knife then two snipes (2959549470).

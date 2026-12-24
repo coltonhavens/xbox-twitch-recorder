@@ -1,0 +1,12 @@
+{"vertical": true, "drop_at": 1.0, "headline": "WATCH TILL THE END",
+ "plays": [
+  {"src": "/home/claude/work/tk/raw/t01_mp_605.mp4", "a": 9.3, "b": 11.2, "shots": [10.15], "hook": true, "hook_text": "KNIFE TO THE BALCONY", "replay": false},
+  {"src": "/home/claude/work/tk/raw2/k06_snd_1v2.mp4", "a": 7.4, "b": 10.2, "shots": [8.95], "title": "MW4 THROWING KNIFE MONTAGE", "chapter": "LONG THROWS", "chapter_sub": "no gun, just the knife", "replay": false},
+  {"src": "/home/claude/work/tk/raw2/k01_yard_long.mp4", "a": 7.7, "b": 10.2, "shots": [9.2], "replay": false},
+  {"src": "/home/claude/work/tk/raw2/k07_snd_corridor.mp4", "a": 7.6, "b": 10.2, "shots": [9.2], "replay": false},
+  {"src": "/home/claude/work/tk/raw2/k03_deck_long.mp4", "a": 7.9, "b": 10.1, "shots": [9.1], "replay": false},
+  {"src": "/home/claude/work/tk/raw2/k15_wz_down_flowers.mp4", "a": 7.8, "b": 10.4, "shots": [9.1], "chapter": "WARZONE KNIFE DOWNS", "chapter_sub": "the knife drops him", "replay": false},
+  {"src": "/home/claude/work/tk/raw2/k16_wz_down.mp4", "a": 7.8, "b": 10.2, "shots": [9.1], "replay": false},
+  {"src": "/home/claude/work/tk/raw2/k21_qs_then_hatchet.mp4", "a": 7.8, "b": 10.2, "shots": [9.2], "replay": false},
+  {"src": "/home/claude/work/tk/raw/t10b_quad_full.mp4", "a": 8.6, "b": 18.8, "shots": [9.95, 14.05, 17.62], "style": "k3", "chapter": "KNIFE, THEN THE SNIPER", "chapter_sub": "three kills, one life", "replay": false}
+ ]}
