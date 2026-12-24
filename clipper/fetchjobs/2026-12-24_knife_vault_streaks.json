@@ -1,0 +1,68 @@
+{
+ "drive": {
+  "folder": "Throwing Knife Vault",
+  "sub": "streaks and doubles"
+ },
+ "windows": [
+  {
+   "vod": "2951673665",
+   "start": 5536.1,
+   "end": 5557.6,
+   "name": "STREAK_MP_2951673665_5543_4_knives_one_life"
+  },
+  {
+   "vod": "2955990978",
+   "start": 3929.3,
+   "end": 3944.2,
+   "name": "STREAK_MP_2955990978_3936_3_knives_4s"
+  },
+  {
+   "vod": "2956337061",
+   "start": 2541.4,
+   "end": 2558.6,
+   "name": "STREAK_MP_2956337061_2548_3_knives_6s"
+  },
+  {
+   "vod": "2951673665",
+   "start": 2611.2,
+   "end": 2624.6,
+   "name": "DOUBLE_MP_2951673665_2618_one_life"
+  },
+  {
+   "vod": "2956388876",
+   "start": 3145.0,
+   "end": 3161.9,
+   "name": "DOUBLE_MP_2956388876_3152_2_hatchets"
+  },
+  {
+   "vod": "2956388876",
+   "start": 3428.1,
+   "end": 3445.4,
+   "name": "DOUBLE_MP_2956388876_3435_one_life"
+  },
+  {
+   "vod": "2955990978",
+   "start": 4699.0,
+   "end": 4715.9,
+   "name": "DOUBLE_MP_2955990978_4705_long_then_second"
+  },
+  {
+   "vod": "2951673665",
+   "start": 2671.6,
+   "end": 2685.1,
+   "name": "DOUBLE_MP_2951673665_2678_2_long_knives_2s"
+  },
+  {
+   "vod": "2951673665",
+   "start": 9107.0,
+   "end": 9120.0,
+   "name": "DOUBLE_MP_2951673665_9115_snipe_then_knife"
+  },
+  {
+   "vod": "2959549470",
+   "start": 183.9,
+   "end": 201.6,
+   "name": "STREAK_MP_2959549470_190_knife_then_2_snipes"
+  }
+ ]
+}
