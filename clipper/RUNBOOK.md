@@ -994,6 +994,10 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
   "If you love sniping clips, watch to the end and rate the last one 1 to 10." Vary the line daily, keep the end + comment ask.
 
 ## YOUTUBE LONG-FORM SNIPER MONTAGE, 1 A DAY (Colton, Dec 23 2026: "do this but for a full youtube video... 2 to 5 min... keyword driven SEO and AEO... 1 a day")
+- SPEED RULE v3 (Colton Dec 24, after v2): slow-mo and replay ONLY on the hook cold open and on collaterals (one bullet, 2+ kills). Every other play
+  runs fully at real speed (no slow ramps, no banner fast-forward/freeze) with the K5 look (flash, roll, flare, zoom). Music: the N2 slam (13.73 s) lands
+  on the hook shot (plan "drop_at"). Collaterals chapter goes LAST. Example: ytlong_plan_2026-12-24_v3.json. This edit is the favorite: Colton wants it
+  as a skill and as Shorts too (reusing the same clips in new orders is fine for this format).
 - REPLAY RULE (Colton Dec 24): instant replay + extra slow-mo ONLY on one-bullet multi-kills (collateral doubles/triples), the top-rank clips.
   Every other play runs at regular speed with the K5 edits (no replay). In plan.json set "replay": true only on those plays.
 - Builder: gamehype/oneshot_styles/ytlong.py plan.json OUTDIR (16:9, K5 roll + flare per play, instant REPLAY (collaterals only) at 0.3x,

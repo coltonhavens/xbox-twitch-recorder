@@ -23,6 +23,8 @@ def render_play(k, p):
     E.load(p["src"], max(0, p["a"] - 1.0), max(p["b"], (p.get("ban") or 0) + 0.5) + 1.6)
     S = p["shots"]; k3 = p.get("style") == "k3"
     tens, tens_sp, post, post_sp, gap_sp = (0.15, 0.5, 0.4, 0.35, 1.0) if k3 else (0.1, 0.6, 0.25, 0.3, 1.25)
+    slow = bool(p.get("replay") or p.get("hook"))      # Colton Dec 24: slow-mo ONLY on collaterals; everything else real speed
+    if not slow: tens_sp = post_sp = gap_sp = 1.0
     tl = TL(); t = p["a"]
     if p.get("hook"):            # cold open: the shot itself in slow motion, then the play from the top
         s = S[0]; tl.play(s - 0.5, s, 0.5); tl.mark("hookimp"); tl.freeze(s + 0.034, 0.5); tl.play(s, s + 0.6, 0.3); tl.mark("hookend")
@@ -30,11 +32,11 @@ def render_play(k, p):
         tl.play(t, s - tens, 1.0 if i == 0 else gap_sp); tl.mark(f"t{i}")
         tl.play(s - tens, s, tens_sp); tl.mark(f"imp{i}")
         tl.play(s, s + post, post_sp); t = s + post
-    if p.get("ban"):
+    if p.get("ban") and slow:
         tl.play(t, S[-1] + 0.6); tl.mark("run"); tl.play(S[-1] + 0.6, p["ban"] - 0.12, 3.0); tl.play(p["ban"] - 0.12, p["ban"])
         tl.mark("ban"); tl.freeze(p["ban"], 0.35); tl.play(p["ban"], p["ban"] + 0.4)
     else:
-        tl.play(t, p["b"]); tl.mark("run"); tl.mark("ban")
+        tl.play(t, p["b"] if slow or not p.get("ban") else min(p["b"], S[-1] + 0.9)); tl.mark("run"); tl.mark("ban")
     tl.mark("rep")
     if p.get("replay", False):    # instant replay only for one-bullet multi-kills (collaterals), Colton Dec 24
         for i, s in enumerate(S):
@@ -106,9 +108,10 @@ joined = os.path.join(OUTD, "joined.mp4")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", joined], check=True)
 total = sum(d for _, d, _ in parts)
 m = E.wav(E.CL + "/music/N2_dubstep_140bpm.mp3"); loop = m[int(13.73 * SR):int(56.0 * SR)]
-bed = m[:int(56.0 * SR)]
+DROP_AT = float(plan.get("drop_at", 1.0))           # output second of the hook shot: the N2 slam (13.73 s) lands there
+bed = m[int(max(0.0, 13.73 - DROP_AT) * SR):int(56.0 * SR)]
 while len(bed) < total * SR + SR: bed = np.concatenate([bed, loop])
-bed = bed[:int(total * SR) + 1] * 0.22
+bed = bed[:int(total * SR) + 1] * float(plan.get("music_vol", 0.22))
 t0 = 0.0
 for o, d, k3 in parts:
     if k3: bed[int(t0 * SR):int((t0 + d) * SR)] *= 0.25
