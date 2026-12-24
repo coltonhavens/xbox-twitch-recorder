@@ -4896,6 +4896,21 @@
    "maneuver": "long throw then a second knife ~6 s later",
    "used_in": [],
    "note": "one life likely, not fully confirmed"
+  },
+  {
+   "vod": "2951673665",
+   "name": "STREAK_MP_2951673665_2663_3_knives_17s",
+   "impact": 2663.75,
+   "impacts": [
+    2663.75,
+    2678.66,
+    2681.13
+   ],
+   "rating": "STREAK",
+   "kind": "MP",
+   "maneuver": "3 knives one life (Paris), last two long throws 2.5 s apart",
+   "used_in": [],
+   "note": "checked by eye Dec 24 (fetchjobs/2026-12-24_knife_cluster_check.json): feed shows 3 MrHype knife lines, continuous footage, no death"
   }
  ],
  "knife_vault_note": "Built Dec 24 from fetchjobs/2026-12-24_knife_vault.json (110 Drive windows, impacts from knife_impact_xp.py) + streak checks. Streak candidates rejected Dec 24: 2951673665 2592 + 6963 (video corruption), 2956337061 2634 (middle kill is MELEE), 2956101972 441 (shotgun kills between knives), 2959779910 4093 (dies right after). XP onset can pick a gun kill (2877): check each impact by eye before use.",
@@ -4933,7 +4948,7 @@
    "t_first": 2663.7,
    "t_last": 2684.7,
    "feed_hits": 2,
-   "status": "checking Dec 24 (fetchjobs/2026-12-24_knife_cluster_check.json)"
+   "status": "STREAK: 3 knives one life, 2663.75/2678.66/2681.13"
   },
   {
    "vod": "2951673665",
@@ -4947,14 +4962,14 @@
    "t_first": 9097.7,
    "t_last": 9119.7,
    "feed_hits": 2,
-   "status": "checking Dec 24 (fetchjobs/2026-12-24_knife_cluster_check.json)"
+   "status": "rejected as one run: knife 9097.7, snipe+knife DOUBLE KILL 9114.6/9115, knife 9138, knife 9153 over 56 s with video corruption ~9128 and a possible death ~9146. Story note: knifed Sergiozuazua17 twice and sniped him once."
   },
   {
    "vod": "2951673665",
    "t_first": 9138.7,
    "t_last": 9158.7,
    "feed_hits": 2,
-   "status": "checking Dec 24 (fetchjobs/2026-12-24_knife_cluster_check.json)"
+   "status": "rejected as one run: knife 9097.7, snipe+knife DOUBLE KILL 9114.6/9115, knife 9138, knife 9153 over 56 s with video corruption ~9128 and a possible death ~9146. Story note: knifed Sergiozuazua17 twice and sniped him once."
   },
   {
    "vod": "2951673665",
