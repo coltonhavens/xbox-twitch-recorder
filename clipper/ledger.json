@@ -3552,5 +3552,27 @@
    "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-24_r3.json",
    "posted": "Daily Clips/2026-12-24 (Mac poster)"
   }
+ ],
+ "knife_rankit": [
+  {
+   "date": "2026-12-24",
+   "queued": "Daily Clips/2026-12-24/rankit_throwing_knives_1.mp4",
+   "A": "2945830890 15765 long throw S&D (yard)",
+   "B": "2945830890 16316 long throw S&D (hallway)",
+   "C": "2951673665 double 5560.6/5561.5 snow"
+  }
+ ],
+ "knife_shorts": [
+  {
+   "date": "2026-12-25",
+   "queued": "Daily Clips/2026-12-25/throwing_knife_doubles_1.mp4",
+   "plan": "knife_doubles_plan_2026-12-24.json",
+   "hook": "2951673665 snow double, first hit",
+   "plays": [
+    "2951673665 2618 double",
+    "2955990978 3936 triple",
+    "2951673665 5543 snow double (finale)"
+   ]
+  }
  ]
 }
