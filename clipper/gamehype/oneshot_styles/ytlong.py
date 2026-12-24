@@ -29,6 +29,9 @@ HEADBOX = _headbox(plan["headline"]) if plan.get("headline") else None
 def lower_third(txt, sub=None):
     return [(E.flat(txt, 54, E.WHT, E.POPP, bg=(200, 30, 30)), *POS["lt"], 1.0)] + ([(E.flat(sub, 34, E.WHT, E.POPP, bg=(15, 15, 25)), *POS["lt2"], 1.0)] if sub else [])
 
+FEED_MP = [0, 360, 360, 480]      # MW4 multiplayer kill feed in a 1280x720 frame (left, above the minimap stack); set "feed" per play for other HUDs
+MAG = plan.get("feed_mag", True)
+MAG_DST, MAG_W = ((540, 540), 760) if VERT else ((330, 640), 600)
 def render_play(k, p):
     E.load(p["src"], max(0, p["a"] - 1.0), max(p["b"], (p.get("ban") or 0) + 0.5) + 1.6)
     S = p["shots"]; k3 = p.get("style") == "k3"
@@ -93,6 +96,13 @@ def render_play(k, p):
         if VERT and plan.get("headline") and not (p.get("hook") and t < M.get("hookend", 0) + 0.6) and not (p.get("title") and 0.3 <= t < 3.3):
             ov.append((HEADBOX, 540, 150, 1.0))
         if p.get("chapter") and t < 2.6: ov += lower_third(p["chapter"], p.get("chapter_sub"))
+        # KILL FEED MAGNIFIER (Colton Dec 24 2026: "you're missing that feature... in slow motion you can't tell they're double kills"):
+        # on every multi-kill or collateral, the game's own kill feed enlarged from the first hit to the end of the play;
+        # during the replay it holds the feed as it looks after the last kill so all the lines are readable.
+        if MAG and (len(S) >= 2 or p.get("replay")) and t >= M["imp0"] + 0.12:
+            box = p.get("feed", FEED_MP)
+            src_t = S[-1] + 0.7 if M["rep"] <= t < M["end"] else st
+            e["mags"] = [{"box": box, "dst": MAG_DST, "w": MAG_W, "src_t": src_t, "border": (216, 182, 41)}]
         e["overlays"] = ov; return e
     def audio(game, dur):
         g = gamebuf(game, dur, 0.9); L = []

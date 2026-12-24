@@ -65,3 +65,6 @@ plan.json (times in each source file, seconds):
 
 ## Dopamine look on every edit (Colton, Dec 24 2026)
 Every edit made with this skill gets the Sniper Montage K5 hit stack on each kill (white flash, camera roll, anamorphic flare, punch zoom, colour split, bass hit + chime), a slow-mo one-shot hook with the music slam on the shot, slow-mo/replay only on the hook and collaterals, real speed everywhere else. See RUNBOOK DEC 10 STANDING RULES. Don't re-edit old videos.
+
+## Kill feed magnifier (Colton, Dec 24 2026)
+Every multi-kill and collateral shows the game's kill feed enlarged from the first hit to the end of the play (held on the full feed during the replay), so viewers can see it was a double or triple. Automatic in ytlong.py; set "feed" per play when the HUD is not MW4 multiplayer.
