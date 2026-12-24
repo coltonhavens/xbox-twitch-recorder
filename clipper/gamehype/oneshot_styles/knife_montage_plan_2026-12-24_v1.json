@@ -1,0 +1,9 @@
+{"vertical": true, "drop_at": 1.0, "headline": "WATCH TILL THE END",
+ "plays": [
+  {"src": "/home/claude/work/tk/raw/t01_mp_605.mp4", "a": 9.3, "b": 11.2, "shots": [10.15], "hook": true, "hook_text": "KNIFE TO THE BALCONY", "replay": false},
+  {"src": "/home/claude/work/tk/raw/t11_snd_298.mp4", "a": 8.4, "b": 11.0, "shots": [9.95], "title": "MW4 THROWING KNIFE MONTAGE", "chapter": "FIRST BLOOD", "chapter_sub": "Search and Destroy", "replay": false},
+  {"src": "/home/claude/work/tk/raw/t02_snd_3426.mp4", "a": 8.7, "b": 11.2, "shots": [10.1], "replay": false},
+  {"src": "/home/claude/work/tk/raw/t04_wz_376.mp4", "a": 8.4, "b": 11.4, "shots": [10.6], "chapter": "WARZONE FINISHERS", "chapter_sub": "down them, then knife them", "replay": false},
+  {"src": "/home/claude/work/tk/raw/t12_heywhatsup_1521.mp4", "a": 9.0, "b": 11.0, "shots": [10.2], "replay": false},
+  {"src": "/home/claude/work/tk/raw/t10b_quad_full.mp4", "a": 8.6, "b": 18.8, "shots": [9.95, 14.05, 17.62], "style": "k3", "chapter": "KNIFE, THEN THE SNIPER", "chapter_sub": "three kills, one life", "replay": false}
+ ]}

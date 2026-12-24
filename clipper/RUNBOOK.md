@@ -1014,3 +1014,11 @@ STREAK RUN scheduled Dec 23: drivejobs/2026-12-23_streak_run_schedule.json put i
   ytlong.py now also makes the vertical Short ("vertical": true, "headline"). Dec 24: v3 16:9 to YouTube (Mac command) + 3 vertical rotations
   (full, triples only, collaterals only) queued in Daily Clips/2026-12-24. Rotations are logged in ledger.json "montage_rotations"; reuse of clips is fine,
   never repeat an order. Until he streams again (January), keep rotating the verified plays.
+
+## THROWING KNIFE MONTAGE (Dec 24 2026, same skill as the Sniper Montage)
+Colton: "take the same editing skill and do it for throwing knives". Same tool: gamehype/oneshot_styles/ytlong.py with a plan whose "shots" are knife IMPACT times (kill feed knife icon appears ~0.05-0.1 s later).
+Pool checked by eye (fetchjobs/2026-12-24_throwing_knife_pool.json, 16 windows, kill at window second 10):
+- CLEAN MP throws: 2955228694 ~605.55 balcony throw (feed knife -> NJ9YDeezNuutz); 2955228694 ~3426.2 S&D first blood by the tractor; 2958722806 ~297.95 S&D thrown hatchet first blood on austinkilla21; 2959549470 ~190.95 knife then snipes at 195.05 and 198.62 (3 kills one life; the 4th, 207.5, came after a MISSED shot at 206.06, so cut before it).
+- Warzone finishers (knife on an already-downed enemy, label them as finishers): 2938405331 ~376.6 (after a sniper down), 2959458530 ~1521.9.
+- REJECTED: 2956337061 2338.9 (game says MELEE KILL), 2958328566 1739 (trade, he dies), 2945830890 Gun Game (he dies), 2938405331 2027 (no kill visible), others are SMG fights or unclear.
+v1 = plans knife_montage_plan_2026-12-24_v1.json, vertical 28.9 s. Only ~6 clean knife plays exist, so one Short, no 16:9 long video until he streams more knife kills in January.
