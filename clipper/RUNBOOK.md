@@ -1037,3 +1037,9 @@ Colton: "we should always be finding throwing knife kills on a regular basis and
 - Knife Rank It: rankit.py works for knives (rankit_knife_1.json): A long throw, B long throw, C knife double. Throwing-knife Rank It goes in the daily Rank It rotation once the vault has fresh plays.
 - FULL YOUTUBE KNIFE VIDEO (Dec 24): every vault kill back to back, 16:9 (Colton: "an actual sideways YouTube video not a short"), 5:08, 107 plays (100+ kills): hook = snow double first hit (only slow-mo), CLOSE -> MID -> LONG -> WARZONE knife downs -> doubles/streaks, snow run last. Plan gamehype/oneshot_styles/knife_youtube_long_2026-12-24.json (each single = impact-1.8 to impact+0.9, impact from knife_impact_xp.py). Render ~45 min (nohup).
 - TITLE STYLE (Colton Dec 24): "Throwing Knives? Watch Till the End" (and the same for snipers: "Sniper Rifles? Watch Till the End"), then the SEO keywords: e.g. "Throwing Knives? Watch Till the End: 100+ MW4 Throwing Knife Kills | Modern Warfare 4".
+
+## NIGHTLY NOTES Dec 24
+- Twitch now lists ZERO VODs (2960082655 expired). Last stream is still Dec 16. Every preview needs a fetch-windows job.
+- Unused ledger multikills/oneshots: all doubles with no line of his (his_line null), so none pass the voice + context + 4-kill rules alone. 0 clips made.
+- GHL had only 3 @mrhype4208 posts scheduled for Dec 24-28 (2 of them old "N-day-47k" repeats queued earlier); 8 finished videos from Dec 23-24 sat in Daily Clips unscheduled, so the Mac poster had not run.
+- "Archive completed Twitch VODs to Drive" (main) failed its last 3 runs: CalledProcessError on old VODs 2923236977 / 2945981558 (already expired on Twitch).
