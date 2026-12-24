@@ -3613,6 +3613,19 @@
     "2956388876 3152 two hatchets",
     "2956337061 2548 three knives (finale)"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "queued": "Daily Clips/2026-12-25/throwing_knife_streaks_2026-12-25.mp4",
+   "plan": "knife_short_streaks_k3.json",
+   "hook": "2955990978 3936 third knife (3 KNIVES. 4 SECONDS.)",
+   "plays": [
+    "2951673665 2618 double",
+    "2956337061 2548 three in 6 s",
+    "2955990978 3936 three in 4 s",
+    "2951673665 5543 four in one life (finale)"
+   ],
+   "note": "Colton's favorite (Dec 24): knife streaks = his highest grade. This is the Dec 25 knife Short: the Dec 25 run should not make another."
   }
  ],
  "knife_youtube_long": [
@@ -4885,5 +4898,134 @@
    "note": "one life likely, not fully confirmed"
   }
  ],
- "knife_vault_note": "Built Dec 24 from fetchjobs/2026-12-24_knife_vault.json (110 Drive windows, impacts from knife_impact_xp.py) + streak checks. Streak candidates rejected Dec 24: 2951673665 2592 + 6963 (video corruption), 2956337061 2634 (middle kill is MELEE), 2956101972 441 (shotgun kills between knives), 2959779910 4093 (dies right after). XP onset can pick a gun kill (2877): check each impact by eye before use."
+ "knife_vault_note": "Built Dec 24 from fetchjobs/2026-12-24_knife_vault.json (110 Drive windows, impacts from knife_impact_xp.py) + streak checks. Streak candidates rejected Dec 24: 2951673665 2592 + 6963 (video corruption), 2956337061 2634 (middle kill is MELEE), 2956101972 441 (shotgun kills between knives), 2959779910 4093 (dies right after). XP onset can pick a gun kill (2877): check each impact by eye before use.",
+ "knife_streak_candidates": [
+  {
+   "vod": "2931992210",
+   "t_first": 1414.7,
+   "t_last": 1433.0,
+   "feed_hits": 2,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2931992210",
+   "t_first": 3099.3,
+   "t_last": 3117.7,
+   "feed_hits": 2,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2951673665",
+   "t_first": 2512.7,
+   "t_last": 2528.3,
+   "feed_hits": 2,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2951673665",
+   "t_first": 2574.7,
+   "t_last": 2600.7,
+   "feed_hits": 2,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2951673665",
+   "t_first": 2663.7,
+   "t_last": 2684.7,
+   "feed_hits": 2,
+   "status": "checking Dec 24 (fetchjobs/2026-12-24_knife_cluster_check.json)"
+  },
+  {
+   "vod": "2951673665",
+   "t_first": 4702.3,
+   "t_last": 4717.3,
+   "feed_hits": 2,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2951673665",
+   "t_first": 9097.7,
+   "t_last": 9119.7,
+   "feed_hits": 2,
+   "status": "checking Dec 24 (fetchjobs/2026-12-24_knife_cluster_check.json)"
+  },
+  {
+   "vod": "2951673665",
+   "t_first": 9138.7,
+   "t_last": 9158.7,
+   "feed_hits": 2,
+   "status": "checking Dec 24 (fetchjobs/2026-12-24_knife_cluster_check.json)"
+  },
+  {
+   "vod": "2951673665",
+   "t_first": 13142.0,
+   "t_last": 13163.0,
+   "feed_hits": 2,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2955990978",
+   "t_first": 3153.7,
+   "t_last": 3169.0,
+   "feed_hits": 2,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2955990978",
+   "t_first": 3321.7,
+   "t_last": 3331.3,
+   "feed_hits": 2,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2955990978",
+   "t_first": 4829.0,
+   "t_last": 4852.3,
+   "feed_hits": 2,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2956337061",
+   "t_first": 1184.7,
+   "t_last": 1199.0,
+   "feed_hits": 2,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2957874938",
+   "t_first": 5615.3,
+   "t_last": 5629.3,
+   "feed_hits": 2,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2958577219",
+   "t_first": 2183.3,
+   "t_last": 2198.0,
+   "feed_hits": 2,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2930265100",
+   "t_first": 1369.7,
+   "t_last": 1378.3,
+   "feed_hits": 1,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2939971395",
+   "t_first": 196.0,
+   "t_last": 204.0,
+   "feed_hits": 1,
+   "status": "unchecked"
+  },
+  {
+   "vod": "2957978413",
+   "t_first": 1145.0,
+   "t_last": 1155.3,
+   "feed_hits": 1,
+   "status": "unchecked"
+  }
+ ],
+ "knife_streak_candidates_note": "From the Dec 24 knife feed scan of 57 streams: knife feed hits within 20 s of each other (or one long feed run >= 7 s) not yet checked by eye. Each daily run: fetch and check the top 2-3 unchecked (one life? all thrown knives? no melee/gun kill between?), set status to STREAK/DOUBLE/rejected (+ why), add real ones to knife_vault and the Drive vault. New streams get the same cluster pass after the knife scan."
 }
