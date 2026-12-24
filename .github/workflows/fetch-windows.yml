@@ -12,7 +12,7 @@ jobs:
   fetch:
     if: github.repository == 'coltonhavens/xbox-twitch-recorder'
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
@@ -41,6 +41,21 @@ jobs:
               print(w["name"], "ok" if r.returncode == 0 else "FAILED", flush=True)
           PY
           ls -la win
+      - name: Save to Drive (vault jobs only)
+        env:
+          XTR_DRIVE_AUTH: ${{ secrets.XTR_DRIVE_AUTH }}
+        run: |
+          # A fetchjob with "drive": {"folder", "sub"} also files the windows in Drive, e.g. the Throwing Knife Vault
+          # (Colton Dec 24 2026). Never "Daily Clips": that folder is auto-posted by the Mac poster.
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'clipper/fetchjobs/' | grep '\.json$' | head -1)
+          python3 - "$f" <<'PY'
+          import glob, json, os, subprocess, sys
+          d = json.load(open(sys.argv[1])).get("drive")
+          if not d: sys.exit(0)
+          if d["folder"] == "Daily Clips": raise SystemExit("vault jobs never go to Daily Clips")
+          files = sorted(glob.glob("win/*.mp4"))
+          subprocess.run([sys.executable, "clipper/upload_to_drive.py", d["sub"], *files], check=True, env={**os.environ, "DRIVE_PARENT": d["folder"]})
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: windows
