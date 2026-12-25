@@ -1061,3 +1061,12 @@ Colton: "we should always be finding throwing knife kills on a regular basis and
 - "Make sure you save these... when I start streaming more, we'll just keep adding to that arsenal." Every verified streak/double goes to Drive "Throwing Knife Vault/streaks and doubles" (fetchjob with "drive"), named STREAK_/DOUBLE_MP_<vod>_<sec>_<what>, and to ledger knife_vault. First batch Dec 24: fetchjobs/2026-12-24_knife_vault_streaks.json (10 clips).
 - "Make sure you're actually looking for these kind of kills on a regular basis... from all my streams, past ones too": ledger "knife_streak_candidates" holds the unchecked knife clusters from the 57 past streams (feed hits within 20 s). EVERY daily run, new stream or not: fetch + check the top 2-3 unchecked ones by eye and mark them; on new streams run the same cluster pass after knife-scan.yml. Report how many are left.
 - Favorite edit: Throwing Knife Streaks Short (knife_short_streaks_k3.json, queued for Dec 25). When there are enough new runs, make more streak-only Shorts and a streaks Rank It.
+
+## NIGHTLY NOTES Dec 25
+- Still no stream newer than Dec 16 (Twitch lists 0 VODs). 0 clips made: nothing passed voice + context + kills-on-screen.
+- Checked 11 old-stream windows from transcript lines (fetchjobs/2026-12-25_nightly*.json, results in ledger vods notes). Base.en lines inside long segments
+  ("quick scope", "I got him", "let's go") are mostly teammates/party or sit on menus: run voicetag.py before trusting any line.
+- New pool entry: 2956388876 ~5998 game-winning one-shot in S&D (VICTORY 6-5, final killcam his), mic off: one-shot montage / Rank It material.
+- GHL queue Dec 25 09:00Z: 9 @mrhype4208 posts through Dec 26 22:15Z, but 2 are duplicates (the Mac poster re-scheduled throwing-knife-doubles-1 at Dec 25
+  18:00Z next to the direct 18:15Z one, and sniper-montage-r3-collaterals at Dec 25 16:00Z next to the direct Dec 26 22:15Z one) and 2 are old
+  "N-day-XXk" repeats (5-fri-47k Dec 25 14:00Z, 6-sat-32k Dec 26 14:00Z) the Mac poster keeps adding. The Dec 24 Daily Clips videos are not scheduled yet.
