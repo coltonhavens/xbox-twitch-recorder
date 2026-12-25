@@ -1,0 +1,11 @@
+{
+ "vertical": true,
+ "drop_at": 1.0,
+ "headline": "WATCH THE LAST ONE",
+ "plays": [
+  {"src": "/home/claude/work/oneshot_test/raw/p3_shipment_qs_kingslayer_triple.mp4", "a": 13.6, "b": 14.6, "shots": [14.047], "hook": true, "hook_text": "3 QUICKSCOPES. ONE LIFE.", "replay": false},
+  {"src": "/home/claude/work/oneshot_test/raw/p2_shipment_collateral.mp4", "a": 10.4, "b": 15.4, "shots": [11.44, 14.88], "title": "MW4 SIGNAL 50 SNIPER MONTAGE", "chapter": "ONE MAP. NO MERCY.", "chapter_sub": "Signal 50, Shipment", "replay": false},
+  {"src": "/home/claude/work/oneshot_test/raw/p1_shipment_triple_2s.mp4", "a": 10.2, "b": 13.9, "shots": [11.28, 12.18, 13.2], "chapter": "TRIPLE KILLS", "chapter_sub": "three snipes, one life", "replay": false},
+  {"src": "/home/claude/work/oneshot_test/raw/p3_shipment_qs_kingslayer_triple.mp4", "a": 8.55, "b": 15.0, "shots": [9.176, 12.045, 14.047], "ban": 17.74, "style": "k3", "replay": false}
+ ]
+}

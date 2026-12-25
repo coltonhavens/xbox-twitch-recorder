@@ -1070,3 +1070,10 @@ Colton: "we should always be finding throwing knife kills on a regular basis and
 - GHL queue Dec 25 09:00Z: 9 @mrhype4208 posts through Dec 26 22:15Z, but 2 are duplicates (the Mac poster re-scheduled throwing-knife-doubles-1 at Dec 25
   18:00Z next to the direct 18:15Z one, and sniper-montage-r3-collaterals at Dec 25 16:00Z next to the direct Dec 26 22:15Z one) and 2 are old
   "N-day-XXk" repeats (5-fri-47k Dec 25 14:00Z, 6-sat-32k Dec 26 14:00Z) the Mac poster keeps adding. The Dec 24 Daily Clips videos are not scheduled yet.
+
+## DAILY RUN Dec 25 (scheduled task, evening)
+- No new stream (Twitch lists 0 VODs). Built + queued in Daily Clips/2026-12-25 (drivejobs/2026-12-25_daily_run.json): style test DAY 2 (K5 + K3), sniper rotation r5 (one map: Shipment, hook = p3 third quickscope), Knife Rank It 3 (rankit_knife_3.json: 5483 long / 4705 two knives / 2548 three in 6 s).
+- Style test day 2 plays (checked frame by frame, shot = muzzle-flash frame): 2958701826 ~113.1 and ~150.6 Domination quickscopes (q4_game1_singles, enemy in scope, ammo 7>6, 120 XP) + 2956388876 ~5997.9 S&D final-round one-shot (2 VS 0, VICTORY 6-5). Source /home/claude/work/st2/comb.mp4 (shots 3.80/10.13/15.42, ban 16.55). Audio onsets ran ~0.1-0.4 s LATE vs the flash frame here: trust frames.
+- Not built: sniper/any Rank It (only ~2 clean unused one-shots left: 2958701826 ~133.4, 2958962421 ~1017.6 Mosin down), YouTube montage (0 new plays), knife Short (the Dec 25 Short was queued by the Dec 24 run).
+- Knife streak candidates checked (fetchjobs/2026-12-25_knife_streak_check_daily.json): 2955990978 3153 + 4829 and 2951673665 4702 all REJECTED (he dies between the knives). 12 unchecked left.
+- rankit.py died silently once under nohup next to two other renders (no error in log, only the .v.mp4 left): rerun in the foreground.

@@ -108,7 +108,7 @@
      "triple_clip_that"
     ]
    ],
-   "note": "Nov 16 stream; nightly run. Skipped 2096-2132 (sarcastic 'I'm so good' after a 12th place — an 'I suck' clip, no meme sounds yet) and 6150-6195 (single down)."
+   "note": "Nov 16 stream; nightly run. Skipped 2096-2132 (sarcastic 'I'm so good' after a 12th place \u2014 an 'I suck' clip, no meme sounds yet) and 6150-6195 (single down)."
   },
   "2930581958": {
    "transcribed": true,
@@ -200,7 +200,7 @@
      "triple_threat_thursday_montage"
     ]
    ],
-   "note": "Nov 17-18 stream (2h8m); nightly run 2026-11-18. Unused for later: 44-152 bot-lobby downs (many); 1651-1678 only a double (KAPALOT banner twice, MOTIONWARRIOR12) then dies, no real voice lines — checked 2026-11-20; 1743-1753 double; 2090-2126 downs; 2940-2981 triple over 40s; 3243-3271 3-4 downs in 28s; 4896-4922 downs; 2002-2033 'bot killed me with a pistol' rant (I-suck clip, skipped). No longshots/knives found (medal_scan)."
+   "note": "Nov 17-18 stream (2h8m); nightly run 2026-11-18. Unused for later: 44-152 bot-lobby downs (many); 1651-1678 only a double (KAPALOT banner twice, MOTIONWARRIOR12) then dies, no real voice lines \u2014 checked 2026-11-20; 1743-1753 double; 2090-2126 downs; 2940-2981 triple over 40s; 3243-3271 3-4 downs in 28s; 4896-4922 downs; 2002-2033 'bot killed me with a pistol' rant (I-suck clip, skipped). No longshots/knives found (medal_scan)."
   },
   "2931853788": {
    "transcribed": true,
@@ -315,7 +315,7 @@
   "2935586660": {
    "transcribed": true,
    "clipped": [],
-   "note": "Nov 20 stream (64m): MW3 Search & Destroy, no Warzone kill banner; audio goes silent after ~1150s. Checked 115-180 'did you see my 360 bro' — on-screen moment unclear (killcam not clearly his), ends with him dying; skipped."
+   "note": "Nov 20 stream (64m): MW3 Search & Destroy, no Warzone kill banner; audio goes silent after ~1150s. Checked 115-180 'did you see my 360 bro' \u2014 on-screen moment unclear (killcam not clearly his), ends with him dying; skipped."
   },
   "2935372195": {
    "transcribed": true,
@@ -612,7 +612,7 @@
      "final_circle_thats_called_knowledge (plans/2026-12-19)"
     ]
    ],
-   "note": "Nov 24-25 night stream (3h52m) Warzone Resurgence with randoms Drewjackson70 / unknown96db / packers6912 (later Panda, Richard). Nightly run 2026-11-25. TIMING: Twitch muted fragments 6486-6666 (18 x 10s); the Audio_Only fetch decoded them to nothing, so transcripts/2939971395.json was shifted +180s for every line at/after wav 6486 (cross-correlated video vs wav: offset exactly 180s). The VAD base.en timestamps also drift late in the stream (water-tower line was ~180s later still at ~12620) — always confirm with a medium.en window. 20-kill VICTORY game ends ~1603 (his personal best). Banner downs: 1011, 1047, 1066, 1080, 1115, 1239, 1304, 1310, 1383.4 GETEMJEL (clipped), 1406, 1439, 1449, 1480, 1487, 1543, 1558, 2075, 2092, 2198, 2304, 2507, 3450, 4114, 4471, 4538, 5184, 5930, 5952, 5964, 5984, 6012, 6909, 6942, 7061, 7221, 7590, 7725, 7883, 7908, 7971/7974 (double), 8203, 8260, 8523, 8594, 8835, 9114, 9138, 9180, 9782, 9816, 10574, 10826, 10852, 11062, 11085, 11461, 11848, 11948, 12013, 12054, 12191, 12207 ('DOUBLED'?), 12588, 12641.5+12647.1 (double, clipped), 12899, 12929, 13454, 13556. headshot_scan not finished on this VOD (too slow on this box) — scan these for the headshot pool next run. Unused talk (wav times, add 180 after 6486 and check): 199 'getting groceries for your grandma?' roast; 1141-1165 grenade through the window 'he says I'm clear'; 2514-2554 'how do you go from 20 kills to 5, where's my consistency'; 3183 'didn't get a single kill that game'; 7364-7380 'did you see the little juke I did'; 9765-9990 talk about the AI clipper/TikTok (non-gaming); 10917 'clip it, the last two minutes'. 2026-11-26: checked 1120-1172 grenade-through-window (he dies, teammate story; skipped); 11040-11105 VICTORY + 'clip it the last two minutes' (he's downed at ~11067 and a teammate seems to finish the win; who got the last kills unclear, skipped for now); 5980-5987 'Hey Ninja Turtle, what's up? Where's April?' roast after a down ~5984 (medium.en confirms the line; couldn't confirm the turtle skin on a frame, good candidate if checked closer). 2026-11-27: medium.en confirmed 12196-12211 'You like that? Do you like that, Splinter?... you kinda missed, dumbass... forgot I had a grenade instead of a throwing knife' (sniper fight, then he dies and squad is wiped; unused, messy). 10588 'why make it so weak, why can't I just drop somebody' rant unchecked. headshot_scan partial (2075-9816): Mosin downs at 4471, 5930 (popup ~LONGSHOT/one-shot?), 5952, 7908, 8203, 8523 - none confirmed by mag test, none have a sound bite; rest of the stream is mostly the WZ.55 Striga (AR). 2026-11-28: 12994-13001 'you like that green laser' is while SPECTATING (not his fight, skipped); 8260-8280 'finish them both' team callouts (skipped); 7175-7205 nothing usable. 2026-11-29: checked 7185-7235 bounty/'that's embarrassing' (he's hunted, downs one, dies; too confusing for a stranger, skipped); 7860-7990 roof callouts then revive (skipped); 12890-12965 no talk; 11995-12025 downed/pick me up; 7590-7630 team callouts; 8885-8960 'started shooting you instead' while dying (messy); 985-1022 'Sit down' at 1011 down (weak visuals, unused). Medium.en: 5926.5 shot/5927 down BOBSUXD 'That's right you sit down'; 4348-4357 'take your time but also hurry'; 2829-2836 'hit him with at least one bullet'. Downs: 1304.5 RYOMEN SUKUNA, 1311.0 BIGGUNOPS74 (exact). 2026-12-19: clipped final-circle win 11076.5-11117 (door squad wipe ~11078.5, sniper down ~11085.5, VICTORY ~11094.5, \"that's called knowledge\" 11113-11116.7). 11990-12010 \"that was good shootin' over there\" is while downed (weak, skipped)."
+   "note": "Nov 24-25 night stream (3h52m) Warzone Resurgence with randoms Drewjackson70 / unknown96db / packers6912 (later Panda, Richard). Nightly run 2026-11-25. TIMING: Twitch muted fragments 6486-6666 (18 x 10s); the Audio_Only fetch decoded them to nothing, so transcripts/2939971395.json was shifted +180s for every line at/after wav 6486 (cross-correlated video vs wav: offset exactly 180s). The VAD base.en timestamps also drift late in the stream (water-tower line was ~180s later still at ~12620) \u2014 always confirm with a medium.en window. 20-kill VICTORY game ends ~1603 (his personal best). Banner downs: 1011, 1047, 1066, 1080, 1115, 1239, 1304, 1310, 1383.4 GETEMJEL (clipped), 1406, 1439, 1449, 1480, 1487, 1543, 1558, 2075, 2092, 2198, 2304, 2507, 3450, 4114, 4471, 4538, 5184, 5930, 5952, 5964, 5984, 6012, 6909, 6942, 7061, 7221, 7590, 7725, 7883, 7908, 7971/7974 (double), 8203, 8260, 8523, 8594, 8835, 9114, 9138, 9180, 9782, 9816, 10574, 10826, 10852, 11062, 11085, 11461, 11848, 11948, 12013, 12054, 12191, 12207 ('DOUBLED'?), 12588, 12641.5+12647.1 (double, clipped), 12899, 12929, 13454, 13556. headshot_scan not finished on this VOD (too slow on this box) \u2014 scan these for the headshot pool next run. Unused talk (wav times, add 180 after 6486 and check): 199 'getting groceries for your grandma?' roast; 1141-1165 grenade through the window 'he says I'm clear'; 2514-2554 'how do you go from 20 kills to 5, where's my consistency'; 3183 'didn't get a single kill that game'; 7364-7380 'did you see the little juke I did'; 9765-9990 talk about the AI clipper/TikTok (non-gaming); 10917 'clip it, the last two minutes'. 2026-11-26: checked 1120-1172 grenade-through-window (he dies, teammate story; skipped); 11040-11105 VICTORY + 'clip it the last two minutes' (he's downed at ~11067 and a teammate seems to finish the win; who got the last kills unclear, skipped for now); 5980-5987 'Hey Ninja Turtle, what's up? Where's April?' roast after a down ~5984 (medium.en confirms the line; couldn't confirm the turtle skin on a frame, good candidate if checked closer). 2026-11-27: medium.en confirmed 12196-12211 'You like that? Do you like that, Splinter?... you kinda missed, dumbass... forgot I had a grenade instead of a throwing knife' (sniper fight, then he dies and squad is wiped; unused, messy). 10588 'why make it so weak, why can't I just drop somebody' rant unchecked. headshot_scan partial (2075-9816): Mosin downs at 4471, 5930 (popup ~LONGSHOT/one-shot?), 5952, 7908, 8203, 8523 - none confirmed by mag test, none have a sound bite; rest of the stream is mostly the WZ.55 Striga (AR). 2026-11-28: 12994-13001 'you like that green laser' is while SPECTATING (not his fight, skipped); 8260-8280 'finish them both' team callouts (skipped); 7175-7205 nothing usable. 2026-11-29: checked 7185-7235 bounty/'that's embarrassing' (he's hunted, downs one, dies; too confusing for a stranger, skipped); 7860-7990 roof callouts then revive (skipped); 12890-12965 no talk; 11995-12025 downed/pick me up; 7590-7630 team callouts; 8885-8960 'started shooting you instead' while dying (messy); 985-1022 'Sit down' at 1011 down (weak visuals, unused). Medium.en: 5926.5 shot/5927 down BOBSUXD 'That's right you sit down'; 4348-4357 'take your time but also hurry'; 2829-2836 'hit him with at least one bullet'. Downs: 1304.5 RYOMEN SUKUNA, 1311.0 BIGGUNOPS74 (exact). 2026-12-19: clipped final-circle win 11076.5-11117 (door squad wipe ~11078.5, sniper down ~11085.5, VICTORY ~11094.5, \"that's called knowledge\" 11113-11116.7). 11990-12010 \"that was good shootin' over there\" is while downed (weak, skipped)."
   },
   "2944595531": {
    "transcribed": true,
@@ -3370,8 +3370,8 @@
    "down_or_kill": "kill",
    "headshot": null,
    "his_line": null,
-   "used_in": null,
-   "note": "ONE SHOT ONE KILL medal; enemy visibility not checked (QUICK SCOPE)"
+   "used_in": "2026-12-25 style_test day 2",
+   "note": "ONE SHOT ONE KILL medal; enemy visibility not checked (QUICK SCOPE); checked by eye Dec 25: enemy in scope, ammo 7>6, blood + 120 XP"
   },
   {
    "vod": "2958701826",
@@ -3396,8 +3396,8 @@
    "down_or_kill": "kill",
    "headshot": null,
    "his_line": null,
-   "used_in": null,
-   "note": "ONE SHOT ONE KILL medal; enemy visibility not checked (QUICK SCOPE)"
+   "used_in": "2026-12-25 style_test day 2",
+   "note": "ONE SHOT ONE KILL medal; enemy visibility not checked (QUICK SCOPE); checked by eye Dec 25: enemy in scope, ammo 7>6, blood + 120 XP"
   },
   {
    "vod": "2958701826",
@@ -3448,7 +3448,7 @@
    "down_or_kill": "kill",
    "headshot": null,
    "his_line": null,
-   "used_in": null,
+   "used_in": "2026-12-25 style_test day 2",
    "note": "2026-12-25: game-winning one-shot (mag 7>6, '2 VS 0' 310 XP, VICTORY ~5999.3, FINAL KILL killcam is his ~6009). His mic is off here; teammates say 'good job / GG'. Good for a one-shot montage or Rank It."
   }
  ],
@@ -3516,6 +3516,40 @@
       "note": "Shipment 3 quickscopes, KINGSLAYER, TRIPLE KILL"
      }
     ]
+   },
+   {
+    "day": 2,
+    "date": "2026-12-25",
+    "files": [
+     "style_test_day2_k5_roll_flare.mp4",
+     "style_test_day2_k3_heartbeat.mp4"
+    ],
+    "headline": "THE LAST ONE WON THE GAME",
+    "source": "/home/claude/work/st2 (q4_game1_singles 5.5-11.5 + 42.5-48.5, m1_2956388876_5950 44.5-52.0)",
+    "plays": [
+     {
+      "vod": "2958701826",
+      "a": 113.1,
+      "b": 114.3,
+      "note": "Domination quickscope, ONE SHOT ONE KILL, ammo 7>6"
+     },
+     {
+      "vod": "2958701826",
+      "a": 150.6,
+      "b": 151.0,
+      "note": "tunnel quickscope, ammo 7>6"
+     },
+     {
+      "vod": "2956388876",
+      "a": 5996.0,
+      "b": 5999.3,
+      "note": "S&D final round 2 VS 0 one-shot, VICTORY 6-5"
+     }
+    ],
+    "urls": [
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/f82f47b1-1cfc-49d8-a837-fc45fe93147b.mp4",
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/633e04dc-0d17-41f6-b40b-921031861e52.mp4"
+    ]
    }
   ]
  },
@@ -3582,6 +3616,21 @@
    ],
    "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-24_r4.json",
    "posted": "Daily Clips/2026-12-24 (Mac poster)"
+  },
+  {
+   "date": "2026-12-25",
+   "rotation": "r5",
+   "theme": "one map (Shipment): double, triple in 2 s, quickscope KINGSLAYER triple last",
+   "hook": "p3 third quickscope 14.047 (3 QUICKSCOPES. ONE LIFE.)",
+   "order": [
+    "p3 hook",
+    "p2",
+    "p1",
+    "p3"
+   ],
+   "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-25_r5.json",
+   "posted": "Daily Clips/2026-12-25 (Mac poster)",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/f9425a70-24b6-4d00-8af1-8102347efca7.mp4"
   }
  ],
  "knife_rankit": [
@@ -3600,6 +3649,15 @@
    "B": "2956388876 3152 two hatchets one life",
    "C": "2955990978 3936 three knives in 4 s",
    "note": "replaced in Drive Dec 24 21:15Z (before the Mac poster scheduled it) with v2: dopamine hit stack + small kill feed magnifier on B and C"
+  },
+  {
+   "date": "2026-12-25",
+   "queued": "Daily Clips/2026-12-25/rankit_throwing_knives_2026-12-25.mp4",
+   "config": "rankit_knife_3.json",
+   "A": "2951673665 5483 long throw (rooftops)",
+   "B": "2955990978 4705 two knives one life (4705.98/4711.92)",
+   "C": "2956337061 2548 three knives in 6 s",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/d7898059-5a65-4d14-9e77-8bfd14ba5bb6.mp4"
   }
  ],
  "knife_shorts": [
@@ -4722,7 +4780,8 @@
    "kind": "MP",
    "maneuver": null,
    "used_in": [
-    "2026-12-24 knife YouTube long (5:08)"
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-25 rankit_throwing_knives_2026-12-25"
    ]
   },
   {
@@ -4861,7 +4920,8 @@
    "kind": "MP",
    "maneuver": "3 knives in 6 s, one life (ship)",
    "used_in": [
-    "2026-12-24 throwing_knife_2026-12-24"
+    "2026-12-24 throwing_knife_2026-12-24",
+    "2026-12-25 rankit_throwing_knives_2026-12-25"
    ],
    "note": "Dec 24 run: checked by eye (feed + XP)"
   },
@@ -4907,7 +4967,9 @@
    "rating": "DOUBLE",
    "kind": "MP",
    "maneuver": "long throw then a second knife ~6 s later",
-   "used_in": [],
+   "used_in": [
+    "2026-12-25 rankit_throwing_knives_2026-12-25"
+   ],
    "note": "one life likely, not fully confirmed"
   },
   {
@@ -4968,7 +5030,7 @@
    "t_first": 4702.3,
    "t_last": 4717.3,
    "feed_hits": 2,
-   "status": "unchecked"
+   "status": "rejected Dec 25: window opens on a death, knife ~4702, he dies again ~4704 and ~4717; not one life"
   },
   {
    "vod": "2951673665",
@@ -4996,7 +5058,7 @@
    "t_first": 3153.7,
    "t_last": 3169.0,
    "feed_hits": 2,
-   "status": "unchecked"
+   "status": "rejected Dec 25: knife ~3153.1 then he dies ~3156 (killcam, respawn); second knife ~3169 is a new life"
   },
   {
    "vod": "2955990978",
@@ -5010,7 +5072,7 @@
    "t_first": 4829.0,
    "t_last": 4852.3,
    "feed_hits": 2,
-   "status": "unchecked"
+   "status": "rejected Dec 25: knife ~4827.4, he dies ~4830-4832 (killcam); next knife ~4852 after another death"
   },
   {
    "vod": "2956337061",
