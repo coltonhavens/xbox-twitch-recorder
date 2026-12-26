@@ -1,0 +1,14 @@
+{
+ "vertical": true,
+ "drop_at": 1.0,
+ "headline": "WATCH TILL THE END",
+ "plays": [
+  {"src": "/home/claude/work/ks/STREAK_MP_2951673665_2663_3_knives_17s.mp4", "a": 23.9, "b": 24.9, "shots": [24.43], "hook": true, "hook_text": "3 KNIVES. ONE LIFE.", "replay": false},
+  {"src": "/home/claude/work/vault/clips/LONG_MP_2945830890_16316.mp4", "a": 5.1, "b": 8.2, "shots": [7.31], "title": "MW4 THROWING KNIFE KILLS", "chapter": "LONG THROWS", "chapter_sub": "from way out", "replay": false},
+  {"src": "/home/claude/work/vault/clips/LONG_MP_2956337061_809.mp4", "a": 5.2, "b": 8.2, "shots": [7.31], "replay": false},
+  {"src": "/home/claude/work/vault/clips/LONG_MP_2945830890_15765.mp4", "a": 4.9, "b": 8.0, "shots": [7.14], "replay": false},
+  {"src": "/home/claude/work/vault/clips/LONG_MP_2955228694_605.mp4", "a": 4.8, "b": 7.8, "shots": [6.91], "replay": false},
+  {"src": "/home/claude/work/ks/DOUBLE_MP_2956388876_3435_one_life.mp4", "a": 6.0, "b": 14.2, "shots": [7.04, 13.32], "chapter": "TWO KNIVES", "chapter_sub": "one life", "replay": false},
+  {"src": "/home/claude/work/ks/STREAK_MP_2951673665_2663_3_knives_17s.mp4", "a": 6.0, "b": 25.2, "shots": [7.04, 21.96, 24.43], "chapter": "THE BEST ONE", "chapter_sub": "three knives, one life", "replay": false}
+ ]
+}

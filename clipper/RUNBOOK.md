@@ -1082,3 +1082,10 @@ Colton: "we should always be finding throwing knife kills on a regular basis and
 - Still no stream newer than Dec 16 (Twitch lists 0 VODs; no new MrHype420-*.mp4 in Drive since Dec 17). 0 clips made: the 2 unused multikills fail the rules (2954745284 4559: 4 downs over 28 s, no voice; 2958328566 1040: third enemy not on screen), the 4 unused oneshots have no line of his, and every scan-pool triple was checked Dec 17-18.
 - GHL queue Dec 26 08:47Z: only 4 @mrhype4208 posts through Dec 30, 2 of them old "N-day-XXk" repeats (6-sat-32k Dec 26 14:00Z, 7-sun-27k Dec 27 14:00Z). Last real clip posts Dec 26 22:15Z. The Dec 24 + Dec 25 Daily Clips videos are still not scheduled: the Mac poster has not run.
 - "Archive completed Twitch VODs to Drive" (main) is still failing every run.
+
+## DAILY RUN Dec 26 (scheduled task, evening)
+- No new stream (Twitch lists 0 VODs). Built + queued in Daily Clips/2026-12-26 (drivejobs/2026-12-26_daily_run.json): style test DAY 3 (K5 + K3, headline "3 MAPS. 3 SNIPES."), sniper rotation r6 (doubles then collaterals, hook = j_dom collateral, first time as hook), Throwing Knife Short k4 (knife_short_2026-12-26_k4.json: 4 long throws, 3435 double, 2663 three-knife streak finale + hook), Knife Rank It 4 (rankit_knife_4.json: 605 long / 3435 two knives / 5543 four knives).
+- Style test day 3 plays (fetchjobs/2026-12-26_daily_checks.json, checked by eye, shot = muzzle-flash frame): 2958701826 ~689.24 canyon long scoped one-shot, 2958701826 ~133.31 snow quickscope, 2958577219 ~2638.98 rooftops quickscope on an enemy jumping off a ledge. All three ammo 7>6. Only unused one-shot left: 2958962421 ~1017.6 Mosin down (Warzone). Day 4 needs new streams.
+- Not built: sniper/any Rank It (no 3 clean unused plays), YouTube montage (0 new plays).
+- Knife streak candidates 2951673665 2512 / 2574 / 13142 all REJECTED (deaths between, heavy corruption). 9 unchecked left.
+- New source paths: /home/claude/work/ks (fetch artifacts of knife_vault_streaks + streak_2663, names as in those jobs), /home/claude/work/d26. Artifacts expire 7 days after their run (Dec 23 ones on Dec 30): refetch after that.

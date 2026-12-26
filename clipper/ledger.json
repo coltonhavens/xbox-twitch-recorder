@@ -3383,8 +3383,8 @@
    "down_or_kill": "kill",
    "headshot": null,
    "his_line": null,
-   "used_in": null,
-   "note": "ONE SHOT ONE KILL medal; enemy visibility not checked (QUICK SCOPE)"
+   "used_in": "2026-12-26 style_test day 3",
+   "note": "ONE SHOT ONE KILL medal; enemy visibility not checked (QUICK SCOPE); checked by eye Dec 26: enemy visible, ammo 7>6"
   },
   {
    "vod": "2958701826",
@@ -3409,8 +3409,8 @@
    "down_or_kill": "kill",
    "headshot": null,
    "his_line": null,
-   "used_in": null,
-   "note": "ONE SHOT ONE KILL medal; enemy visibility not checked"
+   "used_in": "2026-12-26 style_test day 3",
+   "note": "ONE SHOT ONE KILL medal; enemy visibility not checked; checked by eye Dec 26: enemy visible, ammo 7>6"
   },
   {
    "vod": "2958577219",
@@ -3422,8 +3422,8 @@
    "down_or_kill": "kill",
    "headshot": null,
    "his_line": null,
-   "used_in": null,
-   "note": "ONE SHOT ONE KILL medal; enemy visibility not checked (QUICK SCOPE)"
+   "used_in": "2026-12-26 style_test day 3",
+   "note": "ONE SHOT ONE KILL medal; enemy visibility not checked (QUICK SCOPE); checked by eye Dec 26: enemy visible, ammo 7>6"
   },
   {
    "vod": "2958577219",
@@ -3550,6 +3550,40 @@
      "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/f82f47b1-1cfc-49d8-a837-fc45fe93147b.mp4",
      "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/633e04dc-0d17-41f6-b40b-921031861e52.mp4"
     ]
+   },
+   {
+    "day": 3,
+    "date": "2026-12-26",
+    "files": [
+     "style_test_day3_k5_roll_flare.mp4",
+     "style_test_day3_k3_heartbeat.mp4"
+    ],
+    "headline": "3 MAPS. 3 SNIPES.",
+    "source": "/home/claude/work/st3/comb.mp4 (fetchjobs/2026-12-26_daily_checks.json st3_* windows; shots 3.267/5.233/7.867)",
+    "plays": [
+     {
+      "vod": "2958701826",
+      "a": 686.0,
+      "b": 690.3,
+      "note": "canyon long-range scoped one-shot, ammo 7>6, 120 XP, ONE SHOT ONE KILL"
+     },
+     {
+      "vod": "2958701826",
+      "a": 132.4,
+      "b": 134.4,
+      "note": "snow map quickscope, ammo 7>6, ONE SHOT ONE KILL"
+     },
+     {
+      "vod": "2958577219",
+      "a": 2637.4,
+      "b": 2640.1,
+      "note": "snowy rooftops quickscope on an enemy jumping off a ledge, ammo 7>6, 120 XP"
+     }
+    ],
+    "urls": [
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/988d468a-269e-4465-ba39-a6ca969a211f.mp4",
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/63e71a96-c9a6-4c36-90ad-716102d459b0.mp4"
+    ]
    }
   ]
  },
@@ -3631,6 +3665,24 @@
    "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-25_r5.json",
    "posted": "Daily Clips/2026-12-25 (Mac poster)",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/f9425a70-24b6-4d00-8af1-8102347efca7.mp4"
+  },
+  {
+   "date": "2026-12-26",
+   "rotation": "r6",
+   "theme": "doubles then collaterals (two for one), triple collateral last",
+   "hook": "j_dom collateral 8.61 (ONE BULLET. TWO KILLS., ammo 7>6, two feed lines, checked Dec 26)",
+   "order": [
+    "j_dom hook",
+    "q1",
+    "p2",
+    "i_snow",
+    "h 23.02",
+    "j_dom",
+    "h 8.48"
+   ],
+   "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-26_r6.json",
+   "posted": "Daily Clips/2026-12-26 (Mac poster)",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/c659ad97-dcb0-413a-85f2-f30836f7a787.mp4"
   }
  ],
  "knife_rankit": [
@@ -3658,6 +3710,15 @@
    "B": "2955990978 4705 two knives one life (4705.98/4711.92)",
    "C": "2956337061 2548 three knives in 6 s",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/d7898059-5a65-4d14-9e77-8bfd14ba5bb6.mp4"
+  },
+  {
+   "date": "2026-12-26",
+   "queued": "Daily Clips/2026-12-26/rankit_throwing_knives_2026-12-26.mp4",
+   "config": "rankit_knife_4.json",
+   "A": "2955228694 605 long throw (balcony)",
+   "B": "2956388876 3435 two knives one life",
+   "C": "2951673665 5543 four knives one life",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/bef1e88e-07af-4a82-b8b5-dea55112fe37.mp4"
   }
  ],
  "knife_shorts": [
@@ -3697,6 +3758,21 @@
     "2951673665 5543 four in one life (finale)"
    ],
    "note": "Colton's favorite (Dec 24): knife streaks = his highest grade. This is the Dec 25 knife Short: the Dec 25 run should not make another."
+  },
+  {
+   "date": "2026-12-26",
+   "queued": "Daily Clips/2026-12-26/throwing_knife_2026-12-26.mp4",
+   "plan": "knife_short_2026-12-26_k4.json",
+   "hook": "2951673665 2663 streak, third knife 2681.13 (3 KNIVES. ONE LIFE.)",
+   "plays": [
+    "2945830890 16316 long",
+    "2956337061 809 long",
+    "2945830890 15765 long (S&D)",
+    "2955228694 605 long",
+    "2956388876 3435 two knives one life",
+    "2951673665 2663 three knives one life (finale)"
+   ],
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/5cce2fcc-2ac5-4685-a8b3-70c27f2893f6.mp4"
   }
  ],
  "knife_youtube_long": [
@@ -4105,7 +4181,8 @@
    "kind": "MP",
    "maneuver": null,
    "used_in": [
-    "2026-12-24 knife YouTube long (5:08)"
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-26 throwing_knife_2026-12-26 (hook + finale)"
    ]
   },
   {
@@ -4732,7 +4809,8 @@
    "kind": "MP",
    "maneuver": null,
    "used_in": [
-    "2026-12-24 knife YouTube long (5:08)"
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-26 throwing_knife_2026-12-26"
    ]
   },
   {
@@ -4743,7 +4821,8 @@
    "kind": "MP",
    "maneuver": null,
    "used_in": [
-    "2026-12-24 knife YouTube long (5:08)"
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-26 throwing_knife_2026-12-26"
    ]
   },
   {
@@ -4792,7 +4871,8 @@
    "kind": "MP",
    "maneuver": null,
    "used_in": [
-    "2026-12-24 knife YouTube long (5:08)"
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-26 throwing_knife_2026-12-26 + rankit_throwing_knives_2026-12-26 (A)"
    ]
   },
   {
@@ -4827,7 +4907,8 @@
    "maneuver": null,
    "used_in": [
     "2026-12-24 knife YouTube long (5:08)",
-    "2026-12-24 throwing_knife_2026-12-24"
+    "2026-12-24 throwing_knife_2026-12-24",
+    "2026-12-26 throwing_knife_2026-12-26"
    ]
   },
   {
@@ -4903,7 +4984,8 @@
    "maneuver": "4 knives one life (snow), last two in 0.9 s",
    "used_in": [
     "2026-12-25 throwing_knife_doubles_1",
-    "2026-12-24 knife YouTube long (5:08)"
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-26 rankit_throwing_knives_2026-12-26 (C)"
    ],
    "note": null
   },
@@ -4953,7 +5035,9 @@
    "rating": "DOUBLE",
    "kind": "MP",
    "maneuver": "2 knives one life, 6 s apart",
-   "used_in": [],
+   "used_in": [
+    "2026-12-26 throwing_knife_2026-12-26 + rankit_throwing_knives_2026-12-26 (B)"
+   ],
    "note": "Dec 24 run: checked by eye"
   },
   {
@@ -4984,7 +5068,9 @@
    "rating": "STREAK",
    "kind": "MP",
    "maneuver": "3 knives one life (Paris), last two long throws 2.5 s apart",
-   "used_in": [],
+   "used_in": [
+    "2026-12-26 throwing_knife_2026-12-26 (hook + finale)"
+   ],
    "note": "checked by eye Dec 24 (fetchjobs/2026-12-24_knife_cluster_check.json): feed shows 3 MrHype knife lines, continuous footage, no death"
   }
  ],
@@ -5009,14 +5095,14 @@
    "t_first": 2512.7,
    "t_last": 2528.3,
    "feed_hits": 2,
-   "status": "unchecked"
+   "status": "rejected Dec 26: knife ~2512.65, he dies ~2515 (killcam, respawn); next knife ~2524 is a new life"
   },
   {
    "vod": "2951673665",
    "t_first": 2574.7,
    "t_last": 2600.7,
    "feed_hits": 2,
-   "status": "unchecked"
+   "status": "rejected Dec 26: heavy video corruption 2580-2600 and a death/respawn ~2583"
   },
   {
    "vod": "2951673665",
@@ -5051,7 +5137,7 @@
    "t_first": 13142.0,
    "t_last": 13163.0,
    "feed_hits": 2,
-   "status": "unchecked"
+   "status": "rejected Dec 26: he dies ~13143 (scoreboard/killcam) and again ~13159; heavy corruption"
   },
   {
    "vod": "2955990978",
