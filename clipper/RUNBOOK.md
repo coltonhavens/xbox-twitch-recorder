@@ -1077,3 +1077,8 @@ Colton: "we should always be finding throwing knife kills on a regular basis and
 - Not built: sniper/any Rank It (only ~2 clean unused one-shots left: 2958701826 ~133.4, 2958962421 ~1017.6 Mosin down), YouTube montage (0 new plays), knife Short (the Dec 25 Short was queued by the Dec 24 run).
 - Knife streak candidates checked (fetchjobs/2026-12-25_knife_streak_check_daily.json): 2955990978 3153 + 4829 and 2951673665 4702 all REJECTED (he dies between the knives). 12 unchecked left.
 - rankit.py died silently once under nohup next to two other renders (no error in log, only the .v.mp4 left): rerun in the foreground.
+
+## NIGHTLY NOTES Dec 26
+- Still no stream newer than Dec 16 (Twitch lists 0 VODs; no new MrHype420-*.mp4 in Drive since Dec 17). 0 clips made: the 2 unused multikills fail the rules (2954745284 4559: 4 downs over 28 s, no voice; 2958328566 1040: third enemy not on screen), the 4 unused oneshots have no line of his, and every scan-pool triple was checked Dec 17-18.
+- GHL queue Dec 26 08:47Z: only 4 @mrhype4208 posts through Dec 30, 2 of them old "N-day-XXk" repeats (6-sat-32k Dec 26 14:00Z, 7-sun-27k Dec 27 14:00Z). Last real clip posts Dec 26 22:15Z. The Dec 24 + Dec 25 Daily Clips videos are still not scheduled: the Mac poster has not run.
+- "Archive completed Twitch VODs to Drive" (main) is still failing every run.
