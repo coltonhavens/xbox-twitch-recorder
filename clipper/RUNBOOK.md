@@ -1089,3 +1089,9 @@ Colton: "we should always be finding throwing knife kills on a regular basis and
 - Not built: sniper/any Rank It (no 3 clean unused plays), YouTube montage (0 new plays).
 - Knife streak candidates 2951673665 2512 / 2574 / 13142 all REJECTED (deaths between, heavy corruption). 9 unchecked left.
 - New source paths: /home/claude/work/ks (fetch artifacts of knife_vault_streaks + streak_2663, names as in those jobs), /home/claude/work/d26. Artifacts expire 7 days after their run (Dec 23 ones on Dec 30): refetch after that.
+
+## NIGHTLY NOTES Dec 27
+- Still no stream newer than Dec 16 (Twitch lists 0 VODs; Drive has no new MrHype420-*.mp4 since Dec 17). 0 clips made: unused multikills/oneshots unchanged since Dec 26 (all fail voice/context/speed rules), scan pool done.
+- Re-swept every saved transcript for "clip that/it/this" lines outside clipped windows: all 16 hits are already clipped, already checked and skipped in the ledger notes (e.g. 2936703038 3584), or the same line with base.en drift (2956703804 5162 = the 5302 "clip that shot" clip). Transcript leads are exhausted: new clips need a new stream.
+- GHL queue Dec 27 08:47Z: 3 @mrhype4208 posts through Dec 31: style-test-day2-k5 Dec 27 16:00Z (the Mac poster did schedule this one) + 2 old "N-day-XXk" repeats (7-sun-27k Dec 27 14:00Z, 1-mon-613k Dec 28 14:00Z). Nothing real after Dec 27 16:00Z; the rest of the Dec 24-26 Daily Clips videos are still unscheduled.
+- "Archive completed Twitch VODs to Drive" (main) still failing every run (last 5 failed, newest Dec 27 05:50Z).
