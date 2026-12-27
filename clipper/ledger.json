@@ -3683,6 +3683,27 @@
    "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-26_r6.json",
    "posted": "Daily Clips/2026-12-26 (Mac poster)",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/c659ad97-dcb0-413a-85f2-f30836f7a787.mp4"
+  },
+  {
+   "date": "2026-12-27",
+   "rotation": "r7",
+   "theme": "one-shot singles (6 snipes incl. S&D game winner), then collaterals, triple collateral last",
+   "hook": "h_frosty collateral 23.02 (ONE BULLET. TWO KILLS., first time as hook)",
+   "order": [
+    "h 23.02 hook",
+    "st3 689",
+    "q4 113",
+    "st3 133",
+    "q4 150",
+    "st3 2639",
+    "m1 S&D 5997.9",
+    "i_snow",
+    "j_dom",
+    "h 8.48"
+   ],
+   "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-27_r7.json",
+   "posted": "Daily Clips/2026-12-27 (Mac poster)",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/81146dff-3a06-49fe-a0ed-8efdd04d0661.mp4"
   }
  ],
  "knife_rankit": [
@@ -3719,6 +3740,15 @@
    "B": "2956388876 3435 two knives one life",
    "C": "2951673665 5543 four knives one life",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/bef1e88e-07af-4a82-b8b5-dea55112fe37.mp4"
+  },
+  {
+   "date": "2026-12-27",
+   "queued": "Daily Clips/2026-12-27/rankit_throwing_knives_2026-12-27.mp4",
+   "config": "rankit_knife_5.json",
+   "A": "2956337061 809 long throw",
+   "B": "2951673665 2678 two long knives in 2.5 s",
+   "C": "2955990978 3936 three knives in 4 s",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/7b328b6c-4b56-4770-b508-1d7b9f3ee15e.mp4"
   }
  ],
  "knife_shorts": [
@@ -3773,6 +3803,21 @@
     "2951673665 2663 three knives one life (finale)"
    ],
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/5cce2fcc-2ac5-4685-a8b3-70c27f2893f6.mp4"
+  },
+  {
+   "date": "2026-12-27",
+   "queued": "Daily Clips/2026-12-27/throwing_knife_2026-12-27.mp4",
+   "plan": "knife_short_2026-12-27_k5.json",
+   "hook": "2951673665 5543 fourth knife 5553.56 (4 KNIVES. ONE LIFE.)",
+   "plays": [
+    "2956101972 441 mid",
+    "2958722806 297 S&D hatchet first blood",
+    "2955228694 3426 S&D first blood",
+    "2956388876 3152 two hatchets",
+    "2951673665 2678 two long knives in 2.5 s",
+    "2951673665 5543 four knives one life (finale)"
+   ],
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/241406d9-1f4d-45b6-8d08-a5cfb9c09f79.mp4"
   }
  ],
  "knife_youtube_long": [
@@ -4402,7 +4447,8 @@
    "kind": "MP",
    "maneuver": null,
    "used_in": [
-    "2026-12-24 knife YouTube long (5:08)"
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-27 throwing_knife_2026-12-27"
    ]
   },
   {
@@ -4578,7 +4624,8 @@
    "kind": "MP",
    "maneuver": null,
    "used_in": [
-    "2026-12-24 knife YouTube long (5:08)"
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-27 throwing_knife_2026-12-27"
    ]
   },
   {
@@ -4732,7 +4779,8 @@
    "kind": "MP",
    "maneuver": null,
    "used_in": [
-    "2026-12-24 knife YouTube long (5:08)"
+    "2026-12-24 knife YouTube long (5:08)",
+    "2026-12-27 throwing_knife_2026-12-27"
    ]
   },
   {
@@ -4834,7 +4882,8 @@
    "maneuver": "2 knives in 2.5 s",
    "used_in": [
     "2026-12-24 knife YouTube long (5:08)",
-    "2026-12-24 throwing_knife_2026-12-24"
+    "2026-12-24 throwing_knife_2026-12-24",
+    "2026-12-27 throwing_knife + rankit_throwing_knives_2026-12-27 (B, 2678 clip)"
    ],
    "note": "two knife kills 2.5 s apart (window 4.94 and 7.41)"
   },
@@ -4908,7 +4957,8 @@
    "used_in": [
     "2026-12-24 knife YouTube long (5:08)",
     "2026-12-24 throwing_knife_2026-12-24",
-    "2026-12-26 throwing_knife_2026-12-26"
+    "2026-12-26 throwing_knife_2026-12-26",
+    "2026-12-27 rankit_throwing_knives_2026-12-27 (A)"
    ]
   },
   {
@@ -4965,7 +5015,8 @@
    "used_in": [
     "2026-12-25 throwing_knife_doubles_1",
     "2026-12-24 knife YouTube long (5:08)",
-    "2026-12-24 rankit_throwing_knives_2026-12-24 (C)"
+    "2026-12-24 rankit_throwing_knives_2026-12-24 (C)",
+    "2026-12-27 rankit_throwing_knives_2026-12-27 (C)"
    ],
    "note": null
   },
@@ -4985,7 +5036,8 @@
    "used_in": [
     "2026-12-25 throwing_knife_doubles_1",
     "2026-12-24 knife YouTube long (5:08)",
-    "2026-12-26 rankit_throwing_knives_2026-12-26 (C)"
+    "2026-12-26 rankit_throwing_knives_2026-12-26 (C)",
+    "2026-12-27 throwing_knife_2026-12-27 (hook + finale)"
    ],
    "note": null
   },
@@ -5020,7 +5072,8 @@
    "maneuver": "2 hatchets one life",
    "used_in": [
     "2026-12-24 throwing_knife_2026-12-24",
-    "2026-12-24 rankit_throwing_knives_2026-12-24 (B)"
+    "2026-12-24 rankit_throwing_knives_2026-12-24 (B)",
+    "2026-12-27 throwing_knife_2026-12-27"
    ],
    "note": "Dec 24 run: checked by eye"
   },
@@ -5151,7 +5204,7 @@
    "t_first": 3321.7,
    "t_last": 3331.3,
    "feed_hits": 2,
-   "status": "unchecked"
+   "status": "rejected Dec 27: hatchet ~3320.6, then he dies (killcam/respawn ~3322); second hatchet ~3328.6 is a new life"
   },
   {
    "vod": "2955990978",
@@ -5165,14 +5218,14 @@
    "t_first": 1184.7,
    "t_last": 1199.0,
    "feed_hits": 2,
-   "status": "unchecked"
+   "status": "rejected Dec 27: hatchet ~1177 at window start, the rest are sniper/other kills; no second knife kill in one life on the strip"
   },
   {
    "vod": "2957874938",
    "t_first": 5615.3,
    "t_last": 5629.3,
    "feed_hits": 2,
-   "status": "unchecked"
+   "status": "rejected Dec 27: Warzone, he is SPECTATING a teammate then redeploying; not his kills"
   },
   {
    "vod": "2958577219",

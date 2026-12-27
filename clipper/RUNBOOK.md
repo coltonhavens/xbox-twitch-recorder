@@ -1095,3 +1095,11 @@ Colton: "we should always be finding throwing knife kills on a regular basis and
 - Re-swept every saved transcript for "clip that/it/this" lines outside clipped windows: all 16 hits are already clipped, already checked and skipped in the ledger notes (e.g. 2936703038 3584), or the same line with base.en drift (2956703804 5162 = the 5302 "clip that shot" clip). Transcript leads are exhausted: new clips need a new stream.
 - GHL queue Dec 27 08:47Z: 3 @mrhype4208 posts through Dec 31: style-test-day2-k5 Dec 27 16:00Z (the Mac poster did schedule this one) + 2 old "N-day-XXk" repeats (7-sun-27k Dec 27 14:00Z, 1-mon-613k Dec 28 14:00Z). Nothing real after Dec 27 16:00Z; the rest of the Dec 24-26 Daily Clips videos are still unscheduled.
 - "Archive completed Twitch VODs to Drive" (main) still failing every run (last 5 failed, newest Dec 27 05:50Z).
+
+## DAILY RUN Dec 27 (scheduled task, evening)
+- No new stream (Twitch lists 0 VODs). Built + queued in Daily Clips/2026-12-27 (drivejobs/2026-12-27_daily_run.json): sniper rotation r7 (six one-shot singles incl. the S&D game winner, then collaterals; hook = h_frosty collateral 23.02, first time as hook), Throwing Knife Short k5 (knife_short_2026-12-27_k5.json, hook = 5543 fourth knife, finale = 5543 four knives), Knife Rank It 5 (rankit_knife_5.json: 809 long / 2678 two long knives / 3936 three in 4 s).
+- Not built: style test day 4 (no 3 clean unused one-shots; only the 2958962421 ~1017.6 Mosin down is left), sniper/any Rank It (same), YouTube montage (0 new plays). Needs new streams.
+- WZ knife downs (2931992210 6767, 2939971395 2633): the hit frame is too small/far to confirm at the vault resolution (no XP onset on 6767). Left out of Shorts until checked on a closer crop.
+- S&D game winner m1 (2956388876 ~5997.9): the round-end fade starts ~0.5 s after the shot; end the play by shot+0.45 s or it cuts to black (ONE TAKE rule).
+- Knife streak candidates 2955990978 3321 / 2956337061 1184 / 2957874938 5615 all REJECTED. 6 unchecked left.
+- Source paths rebuilt from artifacts in /home/claude/dl/x/<name> with symlinks under /home/claude/work (yt/raw, oneshot_test/raw = os2 artifact, k53/raw, vault/clips, ks, d26). The vault artifact (1.1 GB, run 51495528619) and the Dec 23 sniper artifacts expire Dec 30-31: after that, refetch with the original fetchjobs.

@@ -1,0 +1,17 @@
+{
+ "vertical": true,
+ "drop_at": 1.0,
+ "headline": "WATCH TILL THE END",
+ "plays": [
+  {"src": "/home/claude/work/yt/raw/h_frosty_collat_4351.mp4", "a": 22.1, "b": 23.9, "shots": [23.02], "hook": true, "hook_text": "ONE BULLET. TWO KILLS.", "replay": true},
+  {"src": "/home/claude/work/d26/st3_2958701826_689.mp4", "a": 8.2, "b": 11.2, "shots": [10.24], "title": "MW4 SIGNAL 50 SNIPER MONTAGE", "chapter": "ONE SHOT. ONE KILL.", "chapter_sub": "six one-shot snipes", "replay": false},
+  {"src": "/home/claude/work/k53/raw/q4_game1_singles.mp4", "a": 8.0, "b": 10.4, "shots": [9.30], "replay": false},
+  {"src": "/home/claude/work/d26/st3_2958701826_133.mp4", "a": 9.3, "b": 11.4, "shots": [10.31], "replay": false},
+  {"src": "/home/claude/work/k53/raw/q4_game1_singles.mp4", "a": 45.6, "b": 47.6, "shots": [46.63], "replay": false},
+  {"src": "/home/claude/work/d26/st3_2958577219_2639.mp4", "a": 8.3, "b": 11.0, "shots": [9.98], "replay": false},
+  {"src": "/home/claude/dl/x/st2b/m1_2956388876_5950_one_more_game_winner.mp4", "a": 45.9, "b": 48.4, "shots": [47.92], "chapter": "GAME WINNER", "chapter_sub": "S&D final round", "replay": false},
+  {"src": "/home/claude/work/yt/raw/i_snow_collat_2060.mp4", "a": 8.4, "b": 10.3, "shots": [9.15], "chapter": "COLLATERALS", "chapter_sub": "one bullet, more than one kill", "replay": true},
+  {"src": "/home/claude/work/yt/raw/j_dom_collat_379.mp4", "a": 7.9, "b": 9.6, "shots": [8.61], "replay": true},
+  {"src": "/home/claude/work/yt/raw/h_frosty_collat_4351.mp4", "a": 7.9, "b": 10.0, "shots": [8.48], "replay": true}
+ ]
+}
