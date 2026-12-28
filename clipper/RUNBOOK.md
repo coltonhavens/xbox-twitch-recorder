@@ -1125,6 +1125,11 @@ Example: gamehype/dec27_full_game_30kill/ (VOD 2959549470, 30-kill MW4 Dominatio
 - CUSTOM SONG (Dec 27, first test): ElevenLabs eleven_music_v2_5, 210 s instrumental dubstep/trap prompt. Find its drops (low-band energy jump
   after a near-silent gap), then mkbed.py cuts the song so drop 1 lands on the hook's best shot and drops 2..5 on the biggest kills / his best
   line, 3 s lead-in each; reel21.py "bed": true mixes it with his voice ducking. Song saved in clipper/music/custom/.
+- HIS TALK = TOP PRIORITY (Colton Dec 28 2026, after the 14 and 13 kill Rebirth videos: "add camaraderie, or me talking to the teams, or just sound bites in general of me talking out loud... the more of that that we add in here, the better... make it a priority... something that you look for continuously for all clips"). Every full-game video and every clip:
+  1. Go through ALL his voice-tag-lit stretches for the whole game, not only the ones next to kills. Keep every clean line that gives the game life: callouts to the squad, hype, banter with teammates, trash talk, laughs, frustration, reactions. Add "extra" windows for good talk even when no kill is near.
+  2. Each line must match what is on screen around it (Colton: "I say we were bickering a lot, but we still won. I didn't hear any bickering. I didn't see any dying... didn't see any frustration"). If a line refers to something (bickering, dying, missing shots, a teammate), SHOW that moment too: include the real bickering lines, the death, the miss. If it can't be shown, cut the line.
+  3. Teammate lines that set up his line can be used as team captions (cyan + gamertag) when clear and clean, never credited to him.
+  4. Still: his tag must be lit for his lines, swears bleeped, private/phone/family talk never used, no names given to whisper.
 - EVERY TIME (Colton Dec 28: "Yes!! Let's do this every time"): every full-game video has the countdown before the game. With a team intro:
   3, 2, 1 over the intro ending on the spawn. Stream started mid-match: "THE FULL GAME STARTS IN" 3, 2, 1 over the first frame (frozen,
   darkened, 3 s, beeps), then GO! as the game plays. Example: dec27_full_game_30kill (drop piece = q/cd.mp4 + q/go.mp4).
