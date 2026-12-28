@@ -1118,3 +1118,10 @@ Example: gamehype/dec27_full_game_30kill/ (VOD 2959549470, 30-kill MW4 Dominatio
 5. Title from claude/gaming/cod_youtube_long_keywords.md, e.g. "30 Kills in MW4 Domination (Full Game) | Sniper, Throwing Knives & a Collateral".
 6. Old VODs: Twitch deletes them after ~7 days; fetchjob with the VOD id pulls the recorder's Drive copy (fetch-windows.yml).
 7. NEXT (Colton Dec 27): a custom song for each video that matches the kills. Not built yet.
+- COUNTDOWN (Colton Dec 27: "add the count down for when the game starts and then start running the cut to the first kill... I don't know when the intro stops and the real game starts"):
+  after the 3-play hook, play the game's team intro + spawn (drop = intro start .. spawn + 2 s, cartoon/counter off there), with
+  "THE GAME STARTS IN" + 3, 2, 1 (one per second, beeps) ending exactly on the spawn (HUD appears), then "GO!" for 1.4 s, then cut to the
+  first kill. Example: dec27_full_game_20kill_song (spawn 219.9). If the stream started mid-match (no intro), skip the countdown and say so.
+- CUSTOM SONG (Dec 27, first test): ElevenLabs eleven_music_v2_5, 210 s instrumental dubstep/trap prompt. Find its drops (low-band energy jump
+  after a near-silent gap), then mkbed.py cuts the song so drop 1 lands on the hook's best shot and drops 2..5 on the biggest kills / his best
+  line, 3 s lead-in each; reel21.py "bed": true mixes it with his voice ducking. Song saved in clipper/music/custom/.
