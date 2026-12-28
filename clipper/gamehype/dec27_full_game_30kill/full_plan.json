@@ -1,0 +1,171 @@
+{
+"drop_at": 1.0,
+"music_vol": 0.2,
+"plays": [
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 378.6,
+"b": 380.6,
+"shots": [
+379.65
+],
+"hook": true,
+"hook_text": "ONE BULLET. TWO KILLS.",
+"replay": true
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 2.2,
+"b": 16.0,
+"shots": [
+6.2,
+13.5
+],
+"title": "30 KILLS IN DOMINATION",
+"chapter": "THE FULL GAME",
+"chapter_sub": "MW4 Domination, start to finish"
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 28.3,
+"b": 34.8,
+"shots": [
+32.3
+]
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 71.6,
+"b": 83.6,
+"shots": [
+75.6,
+77.8,
+79.2
+],
+"chapter": "SNIPER TRIPLE",
+"chapter_sub": "3 shots, 3 kills"
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 94.9,
+"b": 118.6,
+"shots": [
+98.9,
+109.1,
+116.1
+]
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 143.9,
+"b": 150.4,
+"shots": [
+147.9
+]
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 160.6,
+"b": 167.1,
+"shots": [
+164.6
+]
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 187.0,
+"b": 210.0,
+"shots": [
+191.0,
+195.3,
+198.9,
+207.5
+],
+"chapter": "7 KILLS IN ONE LIFE",
+"chapter_sub": "It starts with a throwing knife"
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 216.0,
+"b": 247.4,
+"shots": [
+229.6,
+238.9,
+241.3
+]
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 265.3,
+"b": 271.8,
+"shots": [
+269.3
+],
+"chapter": "THROWING KNIFE"
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 278.1,
+"b": 297.9,
+"shots": [
+282.1,
+285.8,
+295.4
+]
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 320.6,
+"b": 340.0,
+"shots": [
+324.6,
+328.3,
+330.5
+],
+"chapter": "THE GAME CALLED IT A DOUBLE"
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 340.0,
+"b": 344.3,
+"shots": [
+341.8
+]
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 375.6,
+"b": 386.6,
+"shots": [
+379.65
+],
+"replay": true,
+"chapter": "COLLATERAL",
+"chapter_sub": "One bullet, two kills"
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 446.5,
+"b": 453.0,
+"shots": [
+450.5
+]
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 499.4,
+"b": 506.0,
+"shots": [
+503.4
+],
+"style": "k3",
+"chapter": "THE LAST KILL"
+},
+{
+"src": "/home/claude/w/s30/src_bleeped.mp4",
+"a": 506.0,
+"b": 521.0,
+"shots": []
+}
+]
+}
