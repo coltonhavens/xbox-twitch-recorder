@@ -1125,3 +1125,6 @@ Example: gamehype/dec27_full_game_30kill/ (VOD 2959549470, 30-kill MW4 Dominatio
 - CUSTOM SONG (Dec 27, first test): ElevenLabs eleven_music_v2_5, 210 s instrumental dubstep/trap prompt. Find its drops (low-band energy jump
   after a near-silent gap), then mkbed.py cuts the song so drop 1 lands on the hook's best shot and drops 2..5 on the biggest kills / his best
   line, 3 s lead-in each; reel21.py "bed": true mixes it with his voice ducking. Song saved in clipper/music/custom/.
+- EVERY TIME (Colton Dec 28: "Yes!! Let's do this every time"): every full-game video has the countdown before the game. With a team intro:
+  3, 2, 1 over the intro ending on the spawn. Stream started mid-match: "THE FULL GAME STARTS IN" 3, 2, 1 over the first frame (frozen,
+  darkened, 3 s, beeps), then GO! as the game plays. Example: dec27_full_game_30kill (drop piece = q/cd.mp4 + q/go.mp4).

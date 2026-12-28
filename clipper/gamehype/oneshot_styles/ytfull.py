@@ -36,7 +36,7 @@ def render_play(k, p):
     E.load(p["src"], max(0, p["a"] - 1.0), max(p["b"], (p.get("ban") or 0) + 0.5) + 1.6)
     S = p["shots"]; k3 = p.get("style") == "k3"
     tens, tens_sp, post, post_sp, gap_sp = (0.15, 0.5, 0.4, 0.35, 1.0) if k3 else (0.1, 0.6, 0.25, 0.3, 1.25)
-    slow = bool(p.get("hook") or (p.get("replay") and not p.get("replay_after")))   # Colton Dec 24: slow-mo ONLY on collaterals; everything else real speed
+    slow = bool(p.get("hook") or p.get("slowmo") or (p.get("replay") and not p.get("replay_after")))   # Colton Dec 24: slow-mo ONLY on collaterals; everything else real speed
     # "replay_after": true = play at real speed, then the slow-mo replay (Colton Dec 24: long-shot throwing knives "slow motion after the fact")
     if not slow: tens_sp = post_sp = gap_sp = 1.0
     tl = TL(); t = p["a"]
@@ -135,7 +135,7 @@ joined = os.path.join(OUTD, "joined.mp4")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", joined], check=True)
 total = sum(d for _, d, _ in parts)
 m = E.wav(E.CL + "/music/N2_dubstep_140bpm.mp3"); loop = m[int(13.73 * SR):int(56.0 * SR)]
-DROP_AT = float(plan.get("drop_at", 1.0))           # output second of the hook shot: the N2 slam (13.73 s) lands there
+DROP_AT = float(plan.get("drop_at") or 1.0)           # output second of the hook shot: the N2 slam (13.73 s) lands there
 bed = m[int(max(0.0, 13.73 - DROP_AT) * SR):int(56.0 * SR)]
 while len(bed) < total * SR + SR: bed = np.concatenate([bed, loop])
 bed = bed[:int(total * SR) + 1] * float(plan.get("music_vol", 0.22))
