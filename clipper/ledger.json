@@ -1152,7 +1152,7 @@
      "that_shotgun_is_working_me (plans/2026-12-21)"
     ]
    ],
-   "note": "2026-12-20: later MW4 Domination on the snowy rooftop map: clipped knife chase -> shot dead ~2629 -> 'I should have shot him instead of chasing him... I wanted that knife kill' (lit 2630-2638.7). Also a knife chase 2584-2591 then death ~2604 (no line). 2645-2653 'we should do a slow-motion on that quickscope' is about something off screen (skipped). 2870-2895 nothing usable (medium.en). 2026-12-21: last game (snowy rooftop Domination, VOD ~2380-3283) read kill by kill with card.py: DEFEAT 198-200, about 20 kills (scoreboard 3284-3292 shows 21 elims, 25 deaths): FULL GAME kill reel possible, not built. Clipped the last 45 s ('the game depends on it' -> GGs) and the 4-kill life 2730.9-2747.9. Unused: point-blank double 2963.7/2964.9; 3-kill life 3219.9/3226.6/3233.6. 3270 'get out the way boy' is teammate ARMY SFC BATTLE."
+   "note": "2026-12-20: later MW4 Domination on the snowy rooftop map: clipped knife chase -> shot dead ~2629 -> 'I should have shot him instead of chasing him... I wanted that knife kill' (lit 2630-2638.7). Also a knife chase 2584-2591 then death ~2604 (no line). 2645-2653 'we should do a slow-motion on that quickscope' is about something off screen (skipped). 2870-2895 nothing usable (medium.en). 2026-12-21: last game (snowy rooftop Domination, VOD ~2380-3283) read kill by kill with card.py: DEFEAT 198-200, about 20 kills (scoreboard 3284-3292 shows 21 elims, 25 deaths): FULL GAME kill reel possible, not built. Clipped the last 45 s ('the game depends on it' -> GGs) and the 4-kill life 2730.9-2747.9. Unused: point-blank double 2963.7/2964.9; 3-kill life 3219.9/3226.6/3233.6. 3270 'get out the way boy' is teammate ARMY SFC BATTLE. | FULL GAME long video built Dec 27 (snowy rooftop Domination, 20 kills, DEFEAT 198-200, VOD ~2574-3291): don't reuse this game for a long video."
   },
   "2958701826": {
    "transcribed": true,
@@ -1302,7 +1302,7 @@
      "seven_kills_then_this_guy (plans/2026-12-22; pieces 218.8-222.3, 227.8-231.2, 237.6-247.4)"
     ]
    ],
-   "note": "Dec 15 short stream (593 s, 720p 2.92 Mbps, not muted): one full MW4 Domination game, VICTORY 200-111, 30 kills, 19 deaths, #3 on the team, BEST PLAY = enemy. His mic is ON. Was never logged before Dec 17 (gamehype skipped it: under 10 min). FULL GAME kill reel OWED (30 kills, 0-520), not built. Unused lines: 'How did I not see that guy?' 220.3-221.7 (after a death), 'I got scared' 404.9-408.6. Unused triple 191-199 (knife, headshot, sniper), see multikills. Dec 18: the 191-199 'triple' is really a QUAD in one life: knife [I'm63]mbergg63 191.0, freshfargo60 195.4 (headshot), Drankgy1 199.0, quick-scope [Bsk]BrwnEyBandit79 207.5 (feed times). No line on it (medium.en 184-250 only has 'I don't see that guy' 220.7). Clipped 189.2-210.2. 'I got scared' 406.6-408.6 checked: nothing on screen explains it, skip. 2026-12-22: card.py scan of the whole stream (41 card onsets). The quad life went on: 5TH KILL 229.7, 6TH 239.0, 7TH 241.5, killed by Drankgy1 244.5 -> clipped with 'How did I not see that guy?' 219.7 and 'Ah, you m*****f***er' 245. Next life: 2ND 282.2, 3RD 285.9, 4TH 295.6 then killed 301.6 (slow, no line). 450.5 single close-range kill on freshfargo60. Other voice-tag times: 260 'Ugh', 302 'Nice', 445 'Oh, oh', 460.6 'F***!' (death), 480.7: nothing clip-worthy left."
+   "note": "Dec 15 short stream (593 s, 720p 2.92 Mbps, not muted): one full MW4 Domination game, VICTORY 200-111, 30 kills, 19 deaths, #3 on the team, BEST PLAY = enemy. His mic is ON. Was never logged before Dec 17 (gamehype skipped it: under 10 min). FULL GAME kill reel OWED (30 kills, 0-520), not built. Unused lines: 'How did I not see that guy?' 220.3-221.7 (after a death), 'I got scared' 404.9-408.6. Unused triple 191-199 (knife, headshot, sniper), see multikills. Dec 18: the 191-199 'triple' is really a QUAD in one life: knife [I'm63]mbergg63 191.0, freshfargo60 195.4 (headshot), Drankgy1 199.0, quick-scope [Bsk]BrwnEyBandit79 207.5 (feed times). No line on it (medium.en 184-250 only has 'I don't see that guy' 220.7). Clipped 189.2-210.2. 'I got scared' 406.6-408.6 checked: nothing on screen explains it, skip. 2026-12-22: card.py scan of the whole stream (41 card onsets). The quad life went on: 5TH KILL 229.7, 6TH 239.0, 7TH 241.5, killed by Drankgy1 244.5 -> clipped with 'How did I not see that guy?' 219.7 and 'Ah, you m*****f***er' 245. Next life: 2ND 282.2, 3RD 285.9, 4TH 295.6 then killed 301.6 (slow, no line). 450.5 single close-range kill on freshfargo60. Other voice-tag times: 260 'Ugh', 302 'Nice', 445 'Oh, oh', 460.6 'F***!' (death), 480.7: nothing clip-worthy left. | FULL GAME long video built Dec 27 (30 kills): don't reuse this game for a long video."
   }
  },
  "headshots": {
@@ -3603,6 +3603,26 @@
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/1d746da7-87eb-45e9-8d22-3bb3bd64308f.mp4",
    "plan": "gamehype/oneshot_styles/ytlong_plan_2026-12-24_v3.json",
    "note": "v3 = the approved version to post (replaces v1/v2, which were never posted)"
+  },
+  {
+   "date": "2026-12-27",
+   "format": "full game",
+   "title": "30 Kills in MW4 Domination (Full Game) | Sniper, Throwing Knives & a Collateral",
+   "vod": "2959549470",
+   "game": "0-521 (VICTORY 200-111, 30 kills)",
+   "build": "gamehype/dec27_full_game_30kill",
+   "song": "N2 bed",
+   "post": "Mac command sent Dec 27, now with the mid-match countdown"
+  },
+  {
+   "date": "2026-12-27",
+   "format": "full game, custom song",
+   "title": "20 Kills in MW4 Domination (Full Game) | Quickscope, Doubles & a 198-200 Finish",
+   "vod": "2958577219",
+   "game": "VOD 2574-3291 (DEFEAT 198-200, 20 kills)",
+   "build": "gamehype/dec27_full_game_20kill_song",
+   "song": "music/custom/2026-12-27_20kill_domination.mp3",
+   "post": "not posted yet (built Dec 27)"
   }
  ],
  "montage_rotations": [
