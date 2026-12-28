@@ -1103,3 +1103,18 @@ Colton: "we should always be finding throwing knife kills on a regular basis and
 - S&D game winner m1 (2956388876 ~5997.9): the round-end fade starts ~0.5 s after the shot; end the play by shot+0.45 s or it cuts to black (ONE TAKE rule).
 - Knife streak candidates 2955990978 3321 / 2956337061 1184 / 2957874938 5615 all REJECTED. 6 unchecked left.
 - Source paths rebuilt from artifacts in /home/claude/dl/x/<name> with symlinks under /home/claude/work (yt/raw, oneshot_test/raw = os2 artifact, k53/raw, vault/clips, ks, d26). The vault artifact (1.1 GB, run 51495528619) and the Dec 23 sniper artifacts expire Dec 30-31: after that, refetch with the original fetchjobs.
+
+## FULL GAME LONG VIDEO = THE APPROVED LONG-FORM STYLE (Colton, Dec 27 2026: "Love this so much! ... let's save this editing style of the long videos")
+Example: gamehype/dec27_full_game_30kill/ (VOD 2959549470, 30-kill MW4 Domination win, 4:00, "MrHype420 30 Kills MW4 Domination Full Game.mp4").
+1. Base = the FULL GAME KILL REEL (reel30.py = killreel/reel.py with pre/post window params): 3-moment hook (3 DIFFERENT best plays, title on the first),
+   then the whole game in order, every kill (4 s before, 2.5 s after, merge gaps < 4 s), his real lines LOUD (voice boosted, music ducked) with 3D
+   captions, swears bleeped, cartoon, KILLS counter 1..N from kill cards + kill feed (must equal the scoreboard), N2 drop on the hook's best shot,
+   VICTORY scoreboard, cta card.
+2. Then hitfx.py on top: the K5 dopamine hit on EVERY shot (flash, roll, flare, punch-zoom, RGB split + bass hit + chime). Hits = every kill time
+   mapped through timeline.json. Audio: his mix untouched + sfx, lookahead limiter, ~-16 LUFS, true peak under 0.
+3. NEVER: the ytlong cold open that plays the same shot slow, then again, nor instant replays (Colton: "I don't need the first kill to happen three
+   times... just need one"). Never drop his commentary for a montage mix (Colton: "I wanted to mix the two together, not delete it").
+4. Kill truth: kill cards (720p crop y668-696 x560-720, red onsets) + kill feed template match of his tag; the end screen count is the target.
+5. Title from claude/gaming/cod_youtube_long_keywords.md, e.g. "30 Kills in MW4 Domination (Full Game) | Sniper, Throwing Knives & a Collateral".
+6. Old VODs: Twitch deletes them after ~7 days; fetchjob with the VOD id pulls the recorder's Drive copy (fetch-windows.yml).
+7. NEXT (Colton Dec 27): a custom song for each video that matches the kills. Not built yet.
