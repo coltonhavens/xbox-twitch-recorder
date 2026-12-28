@@ -1134,3 +1134,9 @@ Example: gamehype/dec27_full_game_30kill/ (VOD 2959549470, 30-kill MW4 Dominatio
 - New source of fresh moments: the full-game windows fetched for long videos (artifacts "windows", 7 days) are whole games on disk. Run voicetag.py over the whole window, then medium.en on every lit span: it found 2 clips in VOD 2958577219 that earlier transcript passes had skipped or missed (asked_for_slowmo_quickscope, called_b_then_got_three).
 - Local test render without Drive access: copy clipper/ to a scratch dir and swap twitch_fetch.py for a shim that cuts "window VOD a b out" from the local file (offset = window start). Both plans rendered locally before the push.
 - render_plan.py got per-piece slow-mo ([a, b, speed]).
+
+## WARZONE FULL GAME (Dec 28 2026, example dec28_full_game_wz20, reel_wz.py)
+- Kill truth in Warzone = the HUD kill counter (skull number top right, 720p crop y34-64 x1225-1262); read it at 1 fps on contact sheets, then 0.1 s strips around each tick. Total = end screen (VICTORY 20 kills).
+- Shot times for hitfx: blood burst in a center-crop strip; skip a hit when no shot is on screen (bleed-out or finish off screen).
+- Countdown in Warzone ends on the frame the squad jumps from the plane (here 60.9). reel_wz.py has "countdown" (3, 2, 1, GO with beeps) and "freeze" (hold the VICTORY stats frame under his post-game lines instead of dark helicopter or the squad scoreboard) built in.
+- TITLES (Colton Dec 28, top rule): lead with a real YouTube search suggestion (suggestqueries ds=yt). "mw4 domination" and "best quickscope gameplay" return nothing; "mw4 warzone resurgence gameplay", "warzone 20 kills", "warzone zodiac resurgence", "warzone gameplay with commentary", "mw4 sniper gameplay" are real.
