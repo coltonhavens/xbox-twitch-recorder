@@ -821,7 +821,7 @@ Doubles likely have the same problem. Always read the kill feed yourself; count 
 "These clips need to be a little bit more kills in them." / "When I shot my sniper and then switched to the shotgun that switch would have been cool in slow motion." / "It feels like it cut the edit too soon."
 - AIM FOR 4+ KILLS PER CLIP. Build each clip around a whole life or a whole fight: join every kill of that life with "pieces" (cut the walking, keep each kill whole), so a 3-kill moment becomes 4-6 kills when the same life has more. A clip with only 2-3 kills needs a strong line of his or a standout play (collateral, quick scope, knife) to carry it.
 - DON'T END ON THE LAST BULLET. Hold until the medal (DOUBLE/TRIPLE KILL) and XP pop-ups have shown; they can come 2-4 s after the kill (2026-12-22_three_kills_seven_seconds ended at 4231.0, its TRIPLE KILL medal showed at 4232.65). If he dies right after, either show the death (~1 s, it's part of the story) or end ~1.5 s before it, never on the frame before it (2026-12-20 four kills ended 344.45, killed 344.5: looked like it was cut mid-fight).
-- SLOW-MO ON WEAPON SWITCHES: sniper kill -> swap to shotgun/pistol -> kill gets 0.5x from the first kill to the second shot (example: VOD 2958328566 sniper kill 336.25, shotgun out 337.0, shotgun kill ~337.5). render_plan.py has no slow-mo yet (make_montage.py does): add a "slowmo" option before using it in nightly clips.
+- SLOW-MO ON WEAPON SWITCHES: sniper kill -> swap to shotgun/pistol -> kill gets 0.5x from the first kill to the second shot (example: VOD 2958328566 sniper kill 336.25, shotgun out 337.0, shotgun kill ~337.5). render_plan.py now does slow-mo (Dec 28): a piece [a, b, 0.35] plays a..b at 0.35x (pitch drops with it); example plans/2026-12-28/1_asked_for_slowmo_quickscope.json (real-time play, his line, then a 0.35x replay of the shot).
 
 ## VERTICAL GAME EDIT: EVERY GAME, WIN OR LOSE (Colton, Dec 22 2026: "Can we do this with all games I play even if I lose")
 For the Daily MrHype420 gaming edits task (and any run that processes a new stream). One ~60-100 s vertical TikTok/IG video per finished game,
@@ -1128,3 +1128,9 @@ Example: gamehype/dec27_full_game_30kill/ (VOD 2959549470, 30-kill MW4 Dominatio
 - EVERY TIME (Colton Dec 28: "Yes!! Let's do this every time"): every full-game video has the countdown before the game. With a team intro:
   3, 2, 1 over the intro ending on the spawn. Stream started mid-match: "THE FULL GAME STARTS IN" 3, 2, 1 over the first frame (frozen,
   darkened, 3 s, beeps), then GO! as the game plays. Example: dec27_full_game_30kill (drop piece = q/cd.mp4 + q/go.mp4).
+
+## NIGHTLY NOTES Dec 28
+- Still no stream newer than Dec 16 (Twitch lists 0 VODs; no new MrHype420-*.mp4 in Drive since Dec 17). GHL: only 2 @mrhype4208 posts scheduled for Dec 28-Jan 1, both old "N-day-XXk" repeats (1-mon-613k Dec 28 14:00Z, 2-tue-241k Dec 29 14:00Z): 0 real clips queued.
+- New source of fresh moments: the full-game windows fetched for long videos (artifacts "windows", 7 days) are whole games on disk. Run voicetag.py over the whole window, then medium.en on every lit span: it found 2 clips in VOD 2958577219 that earlier transcript passes had skipped or missed (asked_for_slowmo_quickscope, called_b_then_got_three).
+- Local test render without Drive access: copy clipper/ to a scratch dir and swap twitch_fetch.py for a shim that cuts "window VOD a b out" from the local file (offset = window start). Both plans rendered locally before the push.
+- render_plan.py got per-piece slow-mo ([a, b, speed]).

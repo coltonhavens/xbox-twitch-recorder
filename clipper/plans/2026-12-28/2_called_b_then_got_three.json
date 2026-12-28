@@ -1,0 +1,142 @@
+{
+ "vod": "2958577219",
+ "start": 3213.9,
+ "end": 3238.4,
+ "title": "Called B in a close game\nthen got THREE",
+ "meaning": "In a close Domination game he tells everyone to go B, then gets three kills in one life before going down.",
+ "story": "setup: 'It's close, we got to get Bravo, everybody go B' -> 1ST, 2ND, 3RD KILL cards in one life (3219.9 / 3226.4 / 3233.6) -> dies -> 'They got it.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "It's",
+   "s": 3214.4,
+   "e": 3215.0,
+   "spk": "me"
+  },
+  {
+   "w": "close,",
+   "s": 3215.0,
+   "e": 3215.24,
+   "spk": "me"
+  },
+  {
+   "w": "we",
+   "s": 3215.24,
+   "e": 3215.38,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 3215.38,
+   "e": 3215.46,
+   "spk": "me"
+  },
+  {
+   "w": "to",
+   "s": 3215.46,
+   "e": 3215.54,
+   "spk": "me"
+  },
+  {
+   "w": "get",
+   "s": 3215.54,
+   "e": 3215.66,
+   "spk": "me"
+  },
+  {
+   "w": "Bravo,",
+   "s": 3215.66,
+   "e": 3216.04,
+   "spk": "me"
+  },
+  {
+   "w": "everybody",
+   "s": 3216.04,
+   "e": 3217.64,
+   "spk": "me"
+  },
+  {
+   "w": "go",
+   "s": 3217.64,
+   "e": 3217.82,
+   "spk": "me"
+  },
+  {
+   "w": "B,",
+   "s": 3217.82,
+   "e": 3218.02,
+   "spk": "me"
+  },
+  {
+   "w": "everybody!",
+   "s": 3218.02,
+   "e": 3218.38,
+   "spk": "me"
+  },
+  {
+   "w": "ONE!",
+   "s": 3219.55,
+   "e": 3220.6,
+   "spk": "callout"
+  },
+  {
+   "w": "TWO!",
+   "s": 3226.05,
+   "e": 3227.1,
+   "spk": "callout"
+  },
+  {
+   "w": "THREE!",
+   "s": 3233.25,
+   "e": 3234.4,
+   "spk": "callout"
+  },
+  {
+   "w": "They",
+   "s": 3237.19,
+   "e": 3237.55,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 3237.55,
+   "e": 3237.75,
+   "spk": "me"
+  },
+  {
+   "w": "it.",
+   "s": 3237.75,
+   "e": 3238.1,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   3213.9,
+   3219.5,
+   "shocked"
+  ],
+  [
+   3219.5,
+   3235.3,
+   "laugh"
+  ],
+  [
+   3235.3,
+   3238.4,
+   "sad"
+  ]
+ ],
+ "boost": [
+  [
+   3214.3,
+   3218.6
+  ],
+  [
+   3237.0,
+   3238.3
+  ]
+ ],
+ "caption": "It's close, everybody go B. Three kills in one life on the snowy rooftops. Would you have gone B? #callofduty #mw4 #mrhype420 #domination #gaming",
+ "name": "2026-12-28_called_b_then_got_three"
+}

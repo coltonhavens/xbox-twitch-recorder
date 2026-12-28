@@ -1,0 +1,115 @@
+{
+ "vod": "2958577219",
+ "pieces": [
+  [
+   2638.4,
+   2642.2
+  ],
+  [
+   2647.4,
+   2650.5
+  ],
+  [
+   2638.55,
+   2640.1,
+   0.35
+  ]
+ ],
+ "title": "Asked for a slow-mo\non that QUICKSCOPE",
+ "meaning": "He hits a quickscope, respawns asking for a slow-motion replay of it, and the clip gives him the replay.",
+ "story": "setup: quickscope one-shot kill (ammo 7>6, 1ST KILL card) -> he respawns saying 'we should do a slow motion on that quickscope' -> payoff: the 0.35x replay",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "QUICKSCOPE!",
+   "s": 2638.95,
+   "e": 2639.9,
+   "spk": "callout"
+  },
+  {
+   "w": "We",
+   "s": 2647.6,
+   "e": 2647.8,
+   "spk": "me"
+  },
+  {
+   "w": "should",
+   "s": 2647.8,
+   "e": 2648.1,
+   "spk": "me"
+  },
+  {
+   "w": "do",
+   "s": 2648.1,
+   "e": 2648.24,
+   "spk": "me"
+  },
+  {
+   "w": "slow",
+   "s": 2648.24,
+   "e": 2648.48,
+   "spk": "me"
+  },
+  {
+   "w": "motion",
+   "s": 2648.48,
+   "e": 2648.88,
+   "spk": "me"
+  },
+  {
+   "w": "on",
+   "s": 2648.88,
+   "e": 2649.06,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 2649.06,
+   "e": 2649.26,
+   "spk": "me"
+  },
+  {
+   "w": "quickscope",
+   "s": 2649.26,
+   "e": 2649.74,
+   "spk": "me"
+  },
+  {
+   "w": "there.",
+   "s": 2649.74,
+   "e": 2650.4,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   2638.4,
+   2640.0,
+   "shocked"
+  ],
+  [
+   2640.0,
+   2642.2,
+   "laugh"
+  ],
+  [
+   2647.4,
+   2650.5,
+   "calm"
+  ]
+ ],
+ "memes": [
+  {
+   "t": 2639.35,
+   "kind": "smoked"
+  }
+ ],
+ "boost": [
+  [
+   2647.5,
+   2650.5
+  ]
+ ],
+ "caption": "He asked for the slow-mo, so here it is. Quickscope on the snowy rooftops. Watch it twice. #callofduty #mw4 #mrhype420 #quickscope #gaming",
+ "name": "2026-12-28_asked_for_slowmo_quickscope"
+}
