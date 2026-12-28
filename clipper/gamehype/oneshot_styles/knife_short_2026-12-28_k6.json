@@ -1,0 +1,83 @@
+{
+ "vertical": true,
+ "drop_at": 1.0,
+ "headline": "WATCH TILL THE END",
+ "plays": [
+  {
+   "src": "/home/claude/work/ks/DOUBLE_MP_2956388876_3435_one_life.mp4",
+   "a": 12.82,
+   "b": 13.82,
+   "shots": [
+    13.32
+   ],
+   "hook": true,
+   "hook_text": "2 KNIVES. ONE LIFE.",
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_MP_2951673665_5483.mp4",
+   "a": 5.4,
+   "b": 8.2,
+   "shots": [
+    7.24
+   ],
+   "title": "MW4 THROWING KNIFE KILLS",
+   "chapter": "LONG THROWS",
+   "chapter_sub": "from way out",
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_MP_2955990978_3153.mp4",
+   "a": 4.9,
+   "b": 7.7,
+   "shots": [
+    6.71
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/vault/clips/LONG_MP_2945830890_16316.mp4",
+   "a": 5.1,
+   "b": 8.2,
+   "shots": [
+    7.31
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/ks/DOUBLE_MP_2955990978_4705_long_then_second.mp4",
+   "a": 5.2,
+   "b": 13.8,
+   "shots": [
+    6.98,
+    12.92
+   ],
+   "chapter": "TWO IN ONE LIFE",
+   "chapter_sub": "doubles",
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/ks/DOUBLE_MP_2956388876_3435_one_life.mp4",
+   "a": 6.0,
+   "b": 14.2,
+   "shots": [
+    7.04,
+    13.32
+   ],
+   "replay": false
+  },
+  {
+   "src": "/home/claude/work/ks/STREAK_MP_2956337061_2548_3_knives_6s.mp4",
+   "a": 6.0,
+   "b": 14.0,
+   "shots": [
+    7.04,
+    10.88,
+    13.18
+   ],
+   "chapter": "THE BEST ONE",
+   "chapter_sub": "three knives in six seconds",
+   "replay": false
+  }
+ ]
+}

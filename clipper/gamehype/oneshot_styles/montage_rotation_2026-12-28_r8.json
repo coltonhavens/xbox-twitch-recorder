@@ -1,0 +1,14 @@
+{
+ "vertical": true,
+ "drop_at": 1.0,
+ "headline": "WATCH TILL THE END",
+ "plays": [
+  {"src": "/home/claude/work/yt/raw/e_canyon_triple_352.mp4", "a": 12.8, "b": 13.9, "shots": [13.31], "hook": true, "hook_text": "3 SNIPES. ONE LIFE.", "replay": false},
+  {"src": "/home/claude/work/d26/st3_2958701826_689.mp4", "a": 8.2, "b": 11.2, "shots": [10.24], "title": "MW4 SIGNAL 50 SNIPER MONTAGE", "chapter": "CANYON", "chapter_sub": "one shot, one kill", "replay": false},
+  {"src": "/home/claude/work/k53/raw/q1_canyon_double_380.mp4", "a": 11.0, "b": 13.5, "shots": [11.945, 12.813], "replay": false},
+  {"src": "/home/claude/work/yt/raw/e_canyon_triple_352.mp4", "a": 8.4, "b": 13.9, "shots": [9.18, 11.18, 13.31], "replay": false},
+  {"src": "/home/claude/work/yt/raw/f_frosty_triple_4222.mp4", "a": 8.8, "b": 16.6, "shots": [9.38, 12.55, 16.05], "chapter": "STAY FROSTY", "chapter_sub": "triples and collaterals", "replay": false},
+  {"src": "/home/claude/work/yt/raw/h_frosty_collat_4351.mp4", "a": 22.1, "b": 23.9, "shots": [23.02], "replay": true},
+  {"src": "/home/claude/work/yt/raw/h_frosty_collat_4351.mp4", "a": 7.9, "b": 10.0, "shots": [8.48], "replay": true}
+ ]
+}

@@ -3791,6 +3791,24 @@
    "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-27_r7.json",
    "posted": "Daily Clips/2026-12-27 (Mac poster)",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/81146dff-3a06-49fe-a0ed-8efdd04d0661.mp4"
+  },
+  {
+   "date": "2026-12-28",
+   "rotation": "r8",
+   "theme": "two maps: canyon snipes (single, double, triple) then Stay Frosty triple + collaterals, triple collateral last",
+   "hook": "e canyon triple, third quickscope 13.31 (3 SNIPES. ONE LIFE., ammo 5>4, first time as hook)",
+   "order": [
+    "e 13.31 hook",
+    "st3 689",
+    "q1",
+    "e triple",
+    "f frosty triple",
+    "h 23.02",
+    "h 8.48"
+   ],
+   "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-28_r8.json",
+   "posted": "Daily Clips/2026-12-28 (Mac poster)",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/016bb108-2280-4687-bb14-540ab97d5c21.mp4"
   }
  ],
  "knife_rankit": [
@@ -3836,6 +3854,15 @@
    "B": "2951673665 2678 two long knives in 2.5 s",
    "C": "2955990978 3936 three knives in 4 s",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/7b328b6c-4b56-4770-b508-1d7b9f3ee15e.mp4"
+  },
+  {
+   "date": "2026-12-28",
+   "queued": "Daily Clips/2026-12-28/rankit_throwing_knives_2026-12-28.mp4",
+   "config": "rankit_knife_6.json",
+   "A": "2945830890 15765 long throw S&D (1 VS 2)",
+   "B": "2951673665 2618 two knives one life",
+   "C": "2956337061 2548 three knives in 6 s",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/250a4910-57d5-4283-b3b9-7c67f765fdbb.mp4"
   }
  ],
  "knife_shorts": [
@@ -3905,6 +3932,21 @@
     "2951673665 5543 four knives one life (finale)"
    ],
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/241406d9-1f4d-45b6-8d08-a5cfb9c09f79.mp4"
+  },
+  {
+   "date": "2026-12-28",
+   "queued": "Daily Clips/2026-12-28/throwing_knife_2026-12-28.mp4",
+   "plan": "knife_short_2026-12-28_k6.json",
+   "hook": "2956388876 3435 second knife 13.32 (2 KNIVES. ONE LIFE.)",
+   "plays": [
+    "2951673665 5483 long",
+    "2955990978 3153 long",
+    "2945830890 16316 long",
+    "2955990978 4705 two knives one life",
+    "2956388876 3435 two knives one life",
+    "2956337061 2548 three knives in 6 s (finale)"
+   ],
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/4b20cea5-a47f-42bf-beea-c23b87dec77f.mp4"
   }
  ],
  "knife_youtube_long": [
