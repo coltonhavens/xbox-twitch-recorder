@@ -1162,3 +1162,14 @@ Example: gamehype/dec27_full_game_30kill/ (VOD 2959549470, 30-kill MW4 Dominatio
 - Source tonight: the Dec 28 long-video windows (artifact "windows" of run 52360819492: wz13_2944595531.mp4 = VOD 0-1330, wz14_2945683422.mp4 = VOD 2500-3830). The long-video cfg files (gamehype/2026-12-28_long_*/cfg_*.json "ticks" + "lines", vt.txt = voice-tag spans) point straight at kills and lit lines: 3 clips in ~1 h.
 - Hugging Face 429 on the medium.en download again: wait ~150 s and retry.
 - Pieces of one plan should not hold 10 s of walking between two kills: split the piece (lock-in clip v1 had it; caught on a local test render).
+
+## DAILY RUN Dec 29 (scheduled task, evening)
+- No new stream (Twitch lists 0 VODs). Queued in Daily Clips/2026-12-29 (drivejobs/2026-12-29_daily_run.json): sniper rotation r9 (Domination only, hook = p4 Paris third snipe 15.115, first time as hook), Throwing Knife Short k7 (hook = 2678 second knife "2 KNIVES. 2 SECONDS.", finale 3936 three in 4 s), Knife Rank It 7 (16316 / 3152 / 5543). Not built: Rank It (any kill) and style test day 4 (still no 3 clean unused one-shots).
+- Two full-game long videos queued for the helper: Kill Block Domination 33-kill win (VOD 2958577219, the Dec 14 hype-edit game; never had a kill reel) and Zodiac Casual Resurgence 22-kill win (VOD 2956703804, the Dec 12 hype-edit game). Builds gamehype/2026-12-29_long_kb33_domination and _wz22_zodiac.
+- MP kill truth that worked fast: sample the kill-card crop (720p y668-696 x560-720) every 0.4 s only where it is red, tile them, and read "1ST KILL".."8TH KILL" by eye; the card sequence summed to exactly the scoreboard (33). The red-onset list alone was noisy (57 onsets for 33 kills).
+- Warzone counter sheets: kstrip.py labels sit UNDER each tile; at 1 fps it is easy to read a row off by one (16 s). Confirm every tick on 4 fps strips.
+- reel_wz.py (Dec 29 copies) adds "mute" ranges (game+mic at 0.12, no tone) for off-topic talk inside a kill window, and a cutout case for a cut that starts at the window start. freeze entries can name their own image ([a, b, "plane.png"]): used for a clean countdown when he sat in a menu in the plane.
+- Delivered-file sizes: a 4:23 video at 3500k is ~122 MB. Use ~2500k video for anything over ~3:15 (enc720 copy enc2500.sh) to stay under 90 MB.
+- Short audio: ytlong/rankit outputs peaked at 0 dBFS (true peak up to +1.9 after AAC). gamehype/2026-12-29_long_kb33_domination/limit.py (lookahead gain, lowpass 16.5k, AAC 256k, ceiling 0.78) brings them to about -1 dBTP.
+- Helper Results Dec 29: both Dec 28 post jobs ok (14-kill Dec 30 01:05Z, 13-kill Dec 30 20:05Z), 20-kill posted slot Dec 29 20:05Z; the two Dec 28 SAVE jobs failed with network errors (closed connection, TLS) -> retry save jobs queued as 2026-12-29-save-retry-*.json.
+- Knife streak candidates 2931992210 1414 / 3099 (Warzone finishes/gunfights) and 2958577219 2183 (two lives) REJECTED. 3 unchecked left (single feed-hit leftovers).
