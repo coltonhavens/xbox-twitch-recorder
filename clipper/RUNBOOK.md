@@ -1156,3 +1156,9 @@ Example: gamehype/dec27_full_game_30kill/ (VOD 2959549470, 30-kill MW4 Dominatio
 - reel_wz gotcha: a piece is "clean" (no counter/cartoon) only if its START is inside a clean range. When VICTORY falls inside a merged window, split the window with a tiny cutout at the VICTORY time ([t, t+0.02]) and start the clean range at the piece start.
 - Title search check: WebFetch to suggestqueries was blocked this run (permission prompt unanswered in an unattended run), so titles lead with phrases already verified Dec 28 ("warzone gameplay rebirth island", "warzone resurgence casual", "warzone gameplay with commentary").
 - Fetch artifacts are ~1 GB per 22 min window here; decoding whole windows with cv2 seeks is slow: use ffmpeg -ss per range (strips.py / kstrip.py idea in the build folders).
+
+## NIGHTLY NOTES Dec 29
+- Still no stream newer than Dec 16 (Twitch lists 0 VODs). GHL: 1 @mrhype4208 post scheduled Dec 29-Jan 2 (old "2-tue-241k" repeat): 0 real clips queued.
+- Source tonight: the Dec 28 long-video windows (artifact "windows" of run 52360819492: wz13_2944595531.mp4 = VOD 0-1330, wz14_2945683422.mp4 = VOD 2500-3830). The long-video cfg files (gamehype/2026-12-28_long_*/cfg_*.json "ticks" + "lines", vt.txt = voice-tag spans) point straight at kills and lit lines: 3 clips in ~1 h.
+- Hugging Face 429 on the medium.en download again: wait ~150 s and retry.
+- Pieces of one plan should not hold 10 s of walking between two kills: split the piece (lock-in clip v1 had it; caught on a local test render).

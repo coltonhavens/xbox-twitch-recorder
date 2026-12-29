@@ -1,0 +1,114 @@
+{
+ "vod": "2944595531",
+ "pieces": [
+  [
+   906.0,
+   911.4
+  ],
+  [
+   932.0,
+   938.2
+  ],
+  [
+   943.0,
+   949.6
+  ],
+  [
+   1039.5,
+   1048.6
+  ]
+ ],
+ "title": "Said my shots were garbage\nthen got FOUR",
+ "meaning": "He empties a mag, misses, calls his shots garbage, then gets four kills ending in a sniper double kill.",
+ "story": "setup: misses a whole mag (ammo 13 -> 0), 'Oh, my shots are garbage.' -> kill 935.7 -> kill 946.8 -> sniper double 1043.8 / 1045.2 with the game's DOUBLE KILL medal ~1046.5",
+ "type": "gameplay",
+ "setup": "missed the whole mag...",
+ "words": [
+  {
+   "w": "Oh,",
+   "s": 908.71,
+   "e": 909.23,
+   "spk": "me"
+  },
+  {
+   "w": "my",
+   "s": 909.33,
+   "e": 909.41,
+   "spk": "me"
+  },
+  {
+   "w": "shots",
+   "s": 909.41,
+   "e": 909.91,
+   "spk": "me"
+  },
+  {
+   "w": "are",
+   "s": 909.91,
+   "e": 910.15,
+   "spk": "me"
+  },
+  {
+   "w": "garbage.",
+   "s": 910.15,
+   "e": 910.67,
+   "spk": "me"
+  },
+  {
+   "w": "KILL!",
+   "s": 935.7,
+   "e": 936.6,
+   "spk": "callout"
+  },
+  {
+   "w": "KILL!",
+   "s": 946.8,
+   "e": 947.7,
+   "spk": "callout"
+  },
+  {
+   "w": "SNIPED!",
+   "s": 1043.6,
+   "e": 1044.5,
+   "spk": "callout"
+  },
+  {
+   "w": "DOUBLE!",
+   "s": 1045.0,
+   "e": 1045.9,
+   "spk": "callout"
+  }
+ ],
+ "zooms": [
+  {
+   "t0": 1043.8,
+   "t1": 1048.6,
+   "box": "feed"
+  }
+ ],
+ "moods": [
+  [
+   906.0,
+   911.4,
+   "sad"
+  ],
+  [
+   932.0,
+   949.6,
+   "calm"
+  ],
+  [
+   1039.5,
+   1048.6,
+   "shocked"
+  ]
+ ],
+ "boost": [
+  [
+   908.6,
+   910.8
+  ]
+ ],
+ "caption": "My shots are garbage... then four kills and a sniper double. Warzone Resurgence. Ever talk yourself out of a slump? #callofduty #warzone #mrhype420 #sniper #gaming",
+ "name": "2026-12-29_shots_are_garbage_then_four"
+}

@@ -1,0 +1,255 @@
+{
+ "vod": "2945683422",
+ "pieces": [
+  [
+   3171.0,
+   3185.0
+  ],
+  [
+   3195.5,
+   3203.2
+  ],
+  [
+   3208.3,
+   3218.4
+  ]
+ ],
+ "title": "Only game I have\nso we LOCKED IN",
+ "meaning": "He gets a kill, tells the squad this is the only game he has so lock in, then gets a snipe and another kill.",
+ "story": "setup: kill (3174.2), 'This is the only game I have, so let's lock in' -> snipe that wipes the squad (3199.2, feed 'Squad Wiped') -> kill (3211.8) -> 'There's a team there.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "All",
+   "s": 3178.88,
+   "e": 3179.24,
+   "spk": "me"
+  },
+  {
+   "w": "right,",
+   "s": 3179.24,
+   "e": 3179.6,
+   "spk": "me"
+  },
+  {
+   "w": "let's",
+   "s": 3179.6,
+   "e": 3179.94,
+   "spk": "me"
+  },
+  {
+   "w": "walk",
+   "s": 3179.94,
+   "e": 3180.1,
+   "spk": "me"
+  },
+  {
+   "w": "in",
+   "s": 3180.1,
+   "e": 3180.4,
+   "spk": "me"
+  },
+  {
+   "w": "guys",
+   "s": 3180.4,
+   "e": 3180.68,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 3180.68,
+   "e": 3180.82,
+   "spk": "me"
+  },
+  {
+   "w": "only",
+   "s": 3180.82,
+   "e": 3180.98,
+   "spk": "me"
+  },
+  {
+   "w": "have",
+   "s": 3180.98,
+   "e": 3181.1,
+   "spk": "me"
+  },
+  {
+   "w": "this",
+   "s": 3181.1,
+   "e": 3181.28,
+   "spk": "me"
+  },
+  {
+   "w": "is",
+   "s": 3181.28,
+   "e": 3181.38,
+   "spk": "me"
+  },
+  {
+   "w": "the",
+   "s": 3181.38,
+   "e": 3181.5,
+   "spk": "me"
+  },
+  {
+   "w": "only",
+   "s": 3181.5,
+   "e": 3181.62,
+   "spk": "me"
+  },
+  {
+   "w": "game",
+   "s": 3181.62,
+   "e": 3181.76,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 3181.76,
+   "e": 3181.9,
+   "spk": "me"
+  },
+  {
+   "w": "have",
+   "s": 3181.9,
+   "e": 3182.06,
+   "spk": "me"
+  },
+  {
+   "w": "so",
+   "s": 3182.06,
+   "e": 3182.24,
+   "spk": "me"
+  },
+  {
+   "w": "let's",
+   "s": 3182.24,
+   "e": 3183.24,
+   "spk": "me"
+  },
+  {
+   "w": "let's",
+   "s": 3183.24,
+   "e": 3183.48,
+   "spk": "me"
+  },
+  {
+   "w": "lock",
+   "s": 3183.48,
+   "e": 3183.62,
+   "spk": "me"
+  },
+  {
+   "w": "in",
+   "s": 3183.62,
+   "e": 3183.78,
+   "spk": "me"
+  },
+  {
+   "w": "this",
+   "s": 3183.78,
+   "e": 3183.96,
+   "spk": "me"
+  },
+  {
+   "w": "bitch",
+   "s": 3183.96,
+   "e": 3184.16,
+   "spk": "me"
+  },
+  {
+   "w": "here",
+   "s": 3184.16,
+   "e": 3184.34,
+   "spk": "me"
+  },
+  {
+   "w": "KILL!",
+   "s": 3174.0,
+   "e": 3174.9,
+   "spk": "callout"
+  },
+  {
+   "w": "SNIPED!",
+   "s": 3199.0,
+   "e": 3199.9,
+   "spk": "callout"
+  },
+  {
+   "w": "KILL!",
+   "s": 3211.6,
+   "e": 3212.5,
+   "spk": "callout"
+  },
+  {
+   "w": "There's",
+   "s": 3217.1,
+   "e": 3217.46,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 3217.46,
+   "e": 3217.58,
+   "spk": "me"
+  },
+  {
+   "w": "team",
+   "s": 3217.58,
+   "e": 3217.76,
+   "spk": "me"
+  },
+  {
+   "w": "there",
+   "s": 3217.76,
+   "e": 3218.1,
+   "spk": "me"
+  }
+ ],
+ "fix": {
+  "walk": "lock",
+  "bitch": "b***h"
+ },
+ "bleep": [
+  [
+   3183.9,
+   3184.2
+  ]
+ ],
+ "zooms": [
+  {
+   "t0": 3199.0,
+   "t1": 3202.5,
+   "box": "feed"
+  },
+  {
+   "t0": 3211.6,
+   "t1": 3215.0,
+   "box": "feed"
+  }
+ ],
+ "moods": [
+  [
+   3171.0,
+   3185.0,
+   "calm"
+  ],
+  [
+   3195.5,
+   3218.4,
+   "shocked"
+  ]
+ ],
+ "boost": [
+  [
+   3178.8,
+   3184.3
+  ],
+  [
+   3217.0,
+   3218.2
+  ]
+ ],
+ "caption": "Told the squad this was the only game I had, so lock in. Rebirth Island Resurgence. Who's your lock-in teammate? #callofduty #warzone #mrhype420 #rebirthisland #gaming",
+ "name": "2026-12-29_only_game_lock_in"
+}

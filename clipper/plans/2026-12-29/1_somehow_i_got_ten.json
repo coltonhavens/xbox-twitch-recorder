@@ -1,0 +1,143 @@
+{
+ "vod": "2945683422",
+ "pieces": [
+  [
+   3424.5,
+   3441.2
+  ],
+  [
+   3486.0,
+   3494.3
+  ]
+ ],
+ "title": "Three kills in ten seconds\nSOMEHOW I GOT 10",
+ "meaning": "On a Rebirth Island rooftop he drops three enemies in about ten seconds, checks the scoreboard and can't believe he has 10 kills.",
+ "story": "setup: rooftop fight, HUD kills 7 -> kills 8, 9, 10 in 10.6 s (3428.2 / 3435.0 / 3438.8) -> scoreboard shows his 10 -> 'I got 10 this game. Somehow, somehow I got 10.'",
+ "type": "gameplay",
+ "setup": "three on one rooftop...",
+ "words": [
+  {
+   "w": "KILL!",
+   "s": 3428.0,
+   "e": 3428.9,
+   "spk": "callout"
+  },
+  {
+   "w": "KILL!",
+   "s": 3434.8,
+   "e": 3435.7,
+   "spk": "callout"
+  },
+  {
+   "w": "THREE!",
+   "s": 3438.5,
+   "e": 3439.4,
+   "spk": "callout"
+  },
+  {
+   "w": "I",
+   "s": 3488.85,
+   "e": 3489.31,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 3489.31,
+   "e": 3489.47,
+   "spk": "me"
+  },
+  {
+   "w": "10",
+   "s": 3489.47,
+   "e": 3489.73,
+   "spk": "me"
+  },
+  {
+   "w": "this",
+   "s": 3489.73,
+   "e": 3489.97,
+   "spk": "me"
+  },
+  {
+   "w": "game",
+   "s": 3489.97,
+   "e": 3490.23,
+   "spk": "me"
+  },
+  {
+   "w": "somehow",
+   "s": 3490.23,
+   "e": 3490.83,
+   "spk": "me"
+  },
+  {
+   "w": "somehow",
+   "s": 3490.83,
+   "e": 3491.77,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 3491.77,
+   "e": 3492.03,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 3492.03,
+   "e": 3492.31,
+   "spk": "me"
+  },
+  {
+   "w": "somehow",
+   "s": 3492.61,
+   "e": 3493.05,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 3493.05,
+   "e": 3493.19,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 3493.19,
+   "e": 3493.39,
+   "spk": "me"
+  },
+  {
+   "w": "10",
+   "s": 3493.39,
+   "e": 3493.67,
+   "spk": "me"
+  }
+ ],
+ "zooms": [
+  {
+   "t0": 3428.4,
+   "t1": 3441.2,
+   "box": "feed"
+  }
+ ],
+ "moods": [
+  [
+   3424.5,
+   3441.2,
+   "shocked"
+  ],
+  [
+   3486.0,
+   3494.3,
+   "laugh"
+  ]
+ ],
+ "boost": [
+  [
+   3488.7,
+   3494.0
+  ]
+ ],
+ "caption": "Three kills in ten seconds and I still can't believe I got 10. Rebirth Island Resurgence. How many would you have? #callofduty #warzone #mrhype420 #rebirthisland #gaming",
+ "name": "2026-12-29_somehow_i_got_ten"
+}
