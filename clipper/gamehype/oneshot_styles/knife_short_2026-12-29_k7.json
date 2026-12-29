@@ -1,0 +1,14 @@
+{
+ "vertical": true,
+ "drop_at": 1.0,
+ "headline": "WATCH TILL THE END",
+ "plays": [
+  {"src": "/home/claude/work/ks/DOUBLE_MP_2951673665_2678_2_long_knives_2s.mp4", "a": 9.0, "b": 10.0, "shots": [9.51], "hook": true, "hook_text": "2 KNIVES. 2 SECONDS.", "replay": false},
+  {"src": "/home/claude/work/vault/clips/MID_MP_2953821005_110.mp4", "a": 5.4, "b": 8.3, "shots": [7.31], "title": "MW4 THROWING KNIFE KILLS", "chapter": "MID RANGE", "chapter_sub": "one throw, one kill", "replay": false},
+  {"src": "/home/claude/work/vault/clips/MID_MP_2954152641_1088.mp4", "a": 5.4, "b": 8.3, "shots": [7.28], "replay": false},
+  {"src": "/home/claude/work/vault/clips/MID_MP_2955228694_462.mp4", "a": 5.4, "b": 8.3, "shots": [7.28], "replay": false},
+  {"src": "/home/claude/work/ks/DOUBLE_MP_2956388876_3152_2_hatchets.mp4", "a": 6.0, "b": 13.8, "shots": [7.01, 12.92], "chapter": "TWO IN ONE LIFE", "chapter_sub": "doubles", "replay": false},
+  {"src": "/home/claude/work/ks/DOUBLE_MP_2951673665_2678_2_long_knives_2s.mp4", "a": 6.0, "b": 10.4, "shots": [7.04, 9.51], "replay": false},
+  {"src": "/home/claude/work/ks/STREAK_MP_2955990978_3936_3_knives_4s.mp4", "a": 6.0, "b": 11.6, "shots": [6.98, 9.38, 10.85], "chapter": "THE BEST ONE", "chapter_sub": "three knives in four seconds", "replay": false}
+ ]
+}

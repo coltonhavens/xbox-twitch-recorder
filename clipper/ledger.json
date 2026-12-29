@@ -3928,6 +3928,26 @@
    "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-28_r8.json",
    "posted": "Daily Clips/2026-12-28 (Mac poster)",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/016bb108-2280-4687-bb14-540ab97d5c21.mp4"
+  },
+  {
+   "date": "2026-12-29",
+   "rotation": "r9",
+   "theme": "Domination only: one-shot singles, double, triples, collaterals last (snow then j_dom)",
+   "hook": "p4 Paris three snipes, third snipe 15.115 (3 SNIPES. ONE LIFE., first time as hook)",
+   "order": [
+    "p4 15.115 hook",
+    "st3 689",
+    "q4 113",
+    "st3 133",
+    "q1",
+    "e triple",
+    "p4 triple",
+    "i_snow",
+    "j_dom"
+   ],
+   "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-29_r9.json",
+   "posted": "Daily Clips/2026-12-29 (Mac poster)",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/706247bd-c724-42db-b415-e2b243f51d80.mp4"
   }
  ],
  "knife_rankit": [
@@ -3982,6 +4002,15 @@
    "B": "2951673665 2618 two knives one life",
    "C": "2956337061 2548 three knives in 6 s",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/250a4910-57d5-4283-b3b9-7c67f765fdbb.mp4"
+  },
+  {
+   "date": "2026-12-29",
+   "queued": "Daily Clips/2026-12-29/rankit_throwing_knives_2026-12-29.mp4",
+   "config": "rankit_knife_7.json",
+   "A": "2945830890 16316 long throw (hallway)",
+   "B": "2956388876 3152 two hatchets one life",
+   "C": "2951673665 5543 four knives one life",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/6ae74f00-fec1-433e-bc1c-8e9d3a910565.mp4"
   }
  ],
  "knife_shorts": [
@@ -4066,6 +4095,21 @@
     "2956337061 2548 three knives in 6 s (finale)"
    ],
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/4b20cea5-a47f-42bf-beea-c23b87dec77f.mp4"
+  },
+  {
+   "date": "2026-12-29",
+   "queued": "Daily Clips/2026-12-29/throwing_knife_2026-12-29.mp4",
+   "plan": "knife_short_2026-12-29_k7.json",
+   "hook": "2951673665 2678 second knife 9.51 (2 KNIVES. 2 SECONDS., first time as hook)",
+   "plays": [
+    "2953821005 110 mid",
+    "2954152641 1088 mid",
+    "2955228694 462 mid",
+    "2956388876 3152 two hatchets",
+    "2951673665 2678 two long knives in 2.5 s",
+    "2955990978 3936 three knives in 4 s (finale)"
+   ],
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/947a87e9-ca11-41e5-9926-c0b1bd309df8.mp4"
   }
  ],
  "knife_youtube_long": [
@@ -5382,14 +5426,14 @@
    "t_first": 1414.7,
    "t_last": 1433.0,
    "feed_hits": 2,
-   "status": "unchecked"
+   "status": "rejected Dec 29: Warzone office gunfight; the knife feed lines are finishes on downed enemies, not standing throws"
   },
   {
    "vod": "2931992210",
    "t_first": 3099.3,
    "t_last": 3117.7,
    "feed_hits": 2,
-   "status": "unchecked"
+   "status": "rejected Dec 29: Warzone factory gunfight (GROUNDED), no clean standing knife throw"
   },
   {
    "vod": "2951673665",
@@ -5480,7 +5524,7 @@
    "t_first": 2183.3,
    "t_last": 2198.0,
    "feed_hits": 2,
-   "status": "unchecked"
+   "status": "rejected Dec 29: MP, he dies ~2183.5 (black respawn); the two knife lines are in different lives"
   },
   {
    "vod": "2930265100",

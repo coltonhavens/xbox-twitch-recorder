@@ -1,0 +1,16 @@
+{
+ "vertical": true,
+ "drop_at": 1.0,
+ "headline": "WATCH TILL THE END",
+ "plays": [
+  {"src": "/home/claude/work/oneshot_test/raw/p4_dom_three_snipes.mp4", "a": 14.6, "b": 15.6, "shots": [15.115], "hook": true, "hook_text": "3 SNIPES. ONE LIFE.", "replay": false},
+  {"src": "/home/claude/work/d26/st3_2958701826_689.mp4", "a": 8.2, "b": 11.2, "shots": [10.24], "title": "MW4 DOMINATION SNIPES", "chapter": "DOMINATION ONLY", "chapter_sub": "one shot, one kill", "replay": false},
+  {"src": "/home/claude/work/k53/raw/q4_game1_singles.mp4", "a": 8.0, "b": 10.4, "shots": [9.3], "replay": false},
+  {"src": "/home/claude/work/d26/st3_2958701826_133.mp4", "a": 9.3, "b": 11.4, "shots": [10.31], "replay": false},
+  {"src": "/home/claude/work/k53/raw/q1_canyon_double_380.mp4", "a": 11.0, "b": 13.5, "shots": [11.945, 12.813], "replay": false},
+  {"src": "/home/claude/work/yt/raw/e_canyon_triple_352.mp4", "a": 8.4, "b": 13.9, "shots": [9.18, 11.18, 13.31], "chapter": "TRIPLES", "chapter_sub": "three snipes, one life", "replay": false},
+  {"src": "/home/claude/work/oneshot_test/raw/p4_dom_three_snipes.mp4", "a": 10.7, "b": 15.8, "shots": [11.645, 13.714, 15.115], "replay": false},
+  {"src": "/home/claude/work/yt/raw/i_snow_collat_2060.mp4", "a": 8.4, "b": 10.3, "shots": [9.15], "chapter": "COLLATERALS", "chapter_sub": "one bullet, two kills", "replay": true},
+  {"src": "/home/claude/work/yt/raw/j_dom_collat_379.mp4", "a": 7.9, "b": 9.6, "shots": [8.61], "replay": true}
+ ]
+}
