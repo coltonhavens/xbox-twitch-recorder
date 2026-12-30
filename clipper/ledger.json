@@ -4086,6 +4086,23 @@
    "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-29_r9.json",
    "posted": "Daily Clips/2026-12-29 (Mac poster)",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/706247bd-c724-42db-b415-e2b243f51d80.mp4"
+  },
+  {
+   "date": "2026-12-30",
+   "rotation": "r10",
+   "theme": "triples from slowest to fastest (frosty 6.7 s, p3 KINGSLAYER 4.9 s, canyon 4.1 s, Paris 3.5 s, shipment 1.9 s), then the h_frosty triple collateral last",
+   "hook": "p1 shipment triple, third snipe 13.2 (3 KILLS. 2 SECONDS., ammo 7>6>5>4, first time as hook)",
+   "order": [
+    "p1 13.2 hook",
+    "f_frosty",
+    "p3",
+    "e",
+    "p4",
+    "p1",
+    "h 8.48"
+   ],
+   "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-30_r10.json",
+   "posted": "Daily Clips/2026-12-30 (Mac poster)"
   }
  ],
  "knife_rankit": [
@@ -4149,6 +4166,14 @@
    "B": "2956388876 3152 two hatchets one life",
    "C": "2951673665 5543 four knives one life",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/6ae74f00-fec1-433e-bc1c-8e9d3a910565.mp4"
+  },
+  {
+   "date": "2026-12-30",
+   "queued": "Daily Clips/2026-12-30/rankit_throwing_knives_2026-12-30.mp4",
+   "config": "rankit_knife_8.json",
+   "A": "2955990978 3153 long throw",
+   "B": "2951673665 2618 two knives one life",
+   "C": "2951673665 2663 three knives one life (Paris)"
   }
  ],
  "knife_shorts": [
@@ -4248,6 +4273,20 @@
     "2955990978 3936 three knives in 4 s (finale)"
    ],
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/947a87e9-ca11-41e5-9926-c0b1bd309df8.mp4"
+  },
+  {
+   "date": "2026-12-30",
+   "queued": "Daily Clips/2026-12-30/throwing_knife_2026-12-30.mp4",
+   "plan": "knife_short_2026-12-30_k8.json",
+   "hook": "2956388876 3152 second hatchet 12.92 (2 HATCHETS. ONE LIFE., first time as hook)",
+   "plays": [
+    "2955990978 4705 long (impact 7.36 = XP onset, checked by eye; earlier plans used 6.98 = the throw)",
+    "2951673665 5483 long",
+    "2955228694 605 long",
+    "2951673665 2618 double",
+    "2956388876 3152 two hatchets",
+    "2951673665 2663 three knives one life (finale)"
+   ]
   }
  ],
  "knife_youtube_long": [
@@ -5375,7 +5414,8 @@
    "maneuver": null,
    "used_in": [
     "2026-12-24 knife YouTube long (5:08)"
-   ]
+   ],
+   "note": " | Dec 30: XP popup (impact) at 7.36 in the vault window, i.e. VOD ~4706.34; 6.98 is the throw."
   },
   {
    "vod": "2956337061",
