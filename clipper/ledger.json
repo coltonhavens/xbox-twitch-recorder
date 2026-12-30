@@ -873,7 +873,7 @@
      "sniper_then_smg_two_down"
     ]
    ],
-   "note": "Dec 10 morning stream (112m). Warzone Resurgence (snowball event). 720p 3.03/2.64/3.01 Mbps. Used by the daily hype edit (gamehype/done.json, snowball edit: ~2563-2731 and ~4189-4275, don't reuse). Transcribed (base.en) 2026-12-11. Clipped 2045.8-2063.4: ENEMY DOWNED WEHEATIVAND 2047.5 (ONE SHOT ONE KILL + LONGSHOT + HEADSHOT ELIMINATION), parachuter BIGEDGE downed 2055.5, 'nice, nice shot' 2058.5 (his speaker icon lit). Checked/skipped: 3160-3215 'got his ass with the snowball' 3170.8 but the feed credits teammate HAVENS07 for Headtap716 (not his kill), then 2nd place (15 kills) + 'trying to make all my kills that game snowball' 3204 (unused, could be a talk clip over the 2nd place screen); 895-1015 messy (terrible shots, broke legs, dies, '360' while spectating); 1652-1722 sniping talk 'watch those easy shots... terrible shots... snipes a little off... there we go' (downs not confirmed yet, candidate); 1738-1800 'good shots good shots' 1765, 'I just got smacked' 1787; 1100-1195 'that was a good kill there... finished him' 1182-1192 (kill not verified yet; earlier part is talk to a teammate); 2733-2770 'watch this, take that' (snowball, next to the hype edit window, skipped). 2026-12-13: clipped 1650.5-1683 (MinnowTitan_123 down 1655.3, 'there we go, that's those easy shots', misses at the buy-station fight, 'terrible shots, terrible shots' 1680-1681.8) and 1759.8-1771 (sniper down ~1762.4 + SMG down TinyOvOvOy ~1768.7, 'Good shots, good shots' 1765.4). Checked/skipped: 1160-1200 indoor sniper down J-RedChip ~1170, only line 'Finish him' 1190 (weak); 3150-3215 snowball line, teammate got the credit; 1789 'I just got smashed' unchecked. | 2026-12-23 nightly: 'same guy that got me' 822-843 checked: killed by MOTAvated91 (killcam ~794); at ~855 MOTAvated91 kills teammate [0.G]KaiserKxnTikTok, Colton never kills him -> no revenge payoff, skipped."
+   "note": "Dec 10 morning stream (112m). Warzone Resurgence (snowball event). 720p 3.03/2.64/3.01 Mbps. Used by the daily hype edit (gamehype/done.json, snowball edit: ~2563-2731 and ~4189-4275, don't reuse). Transcribed (base.en) 2026-12-11. Clipped 2045.8-2063.4: ENEMY DOWNED WEHEATIVAND 2047.5 (ONE SHOT ONE KILL + LONGSHOT + HEADSHOT ELIMINATION), parachuter BIGEDGE downed 2055.5, 'nice, nice shot' 2058.5 (his speaker icon lit). Checked/skipped: 3160-3215 'got his ass with the snowball' 3170.8 but the feed credits teammate HAVENS07 for Headtap716 (not his kill), then 2nd place (15 kills) + 'trying to make all my kills that game snowball' 3204 (unused, could be a talk clip over the 2nd place screen); 895-1015 messy (terrible shots, broke legs, dies, '360' while spectating); 1652-1722 sniping talk 'watch those easy shots... terrible shots... snipes a little off... there we go' (downs not confirmed yet, candidate); 1738-1800 'good shots good shots' 1765, 'I just got smacked' 1787; 1100-1195 'that was a good kill there... finished him' 1182-1192 (kill not verified yet; earlier part is talk to a teammate); 2733-2770 'watch this, take that' (snowball, next to the hype edit window, skipped). 2026-12-13: clipped 1650.5-1683 (MinnowTitan_123 down 1655.3, 'there we go, that's those easy shots', misses at the buy-station fight, 'terrible shots, terrible shots' 1680-1681.8) and 1759.8-1771 (sniper down ~1762.4 + SMG down TinyOvOvOy ~1768.7, 'Good shots, good shots' 1765.4). Checked/skipped: 1160-1200 indoor sniper down J-RedChip ~1170, only line 'Finish him' 1190 (weak); 3150-3215 snowball line, teammate got the credit; 1789 'I just got smashed' unchecked. | 2026-12-23 nightly: 'same guy that got me' 822-843 checked: killed by MOTAvated91 (killcam ~794); at ~855 MOTAvated91 kills teammate [0.G]KaiserKxnTikTok, Colton never kills him -> no revenge payoff, skipped. || Dec 30 2026: FULL GAME long video built (Rebirth Resurgence 2ND PLACE 15 kills, VOD ~2407-3185, snowball talk): don't reuse this game for a long video."
   },
   "2956388876": {
    "transcribed": true,
@@ -4003,6 +4003,45 @@
    "drive_save": "save job queued: Warzone Resurgence Gameplay - 31 Kill Win on Rebirth Island (LONG).mp4; thumbnail in Finished Videos",
    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/599b9f6d-8d52-4c3f-847a-7f248b75a828.mp4",
    "build": "gamehype/2026-12-30_long_wz31_rebirth"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Warzone Gameplay With Commentary: 15 Kills on Rebirth Island",
+   "search": {
+    "seeds_checked": "suggestqueries fetch blocked in the scheduled run; used phrases verified Dec 28",
+    "lead": "warzone gameplay with commentary",
+    "also": [
+     "warzone resurgence gameplay"
+    ]
+   },
+   "vod": "2954745284",
+   "window": "VOD 2150-3240 (local = VOD-2150), game ~2407-3185",
+   "kills": 15,
+   "end_screen": "2ND PLACE: 15 kills, 2.83 E/D, 6742 damage, 0 contracts, 2 winstreaks",
+   "ticks_local": [
+    371.2,
+    415.9,
+    427.9,
+    451.2,
+    481.9,
+    491.5,
+    554.2,
+    576.9,
+    598.0,
+    621.6,
+    632.0,
+    657.0,
+    701.2,
+    753.9,
+    870.9
+   ],
+   "song": "phonk_1.mp3 (not a new song)",
+   "length": "3:12",
+   "post_when_utc": "2027-01-01T20:05:00Z",
+   "queue_file": "2027-01-01-warzone-gameplay-with-commentary-15-kills-rebirth-island.json",
+   "drive_save": "save job queued: Warzone Gameplay With Commentary - 15 Kills on Rebirth Island (LONG).mp4; thumbnail in Finished Videos",
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/a31fba18-4a97-4f92-bb97-788e94a382c8.mp4",
+   "build": "gamehype/2026-12-30_long_wzc_rebirth15"
   }
  ],
  "montage_rotations": [
