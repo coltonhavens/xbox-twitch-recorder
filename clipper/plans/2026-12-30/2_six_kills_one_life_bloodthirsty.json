@@ -1,0 +1,77 @@
+{
+ "vod": "2958577219",
+ "pieces": [
+  [
+   1474.6,
+   1490.0
+  ],
+  [
+   1497.6,
+   1510.6
+  ]
+ ],
+ "title": "Six kills, one life\nBLOODTHIRSTY",
+ "meaning": "One Kill Block life: the game's kill cards count 1ST to 6TH KILL with a BLOODTHIRSTY medal on the fifth, then the streak ends.",
+ "story": "setup: fresh life, 1ST KILL 1476.9 -> 2ND 1483.5 -> 3RD 1488.1 -> 4TH 1499.7 -> 5TH 1505.7 (BLOODTHIRSTY medal) -> 6TH 1507.3 -> killed ~1509.5 (streak over). No line of his in this life (mic was on other talk): callouts only.",
+ "type": "gameplay",
+ "setup": "one life. count the cards...",
+ "words": [
+  {
+   "w": "ONE!",
+   "s": 1476.7,
+   "e": 1477.7,
+   "spk": "callout"
+  },
+  {
+   "w": "TWO!",
+   "s": 1483.3,
+   "e": 1484.3,
+   "spk": "callout"
+  },
+  {
+   "w": "THREE!",
+   "s": 1487.9,
+   "e": 1488.9,
+   "spk": "callout"
+  },
+  {
+   "w": "FOUR!",
+   "s": 1499.5,
+   "e": 1500.5,
+   "spk": "callout"
+  },
+  {
+   "w": "FIVE!",
+   "s": 1505.5,
+   "e": 1506.4,
+   "spk": "callout"
+  },
+  {
+   "w": "SIX!",
+   "s": 1507.1,
+   "e": 1508.3,
+   "spk": "callout"
+  }
+ ],
+ "zooms": [
+  {
+   "t0": 1505.8,
+   "t1": 1509.2,
+   "box": "feed"
+  }
+ ],
+ "moods": [
+  [
+   1474.6,
+   1508.5,
+   "shocked"
+  ],
+  [
+   1508.5,
+   1510.6,
+   "sad"
+  ]
+ ],
+ "caption": "Six kills in one life, the game gave me Bloodthirsty, then it was over. Count the cards. Kill Block Domination, MW4. How many would you get? #callofduty #mw4 #mrhype420 #codclips #gaming",
+ "name": "2026-12-30_six_kills_one_life_bloodthirsty"
+}

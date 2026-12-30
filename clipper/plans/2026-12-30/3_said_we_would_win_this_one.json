@@ -1,0 +1,189 @@
+{
+ "vod": "2945683422",
+ "pieces": [
+  [
+   3633.8,
+   3638.0
+  ],
+  [
+   3695.8,
+   3700.8
+  ],
+  [
+   3720.0,
+   3726.0
+  ],
+  [
+   3731.6,
+   3736.4
+  ]
+ ],
+ "title": "\"We're gonna win this one\"\nTHEN WIPED THE LAST SQUAD",
+ "meaning": "He calls the win, drops an enemy through a window for BLOODTHIRSTY, then with his teammates down he downs and finishes the last squad and the VICTORY screen pops.",
+ "story": "setup: 'We're gonna win this one, we're gonna win this one' -> window kill 3698.5 (12TH KILL card, BLOODTHIRSTY) -> teammates DEAD/DOWN banners, he downs Nelly 3722.5 + kills the last one 3723.3, feed 'Squad Wiped' -> VICTORY -> 'We got it, we got it, good job.'",
+ "type": "gameplay",
+ "words": [
+  {
+   "w": "We're",
+   "s": 3634.75,
+   "e": 3634.95,
+   "spk": "me"
+  },
+  {
+   "w": "gonna",
+   "s": 3634.95,
+   "e": 3635.09,
+   "spk": "me"
+  },
+  {
+   "w": "win",
+   "s": 3635.09,
+   "e": 3635.25,
+   "spk": "me"
+  },
+  {
+   "w": "this",
+   "s": 3635.25,
+   "e": 3635.43,
+   "spk": "me"
+  },
+  {
+   "w": "one,",
+   "s": 3635.43,
+   "e": 3635.59,
+   "spk": "me"
+  },
+  {
+   "w": "we're",
+   "s": 3636.6,
+   "e": 3636.83,
+   "spk": "me"
+  },
+  {
+   "w": "gonna",
+   "s": 3636.83,
+   "e": 3636.91,
+   "spk": "me"
+  },
+  {
+   "w": "win",
+   "s": 3636.91,
+   "e": 3637.07,
+   "spk": "me"
+  },
+  {
+   "w": "this",
+   "s": 3637.07,
+   "e": 3637.23,
+   "spk": "me"
+  },
+  {
+   "w": "one.",
+   "s": 3637.23,
+   "e": 3637.51,
+   "spk": "me"
+  },
+  {
+   "w": "DOWN!",
+   "s": 3698.2,
+   "e": 3699.2,
+   "spk": "callout"
+  },
+  {
+   "w": "DOWN!",
+   "s": 3722.2,
+   "e": 3723.0,
+   "spk": "callout"
+  },
+  {
+   "w": "SQUAD WIPED!",
+   "s": 3723.2,
+   "e": 3724.6,
+   "spk": "callout"
+  },
+  {
+   "w": "We",
+   "s": 3733.6,
+   "e": 3733.88,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 3733.88,
+   "e": 3734.02,
+   "spk": "me"
+  },
+  {
+   "w": "it,",
+   "s": 3734.02,
+   "e": 3734.26,
+   "spk": "me"
+  },
+  {
+   "w": "we",
+   "s": 3734.6,
+   "e": 3734.94,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 3734.94,
+   "e": 3735.14,
+   "spk": "me"
+  },
+  {
+   "w": "it,",
+   "s": 3735.14,
+   "e": 3735.38,
+   "spk": "me"
+  },
+  {
+   "w": "good",
+   "s": 3735.38,
+   "e": 3735.78,
+   "spk": "me"
+  },
+  {
+   "w": "job.",
+   "s": 3735.78,
+   "e": 3735.98,
+   "spk": "me"
+  }
+ ],
+ "zooms": [
+  {
+   "t0": 3722.6,
+   "t1": 3726.0,
+   "box": "feed"
+  }
+ ],
+ "moods": [
+  [
+   3633.8,
+   3638.0,
+   "calm"
+  ],
+  [
+   3695.8,
+   3726.0,
+   "shocked"
+  ],
+  [
+   3731.6,
+   3736.4,
+   "laugh"
+  ]
+ ],
+ "boost": [
+  [
+   3634.6,
+   3637.7
+  ],
+  [
+   3733.4,
+   3736.2
+  ]
+ ],
+ "caption": "Called the win before the last fight, then cleaned up the last squad with my team down. Rebirth Island Resurgence. Do you call it out loud or keep it quiet? #callofduty #warzone #mrhype420 #rebirthisland #gaming",
+ "name": "2026-12-30_said_we_would_win_this_one"
+}

@@ -1,0 +1,147 @@
+{
+ "vod": "2958577219",
+ "pieces": [
+  [
+   1322.8,
+   1328.4
+  ],
+  [
+   1331.3,
+   1338.8
+  ],
+  [
+   1345.5,
+   1353.0
+  ]
+ ],
+ "title": "Eight kills in one life\nSHOULD'VE STAYED THERE",
+ "meaning": "Six kills deep in one life he snipes kill 7 and kill 8 from the same spot, moves, dies, and admits he should have just stayed put.",
+ "story": "setup: already 6 kills this life -> scoped 7TH KILL (card ~1326) 'There we go' -> scoped 8TH KILL (card ~1334) 'Let's go' -> leaves the spot, killed ~1348 -> 'Oh, I should have just stayed right there.'",
+ "type": "gameplay",
+ "setup": "six kills, same life...",
+ "words": [
+  {
+   "w": "SEVEN!",
+   "s": 1325.3,
+   "e": 1326.4,
+   "spk": "callout"
+  },
+  {
+   "w": "There",
+   "s": 1326.9,
+   "e": 1327.18,
+   "spk": "me"
+  },
+  {
+   "w": "we",
+   "s": 1327.18,
+   "e": 1327.34,
+   "spk": "me"
+  },
+  {
+   "w": "go.",
+   "s": 1327.34,
+   "e": 1327.9,
+   "spk": "me"
+  },
+  {
+   "w": "EIGHT!",
+   "s": 1333.6,
+   "e": 1334.6,
+   "spk": "callout"
+  },
+  {
+   "w": "Let's",
+   "s": 1337.72,
+   "e": 1338.02,
+   "spk": "me"
+  },
+  {
+   "w": "go.",
+   "s": 1338.02,
+   "e": 1338.36,
+   "spk": "me"
+  },
+  {
+   "w": "Oh,",
+   "s": 1350.2,
+   "e": 1350.68,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 1350.82,
+   "e": 1350.94,
+   "spk": "me"
+  },
+  {
+   "w": "should",
+   "s": 1350.94,
+   "e": 1351.1,
+   "spk": "me"
+  },
+  {
+   "w": "have",
+   "s": 1351.1,
+   "e": 1351.26,
+   "spk": "me"
+  },
+  {
+   "w": "just",
+   "s": 1351.26,
+   "e": 1351.54,
+   "spk": "me"
+  },
+  {
+   "w": "stayed",
+   "s": 1351.54,
+   "e": 1351.74,
+   "spk": "me"
+  },
+  {
+   "w": "right",
+   "s": 1351.74,
+   "e": 1352.14,
+   "spk": "me"
+  },
+  {
+   "w": "there.",
+   "s": 1352.14,
+   "e": 1352.5,
+   "spk": "me"
+  }
+ ],
+ "moods": [
+  [
+   1322.8,
+   1338.8,
+   "shocked"
+  ],
+  [
+   1345.5,
+   1349.9,
+   "rage"
+  ],
+  [
+   1349.9,
+   1353.0,
+   "laugh"
+  ]
+ ],
+ "boost": [
+  [
+   1326.8,
+   1328.0
+  ],
+  [
+   1337.6,
+   1338.5
+  ],
+  [
+   1350.1,
+   1352.7
+  ]
+ ],
+ "caption": "Eight kills in one life and I gave up the best spot on the map. Should have stayed right there. Kill Block Domination, MW4. Would you have moved? #callofduty #mw4 #mrhype420 #codclips #gaming",
+ "name": "2026-12-30_should_have_stayed_right_there"
+}
