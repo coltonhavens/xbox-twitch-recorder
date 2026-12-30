@@ -1173,3 +1173,11 @@ Example: gamehype/dec27_full_game_30kill/ (VOD 2959549470, 30-kill MW4 Dominatio
 - Short audio: ytlong/rankit outputs peaked at 0 dBFS (true peak up to +1.9 after AAC). gamehype/2026-12-29_long_kb33_domination/limit.py (lookahead gain, lowpass 16.5k, AAC 256k, ceiling 0.78) brings them to about -1 dBTP.
 - Helper Results Dec 29: both Dec 28 post jobs ok (14-kill Dec 30 01:05Z, 13-kill Dec 30 20:05Z), 20-kill posted slot Dec 29 20:05Z; the two Dec 28 SAVE jobs failed with network errors (closed connection, TLS) -> retry save jobs queued as 2026-12-29-save-retry-*.json.
 - Knife streak candidates 2931992210 1414 / 3099 (Warzone finishes/gunfights) and 2958577219 2183 (two lives) REJECTED. 3 unchecked left (single feed-hit leftovers).
+
+## NIGHTLY NOTES Dec 30
+- Still no stream newer than Dec 16 (Twitch lists 0 VODs). GHL: 1 @mrhype4208 post scheduled Dec 30-Jan 3 (2026-12-29-somehow-i-got-ten, Dec 30 16:00Z), so up to 5 clips; 4 passed.
+- Source: the Dec 29 long-video windows (artifact run 52588669063: kb33_2958577219.mp4 = VOD 950-1760, wz22_2956703804.mp4 = VOD 880-1770) + the Dec 28 ones (run 52360819492, wz14 = VOD 2500-3830). Both artifacts expire ~Jan 4-5.
+- Kill Block (kb33) kill cards: the Dec 14 hype edit's best-play life was really 8 kills (1-6 used there); 7TH/8TH + his death line made tonight's clip. Unused: 6-kill life 1603-1660 (triple 1622-1630 inside; 6th = hype-edit headshot), no line of his. Most of his talk in that game is business talk with his AI (1534-1548 etc.): never use.
+- wz22 (Zodiac 22-kill) has almost no clean lines of his and its two triples were in the Dec 12 hype edit: not used.
+- 'Even with all the trash talk we still pulled it together' (wz14 3736.6) stays OUT of clips: it is the line Colton flagged Dec 28 (bickering not on screen).
+- Local test render via the twitch_fetch shim (Dec 28 note) caught nothing; the 8-kill clip has a ~1 s black respawn frame under his last line (real, left in).
