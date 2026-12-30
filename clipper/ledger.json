@@ -678,7 +678,7 @@
      "2026-12-29_shots_are_garbage_then_four (double)"
     ]
    ],
-   "note": "Nov 27-28 stream (3h11m) Warzone Resurgence, mostly casuals with Panda (on Discord via his phone), Dakota, Brent, cool gamer; lots of party/mic-check talk (stranger test fails). 720p ~2.8-3.0 Mbps. Nightly run 2026-11-30. Banner downs (exact): 2537 SHOE2017, 2551 CROC_SIMPL_ONO, 2569 SPY_971, 2578 QVOSQUAL_JASON; 3925 SK0DN QUEEENPEACHZ03, 3931.5 LARSON2007, 3937 ENBUD TRUSTNOPE (triple 12s); 6076.5 (roof snipe); 6193 SLOWBURN, 6199 ICEMALEC360; 10419 SILLY000 + 10422.5 XXTHETANGERINE (double, no line found by medium.en). Unused talk: 2118-2181 after a VICTORY (final kill ~2134, kill cam 2146-2155) 'they should have play of the game... that was my kill, my bullet mattered, yours didn't' (talk over menus, medium); 6339-6347 'look at that Panda, I got two more kills than you... that's cuz I was better' (scoreboard roast, visuals unchecked); 8251 'I just got melted, I'm so blind' (I-suck); 6742 'I just got assassinated'. base.en VAD timestamps drift ~20-30 s early vs medium.en here (e.g. 'I don't try hard' base 2512 -> real 2540). 2026-12-02: clipped 2116.5-2172.5 VICTORY + Mosin final kill cam 2146-2157 + 'my bullet mattered, yours didn't' 2166-2171 (medium.en). 6336-6346 scoreboard roast 'two more kills than you, Panda' checked: Panda not on the scoreboard, too thin (skipped). 2026-12-03: banner OCR 10400-10470: 10409.5 XSECRETMIMIXD (Mosin, LONGSHOT + HEADSHOT ELIMINATION popups ~3 s later, finisher test not done), SQUAD WIPED 10417, 10419.5 SILLY000 (WZ.55 Striga), 10422.5 XXTHETANGERINE (Mosin), teammate down 10465.5 then 10466.5 SWXZ (Mosin) + 'I got him for you buddy, I sniped him for you' 10468.6 (clipped). 3079.5 SQUAD WIPED popup (no ENEMY DOWNED banner of his before it), 3093.5 GRUMPYCAT64 + 'oh that was a shot dude' + 'I'm in trouble' 3108, dies ~3117, VICTORY 3123 (clipped). 5183-5224 'I knew there was a guy over there' -> sniped ~5196 -> 'I'm dead... I'm coming back' (clipped). Checked 11380-11483 (no usable talk). 2026-12-04: medium.en 3690-3850: downs 3741 [SK0DN]QUEEENPEACHZ03, 3749 [EHBUD]TRUSTNOPE, 3765 BEACONTHUNDER, then he is downed on the train tracks ~3780, begs for a pickup, revived ~3824, 'thanks everybody besides Panda for helping me there' 3833 (clipped 3777-3839). Checked/skipped: 6735-6800 'I just got assassinated' (he also downs FLYBLAKE_XD 6740, messy); 8240-8290 'I just got melted' (I-suck, short); 8360-8420 no talk; 10030-10080 only 'the one with the three bullets in it' (down TURTLE9O 10030); 3500-3560 'there's a sniper... that's a real guy' (teammates dying, no payoff). 2026-12-05: medium.en 1235-1320: clipped 1240-1284 laggy final circle ('internet is a little laggy', Mosin down ~1263, 'I'm hurt, I can't tell what's going on', VICTORY 13 kills ~1279). Checked/skipped: 855-935 'oh my shots are garbage' 906-910 (AR mag dump at 900-908, target unclear); 7935-7995 death + 'no way' only; 8355-8405 mic checks; 8610-8655 callouts. 2026-12-06: 2325-2365 'D-port is the best spot, $5,000 cash bag' is drop talk in the plane (no visual), skipped. || Dec 28 2026: FULL GAME long video built (Rebirth Casual Resurgence VICTORY 13 kills, VOD ~497-1305): don't reuse this game for a long video. || Dec 29 nightly: 'Oh, my shots are garbage' 908.7 (after emptying a mag) -> kills 935.7, 946.8 -> sniper double 1043.8/1045.2 (DOUBLE KILL medal ~1046.5) clipped. 929-962 base talk 'three sisters brothers' is garbled, not used."
+   "note": "Nov 27-28 stream (3h11m) Warzone Resurgence, mostly casuals with Panda (on Discord via his phone), Dakota, Brent, cool gamer; lots of party/mic-check talk (stranger test fails). 720p ~2.8-3.0 Mbps. Nightly run 2026-11-30. Banner downs (exact): 2537 SHOE2017, 2551 CROC_SIMPL_ONO, 2569 SPY_971, 2578 QVOSQUAL_JASON; 3925 SK0DN QUEEENPEACHZ03, 3931.5 LARSON2007, 3937 ENBUD TRUSTNOPE (triple 12s); 6076.5 (roof snipe); 6193 SLOWBURN, 6199 ICEMALEC360; 10419 SILLY000 + 10422.5 XXTHETANGERINE (double, no line found by medium.en). Unused talk: 2118-2181 after a VICTORY (final kill ~2134, kill cam 2146-2155) 'they should have play of the game... that was my kill, my bullet mattered, yours didn't' (talk over menus, medium); 6339-6347 'look at that Panda, I got two more kills than you... that's cuz I was better' (scoreboard roast, visuals unchecked); 8251 'I just got melted, I'm so blind' (I-suck); 6742 'I just got assassinated'. base.en VAD timestamps drift ~20-30 s early vs medium.en here (e.g. 'I don't try hard' base 2512 -> real 2540). 2026-12-02: clipped 2116.5-2172.5 VICTORY + Mosin final kill cam 2146-2157 + 'my bullet mattered, yours didn't' 2166-2171 (medium.en). 6336-6346 scoreboard roast 'two more kills than you, Panda' checked: Panda not on the scoreboard, too thin (skipped). 2026-12-03: banner OCR 10400-10470: 10409.5 XSECRETMIMIXD (Mosin, LONGSHOT + HEADSHOT ELIMINATION popups ~3 s later, finisher test not done), SQUAD WIPED 10417, 10419.5 SILLY000 (WZ.55 Striga), 10422.5 XXTHETANGERINE (Mosin), teammate down 10465.5 then 10466.5 SWXZ (Mosin) + 'I got him for you buddy, I sniped him for you' 10468.6 (clipped). 3079.5 SQUAD WIPED popup (no ENEMY DOWNED banner of his before it), 3093.5 GRUMPYCAT64 + 'oh that was a shot dude' + 'I'm in trouble' 3108, dies ~3117, VICTORY 3123 (clipped). 5183-5224 'I knew there was a guy over there' -> sniped ~5196 -> 'I'm dead... I'm coming back' (clipped). Checked 11380-11483 (no usable talk). 2026-12-04: medium.en 3690-3850: downs 3741 [SK0DN]QUEEENPEACHZ03, 3749 [EHBUD]TRUSTNOPE, 3765 BEACONTHUNDER, then he is downed on the train tracks ~3780, begs for a pickup, revived ~3824, 'thanks everybody besides Panda for helping me there' 3833 (clipped 3777-3839). Checked/skipped: 6735-6800 'I just got assassinated' (he also downs FLYBLAKE_XD 6740, messy); 8240-8290 'I just got melted' (I-suck, short); 8360-8420 no talk; 10030-10080 only 'the one with the three bullets in it' (down TURTLE9O 10030); 3500-3560 'there's a sniper... that's a real guy' (teammates dying, no payoff). 2026-12-05: medium.en 1235-1320: clipped 1240-1284 laggy final circle ('internet is a little laggy', Mosin down ~1263, 'I'm hurt, I can't tell what's going on', VICTORY 13 kills ~1279). Checked/skipped: 855-935 'oh my shots are garbage' 906-910 (AR mag dump at 900-908, target unclear); 7935-7995 death + 'no way' only; 8355-8405 mic checks; 8610-8655 callouts. 2026-12-06: 2325-2365 'D-port is the best spot, $5,000 cash bag' is drop talk in the plane (no visual), skipped. || Dec 28 2026: FULL GAME long video built (Rebirth Casual Resurgence VICTORY 13 kills, VOD ~497-1305): don't reuse this game for a long video. || Dec 29 nightly: 'Oh, my shots are garbage' 908.7 (after emptying a mag) -> kills 935.7, 946.8 -> sniper double 1043.8/1045.2 (DOUBLE KILL medal ~1046.5) clipped. 929-962 base talk 'three sisters brothers' is garbled, not used. || Dec 30 2026: FULL GAME long video built (Rebirth Casual Resurgence VICTORY 31 kills, VOD ~1455-2141 + AAR ~2225): don't reuse this game for a long video. Game 2 in this stream (Zodiac Casual Resurgence VICTORY 10 kills, 2.20 K/D, VOD ~2330-3124): last kill ~2840 then 5 min with no kill, he is dead/spectating a lot: too weak for a long video."
   },
   "2944892033": {
    "transcribed": true,
@@ -3947,6 +3947,62 @@
    "thumbnail": "Finished Videos/Warzone Zodiac Gameplay - 22 Kill Resurgence Win thumbnail.jpg",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/0ef53d75-63fe-4b73-be32-0b554b662c62.mp4",
    "note": "his mic talk this game was almost all family/off-game (coffee, heater, trash, dogs): none used; only post-game 'Nice. There you go!' captioned. Family line 481.7-485 cut out of the kill-12 window. Countdown over a frozen plane frame (he was in the settings menu in the plane)."
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Warzone Resurgence Gameplay: 31 Kill Win on Rebirth Island",
+   "search": {
+    "seeds_checked": "suggestqueries fetch blocked in the scheduled run (permission prompt unanswered); used phrases verified Dec 28",
+    "lead": "warzone resurgence gameplay",
+    "also": [
+     "warzone gameplay rebirth island",
+     "warzone gameplay with commentary"
+    ]
+   },
+   "vod": "2944595531",
+   "window": "VOD 1300-2180 (local = VOD-1300), game ~1450-2141, AAR from VOD ~2225 (wzB window local 55)",
+   "kills": 31,
+   "end_screen": "VICTORY Casual Resurgence Rebirth Island: 31 kills, 35 elims, 4 assists, 4 redeploys, 11970 damage",
+   "ticks_local": [
+    215.5,
+    226.4,
+    226.5,
+    245.5,
+    248.9,
+    265.75,
+    296.75,
+    322.5,
+    357.5,
+    393.6,
+    399.6,
+    420.0,
+    420.4,
+    428.75,
+    513.75,
+    527.75,
+    543.8,
+    549.2,
+    631.0,
+    654.3,
+    670.75,
+    676.9,
+    683.6,
+    719.3,
+    724.3,
+    740.9,
+    741.2,
+    752.3,
+    781.0,
+    803.3,
+    835.9
+   ],
+   "song": "N2_dubstep_140bpm.mp3 (not a new song)",
+   "length": "3:49",
+   "post_when_utc": "2027-01-01T01:05:00Z",
+   "queue_file": "2027-01-01-warzone-resurgence-gameplay-31-kill-win-rebirth-island.json",
+   "drive_save": "save job queued: Warzone Resurgence Gameplay - 31 Kill Win on Rebirth Island (LONG).mp4; thumbnail in Finished Videos",
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/599b9f6d-8d52-4c3f-847a-7f248b75a828.mp4",
+   "build": "gamehype/2026-12-30_long_wz31_rebirth"
   }
  ],
  "montage_rotations": [
