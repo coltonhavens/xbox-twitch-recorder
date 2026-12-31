@@ -4239,6 +4239,26 @@
    ],
    "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-30_r10.json",
    "posted": "Daily Clips/2026-12-30 (Mac poster)"
+  },
+  {
+   "date": "2026-12-31",
+   "rotation": "r11",
+   "theme": "count up: one-shot singles, a double, triples, the 2 s triple, then collaterals, triple collateral last",
+   "hook": "f_frosty triple, third snipe 16.05 (3 SNIPES. 7 SECONDS., first time as hook)",
+   "order": [
+    "f 16.05 hook",
+    "p7",
+    "p6",
+    "q1",
+    "e",
+    "f",
+    "p1",
+    "j_dom",
+    "h 8.48"
+   ],
+   "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-31_r11.json",
+   "posted": "Daily Clips/2026-12-31 (Mac poster)",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/945a0db4-cb87-430b-8025-853d8fb869ee.mp4"
   }
  ],
  "knife_rankit": [
@@ -4310,6 +4330,15 @@
    "A": "2955990978 3153 long throw",
    "B": "2951673665 2618 two knives one life",
    "C": "2951673665 2663 three knives one life (Paris)"
+  },
+  {
+   "date": "2026-12-31",
+   "queued": "Daily Clips/2026-12-31/rankit_throwing_knives_2026-12-31.mp4",
+   "config": "rankit_knife_9.json",
+   "A": "2956337061 809 long throw",
+   "B": "2956388876 3152 two hatchets one life",
+   "C": "2951673665 2663 three knives one life",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/1ea68356-d69b-4771-a6ab-b393bfdf196e.mp4"
   }
  ],
  "knife_shorts": [
@@ -4423,6 +4452,22 @@
     "2956388876 3152 two hatchets",
     "2951673665 2663 three knives one life (finale)"
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "queued": "Daily Clips/2026-12-31/throwing_knife_2026-12-31.mp4",
+   "plan": "knife_short_2026-12-31_k9.json",
+   "hook": "2951673665 2618 second knife 9.48 (2 KNIVES. 3 SECONDS., first time as hook)",
+   "plays": [
+    "2956337061 809 long",
+    "2955228694 605 long",
+    "2956388876 3152 two hatchets",
+    "2951673665 2618 two knives",
+    "2956337061 2548 three in 6 s",
+    "2955990978 3936 three in 4 s",
+    "2951673665 5543 four knives one life (finale)"
+   ],
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/d3a3e9cd-f002-48f2-bb1c-563c350e8aff.mp4"
   }
  ],
  "knife_youtube_long": [

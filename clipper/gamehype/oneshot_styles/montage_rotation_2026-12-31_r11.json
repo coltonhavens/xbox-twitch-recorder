@@ -1,0 +1,16 @@
+{
+ "vertical": true,
+ "drop_at": 1.0,
+ "headline": "WATCH TILL THE END",
+ "plays": [
+  {"src": "/home/claude/work/yt/raw/f_frosty_triple_4222.mp4", "a": 15.55, "b": 16.55, "shots": [16.05], "hook": true, "hook_text": "3 SNIPES. 7 SECONDS.", "replay": false},
+  {"src": "/home/claude/work/yt/raw/p7_rooftops_single.mp4", "a": 7.7, "b": 9.9, "shots": [8.98], "title": "MW4 SNIPER: 1 KILL TO 3", "chapter": "ONE SHOT. ONE KILL.", "chapter_sub": "it starts with one", "replay": false},
+  {"src": "/home/claude/work/yt/raw/p6_canyon_single.mp4", "a": 8.3, "b": 10.4, "shots": [9.28], "replay": false},
+  {"src": "/home/claude/work/yt/raw/q1_canyon_double_380.mp4", "a": 11.0, "b": 13.5, "shots": [11.945, 12.813], "chapter": "TWO", "chapter_sub": "a double", "replay": false},
+  {"src": "/home/claude/work/yt/raw/e_canyon_triple_352.mp4", "a": 8.4, "b": 13.9, "shots": [9.18, 11.18, 13.31], "chapter": "THREE", "chapter_sub": "triples", "replay": false},
+  {"src": "/home/claude/work/yt/raw/f_frosty_triple_4222.mp4", "a": 8.8, "b": 16.6, "shots": [9.38, 12.55, 16.05], "replay": false},
+  {"src": "/home/claude/work/yt/raw/p1_shipment_triple_2s.mp4", "a": 10.2, "b": 13.9, "shots": [11.28, 12.18, 13.2], "chapter": "THE FASTEST", "chapter_sub": "three kills in two seconds", "replay": false},
+  {"src": "/home/claude/work/yt/raw/j_dom_collat_379.mp4", "a": 7.9, "b": 9.6, "shots": [8.61], "chapter": "COLLATERALS", "chapter_sub": "one bullet, more kills", "replay": false},
+  {"src": "/home/claude/work/yt/raw/h_frosty_collat_4351.mp4", "a": 7.9, "b": 10.0, "shots": [8.48], "chapter": "THE BEST ONE", "chapter_sub": "one bullet, three kills", "replay": true}
+ ]
+}
