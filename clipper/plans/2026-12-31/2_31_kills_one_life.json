@@ -1,0 +1,424 @@
+{
+ "vod": "2944595531",
+ "pieces": [
+  [
+   1513.0,
+   1517.0
+  ],
+  [
+   1523.9,
+   1528.0
+  ],
+  [
+   1543.0,
+   1550.4
+  ],
+  [
+   1563.25,
+   1567.25
+  ],
+  [
+   1594.25,
+   1598.25
+  ],
+  [
+   1620.2,
+   1624.0
+  ],
+  [
+   1655.0,
+   1659.0
+  ],
+  [
+   1691.1,
+   1701.1
+  ],
+  [
+   1717.5,
+   1731.0
+  ],
+  [
+   1811.25,
+   1815.25
+  ],
+  [
+   1825.25,
+   1829.25
+  ],
+  [
+   1841.3,
+   1850.7
+  ],
+  [
+   1928.5,
+   1932.5
+  ],
+  [
+   1951.8,
+   1955.8
+  ],
+  [
+   1968.25,
+   1985.1
+  ],
+  [
+   2016.8,
+   2025.8
+  ],
+  [
+   2032.8,
+   2034.8
+  ],
+  [
+   2038.4,
+   2042.7
+  ],
+  [
+   2049.8,
+   2053.8
+  ],
+  [
+   2078.5,
+   2082.5
+  ],
+  [
+   2100.8,
+   2104.8
+  ],
+  [
+   2133.4,
+   2141.0
+  ]
+ ],
+ "title": "31 kills, ONE LIFE\nCOUNT EVERY KILL",
+ "meaning": "A whole Warzone Rebirth win in one life: every one of his 31 kills in order with the count going up (the game's kill cards read 1ST to 31ST), MERCILESS on the 10th, and the game ends with 'Alright, GG's boy.'",
+ "story": "setup: spawn, 1ST KILL card (VOD 1515.5) -> count climbs kill by kill, cards read by eye (4TH 1545.5 .. 10TH 1693.6 MERCILESS from a throwing knife .. 14TH squad wipe 1728.75 'Ah, frickin lag' .. 30TH 2103.3) -> payoff: 31ST kill (sniper, 2135.9), never died, 'Alright, GG's boy' 2138.9. Replaces the two partial cuts (kills 10-14, 24-30) after Colton's Dec 31 note: a run clip must show every kill and the count.",
+ "type": "gameplay",
+ "setup": "one life. watch the count...",
+ "words": [
+  {
+   "w": "1!",
+   "s": 1515.35,
+   "e": 1516.25,
+   "spk": "callout"
+  },
+  {
+   "w": "2!",
+   "s": 1526.25,
+   "e": 1526.55,
+   "spk": "callout"
+  },
+  {
+   "w": "3!",
+   "s": 1526.35,
+   "e": 1527.25,
+   "spk": "callout"
+  },
+  {
+   "w": "4!",
+   "s": 1545.35,
+   "e": 1546.25,
+   "spk": "callout"
+  },
+  {
+   "w": "5!",
+   "s": 1548.75,
+   "e": 1549.65,
+   "spk": "callout"
+  },
+  {
+   "w": "6!",
+   "s": 1565.6,
+   "e": 1566.5,
+   "spk": "callout"
+  },
+  {
+   "w": "7!",
+   "s": 1596.6,
+   "e": 1597.5,
+   "spk": "callout"
+  },
+  {
+   "w": "I",
+   "s": 1620.42,
+   "e": 1621.1,
+   "spk": "me"
+  },
+  {
+   "w": "Got",
+   "s": 1621.1,
+   "e": 1621.26,
+   "spk": "me"
+  },
+  {
+   "w": "you.",
+   "s": 1621.26,
+   "e": 1621.46,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 1621.46,
+   "e": 1621.62,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 1621.62,
+   "e": 1621.78,
+   "spk": "me"
+  },
+  {
+   "w": "you",
+   "s": 1621.78,
+   "e": 1622.04,
+   "spk": "me"
+  },
+  {
+   "w": "8!",
+   "s": 1622.35,
+   "e": 1623.25,
+   "spk": "callout"
+  },
+  {
+   "w": "9!",
+   "s": 1657.35,
+   "e": 1658.25,
+   "spk": "callout"
+  },
+  {
+   "w": "10! MERCILESS",
+   "s": 1693.45,
+   "e": 1694.85,
+   "spk": "callout"
+  },
+  {
+   "w": "11!",
+   "s": 1699.45,
+   "e": 1700.35,
+   "spk": "callout"
+  },
+  {
+   "w": "12!",
+   "s": 1719.85,
+   "e": 1720.15,
+   "spk": "callout"
+  },
+  {
+   "w": "13!",
+   "s": 1720.25,
+   "e": 1721.15,
+   "spk": "callout"
+  },
+  {
+   "w": "Ah,",
+   "s": 1726.42,
+   "e": 1727.08,
+   "spk": "me"
+  },
+  {
+   "w": "frickin'",
+   "s": 1727.28,
+   "e": 1727.74,
+   "spk": "me"
+  },
+  {
+   "w": "lag.",
+   "s": 1727.92,
+   "e": 1728.1,
+   "spk": "me"
+  },
+  {
+   "w": "14!",
+   "s": 1728.6,
+   "e": 1729.5,
+   "spk": "callout"
+  },
+  {
+   "w": "15!",
+   "s": 1813.6,
+   "e": 1814.5,
+   "spk": "callout"
+  },
+  {
+   "w": "16!",
+   "s": 1827.6,
+   "e": 1828.5,
+   "spk": "callout"
+  },
+  {
+   "w": "17!",
+   "s": 1843.65,
+   "e": 1844.55,
+   "spk": "callout"
+  },
+  {
+   "w": "18!",
+   "s": 1849.05,
+   "e": 1849.95,
+   "spk": "callout"
+  },
+  {
+   "w": "19!",
+   "s": 1930.85,
+   "e": 1931.75,
+   "spk": "callout"
+  },
+  {
+   "w": "20!",
+   "s": 1954.15,
+   "e": 1955.05,
+   "spk": "callout"
+  },
+  {
+   "w": "21!",
+   "s": 1970.6,
+   "e": 1971.5,
+   "spk": "callout"
+  },
+  {
+   "w": "22!",
+   "s": 1976.75,
+   "e": 1977.65,
+   "spk": "callout"
+  },
+  {
+   "w": "23!",
+   "s": 1983.45,
+   "e": 1984.35,
+   "spk": "callout"
+  },
+  {
+   "w": "24!",
+   "s": 2019.15,
+   "e": 2020.05,
+   "spk": "callout"
+  },
+  {
+   "w": "25!",
+   "s": 2024.15,
+   "e": 2025.05,
+   "spk": "callout"
+  },
+  {
+   "w": "Vamos!",
+   "s": 2033.5,
+   "e": 2034.2,
+   "spk": "me"
+  },
+  {
+   "w": "26!",
+   "s": 2040.75,
+   "e": 2041.05,
+   "spk": "callout"
+  },
+  {
+   "w": "27!",
+   "s": 2041.05,
+   "e": 2041.95,
+   "spk": "callout"
+  },
+  {
+   "w": "28!",
+   "s": 2052.15,
+   "e": 2053.05,
+   "spk": "callout"
+  },
+  {
+   "w": "29!",
+   "s": 2080.85,
+   "e": 2081.75,
+   "spk": "callout"
+  },
+  {
+   "w": "30!",
+   "s": 2103.15,
+   "e": 2104.05,
+   "spk": "callout"
+  },
+  {
+   "w": "31! NO DEATHS",
+   "s": 2135.75,
+   "e": 2137.75,
+   "spk": "callout"
+  },
+  {
+   "w": "Alright,",
+   "s": 2138.9,
+   "e": 2139.64,
+   "spk": "me"
+  },
+  {
+   "w": "GG's,",
+   "s": 2139.82,
+   "e": 2140.26,
+   "spk": "me"
+  },
+  {
+   "w": "boy.",
+   "s": 2140.26,
+   "e": 2140.48,
+   "spk": "me"
+  }
+ ],
+ "zooms": [
+  {
+   "t0": 1526.6,
+   "t1": 1528.0,
+   "box": "feed"
+  },
+  {
+   "t0": 1720.5,
+   "t1": 1723.5,
+   "box": "feed"
+  },
+  {
+   "t0": 1729.0,
+   "t1": 1731.0,
+   "box": "feed"
+  },
+  {
+   "t0": 2041.3,
+   "t1": 2042.7,
+   "box": "feed"
+  }
+ ],
+ "moods": [
+  [
+   1513.0,
+   2000.0,
+   "shocked"
+  ],
+  [
+   2000.0,
+   2133.0,
+   "shocked"
+  ],
+  [
+   2133.0,
+   2141.0,
+   "laugh"
+  ]
+ ],
+ "boost": [
+  [
+   1620.4,
+   1623.9
+  ],
+  [
+   1726.3,
+   1728.3
+  ],
+  [
+   2033.3,
+   2034.4,
+   3.0
+  ],
+  [
+   2138.8,
+   2140.6
+  ]
+ ],
+ "caption": "31 kills in one life. Watch the count go all the way up. Warzone Rebirth Island, no deaths, win. What's your most kills in one life? #callofduty #warzone #mrhype420 #rebirthisland #gaming",
+ "name": "2026-12-31_31_kills_one_life"
+}

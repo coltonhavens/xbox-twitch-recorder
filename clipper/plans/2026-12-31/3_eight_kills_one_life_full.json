@@ -1,0 +1,287 @@
+{
+ "vod": "2958577219",
+ "pieces": [
+  [
+   1280.5,
+   1288.2
+  ],
+  [
+   1290.7,
+   1296.3
+  ],
+  [
+   1302.7,
+   1311.0
+  ],
+  [
+   1322.8,
+   1328.4
+  ],
+  [
+   1331.3,
+   1338.8
+  ],
+  [
+   1345.5,
+   1353.0
+  ]
+ ],
+ "title": "8 kills, one life\nSHOULD'VE STAYED THERE",
+ "meaning": "One Kill Block life from the first kill to the death: the game's kill cards count 1ST to 8TH KILL, he leaves his spot, dies, and says he should have stayed right there.",
+ "story": "setup: fresh life, 1ST KILL card 1283.3 + 'I sneezed right when I got that kill, that's crazy' -> 2ND/3RD 1293.2/1294.8 -> 4TH/5TH/6TH in 3 s (1305.2-1307.8) 'Let's go' -> 7TH 1326 'There we go' -> 8TH 1334 'Let's go' -> leaves the spot, killed ~1348 -> 'Oh, I should have just stayed right there.' Whole-run fix of 2026-12-30_should_have_stayed_right_there (that cut showed only kills 7-8; Colton Dec 31: show every kill and the count).",
+ "type": "gameplay",
+ "setup": "one life. count the kills...",
+ "words": [
+  {
+   "w": "1!",
+   "s": 1283.2,
+   "e": 1284.1,
+   "spk": "callout"
+  },
+  {
+   "w": "I",
+   "s": 1285.78,
+   "e": 1286.28,
+   "spk": "me"
+  },
+  {
+   "w": "sneezed",
+   "s": 1286.28,
+   "e": 1286.78,
+   "spk": "me"
+  },
+  {
+   "w": "right",
+   "s": 1286.78,
+   "e": 1286.86,
+   "spk": "me"
+  },
+  {
+   "w": "when",
+   "s": 1286.86,
+   "e": 1286.94,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 1286.94,
+   "e": 1287.06,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 1287.06,
+   "e": 1287.2,
+   "spk": "me"
+  },
+  {
+   "w": "that",
+   "s": 1287.2,
+   "e": 1287.38,
+   "spk": "me"
+  },
+  {
+   "w": "kill,",
+   "s": 1287.38,
+   "e": 1287.6,
+   "spk": "me"
+  },
+  {
+   "w": "that's",
+   "s": 1287.7,
+   "e": 1287.8,
+   "spk": "me"
+  },
+  {
+   "w": "crazy",
+   "s": 1287.8,
+   "e": 1288.38,
+   "spk": "me"
+  },
+  {
+   "w": "2!",
+   "s": 1293.1,
+   "e": 1293.6,
+   "spk": "callout"
+  },
+  {
+   "w": "3!",
+   "s": 1294.7,
+   "e": 1295.6,
+   "spk": "callout"
+  },
+  {
+   "w": "4!",
+   "s": 1305.1,
+   "e": 1305.6,
+   "spk": "callout"
+  },
+  {
+   "w": "5!",
+   "s": 1305.7,
+   "e": 1306.2,
+   "spk": "callout"
+  },
+  {
+   "w": "6!",
+   "s": 1307.7,
+   "e": 1308.6,
+   "spk": "callout"
+  },
+  {
+   "w": "Let's",
+   "s": 1309.83,
+   "e": 1310.33,
+   "spk": "me"
+  },
+  {
+   "w": "go,",
+   "s": 1310.33,
+   "e": 1310.73,
+   "spk": "me"
+  },
+  {
+   "w": "7!",
+   "s": 1325.9,
+   "e": 1326.8,
+   "spk": "callout"
+  },
+  {
+   "w": "There",
+   "s": 1326.9,
+   "e": 1327.16,
+   "spk": "me"
+  },
+  {
+   "w": "we",
+   "s": 1327.18,
+   "e": 1327.32,
+   "spk": "me"
+  },
+  {
+   "w": "go.",
+   "s": 1327.34,
+   "e": 1327.6,
+   "spk": "me"
+  },
+  {
+   "w": "8!",
+   "s": 1333.9,
+   "e": 1334.8,
+   "spk": "callout"
+  },
+  {
+   "w": "Let's",
+   "s": 1337.72,
+   "e": 1338.0,
+   "spk": "me"
+  },
+  {
+   "w": "go.",
+   "s": 1338.02,
+   "e": 1338.4,
+   "spk": "me"
+  },
+  {
+   "w": "Oh,",
+   "s": 1350.2,
+   "e": 1350.4,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 1350.82,
+   "e": 1351.02,
+   "spk": "me"
+  },
+  {
+   "w": "should",
+   "s": 1350.94,
+   "e": 1351.14,
+   "spk": "me"
+  },
+  {
+   "w": "have",
+   "s": 1351.1,
+   "e": 1351.3,
+   "spk": "me"
+  },
+  {
+   "w": "just",
+   "s": 1351.26,
+   "e": 1351.46,
+   "spk": "me"
+  },
+  {
+   "w": "stayed",
+   "s": 1351.54,
+   "e": 1351.74,
+   "spk": "me"
+  },
+  {
+   "w": "right",
+   "s": 1351.74,
+   "e": 1351.94,
+   "spk": "me"
+  },
+  {
+   "w": "there.",
+   "s": 1352.14,
+   "e": 1352.34,
+   "spk": "me"
+  }
+ ],
+ "zooms": [
+  {
+   "t0": 1305.4,
+   "t1": 1308.6,
+   "box": "feed"
+  }
+ ],
+ "moods": [
+  [
+   1280.5,
+   1288.2,
+   "laugh"
+  ],
+  [
+   1290.7,
+   1338.8,
+   "shocked"
+  ],
+  [
+   1345.5,
+   1349.9,
+   "rage"
+  ],
+  [
+   1349.9,
+   1353.0,
+   "laugh"
+  ]
+ ],
+ "boost": [
+  [
+   1285.6,
+   1288.0
+  ],
+  [
+   1309.7,
+   1310.8
+  ],
+  [
+   1326.8,
+   1327.7
+  ],
+  [
+   1337.6,
+   1338.5
+  ],
+  [
+   1350.1,
+   1352.7
+  ]
+ ],
+ "caption": "8 kills in one life, count every card, then I gave up the best spot on the map. Should have stayed right there. Kill Block Domination, MW4. Would you have moved? #callofduty #mw4 #mrhype420 #codclips #gaming",
+ "name": "2026-12-31_eight_kills_one_life_full"
+}

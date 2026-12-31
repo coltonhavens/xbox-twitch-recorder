@@ -1,3 +1,11 @@
+# TOP RULE (Colton, Dec 31 2026, overrides EVERYTHING below): WHOLE RUNS ONLY
+"Getting the kills and watching the count is the video. If you don't do that then who cares." / "This type of video should never be made again."
+(about 2026-12-30_should_have_stayed_right_there: titled "Eight kills in one life", showed only kills 7-8 because kills 1-6 were in the Dec 14 hype edit.)
+- A clip about a run (kills in a row, one life, a streak, "N kills") shows EVERY kill of it from the first, in order, with the count going up
+  (callouts from the game's kill cards / HUD counter), and ends on the death or the win + his line. Title number = kills shown.
+- Never clip only the end or middle of a run; never split one run into several partial clips. The old "don't reuse hype-edit moments" and
+  "never re-clip seconds" rules do NOT apply to whole runs. If the whole run can't be shown, skip it.
+
 # READ FIRST: clipper/SKILL_clip-needs-context.md (every clip needs a setup -> payoff story, Colton Dec 23 2026).
 
 # MrHype420 daily clipper — runbook for the daily Claude run
@@ -1198,3 +1206,5 @@ Example: gamehype/dec27_full_game_30kill/ (VOD 2959549470, 30-kill MW4 Dominatio
 - wzA (Nov 27 31-kill Rebirth win): the bottom-center kill cards show ONE LIFE from the 10TH KILL (MERCILESS from a throwing knife, VOD 1693.6) to the 30TH (2103.3). Read the card crop (720p crop 560x150 at 360,570, 0.3 s after each HUD tick) to prove a long life fast. 15TH-23RD still unused (no clean lines).
 - wzB not checked tonight (Zodiac game, noted weak Dec 30). Kills 1-9 of the wzA life (before VOD 1693) not checked.
 - Local test render with the twitch_fetch shim (Dec 28 note) on all 3 plans before pushing.
+- LATER Dec 31 (Colton, live): the first push had 2 partial cuts of the wzA life (kills 10-14, 24-30): wrong (TOP RULE). Replaced by 2_31_kills_one_life (all 31 kills, cards 1ST-31ST, no deaths) and 3_eight_kills_one_life_full (whole-run fix of the Dec 30 Kill Block clip). The partial mp4/txt files were already in Daily Clips/2026-12-31 and the Drive connector can't trash them (not made by it): Colton deletes them by hand.
+- render_plan.py crashes (NoneType format) when a boost/zoom range ends outside every piece: keep boost/zoom ranges inside one piece.

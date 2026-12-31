@@ -88,9 +88,13 @@ with tempfile.TemporaryDirectory() as d:
     json.dump(cont, open(os.path.join(d, "cont.json"), "w"))
     subprocess.run(["python3", os.path.join(HERE, "make_continuous.py"), os.path.join(d, "cont.json")], check=True)
     final = os.path.join(outdir, plan["name"] + ".mp4")
+    fdur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", cont["out"]],
+                                capture_output=True, text=True).stdout.strip() or 60)
+    mr = min(8.0, max(2.0, 82 * 8 / fdur - 0.3))          # Dec 31: long whole-run clips (2+ min) went over 90 MB at a fixed 8M cap
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", cont["out"], "-c:v", "libx264", "-preset", "medium", "-crf", "20",
-                    "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+                    "-maxrate", f"{mr:.2f}M", "-bufsize", f"{2 * mr:.2f}M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
                     "-movflags", "+faststart", final], check=True)
 caption = plan.get("caption") or (" ".join(plan["title"].split()) + " #callofduty #warzone #mrhype420 #codclips #gaming")
 open(os.path.join(outdir, plan["name"] + ".txt"), "w").write(caption + "\n")   # TikTok caption, read by the poster
 print("rendered", final, os.path.getsize(final))
+assert os.path.getsize(final) < 90e6, "over 90 MB"
