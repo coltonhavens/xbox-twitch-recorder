@@ -1,0 +1,358 @@
+{
+ "vod": "2954745284",
+ "pieces": [
+  [
+   2739.2,
+   2751.0
+  ],
+  [
+   2766.0,
+   2772.8
+  ],
+  [
+   2778.4,
+   2784.6
+  ],
+  [
+   2800.5,
+   2809.0
+  ],
+  [
+   2837.0,
+   2843.4
+  ],
+  [
+   2899.5,
+   2912.4
+  ]
+ ],
+ "title": "Snowballs only\nUNTIL I RAN OUT",
+ "meaning": "One Rebirth life where he takes people out with snowballs (five snowball hits, BLOODTHIRSTY on the way) until he runs out, has to use his gun, and says he has to go re-up on snowballs.",
+ "story": "setup: 'Watch this' on the zipline -> snowball kill on the stairs 'Take that' (VOD 2747.9) -> snowball through the window 'Oh my gosh' (2768-2771) -> snowball kill 'Oh nice' + BLOODTHIRSTY (2782) -> snowball kill (2806.9) -> snowball downs a parachuter 'Oh got him, yeah let's go' (2840) -> 'I need another snowball', out of snowballs, SMG down (2903.8) -> payoff 'I gotta go re-up on my snowballs real quick'. Weapons read from the kill-feed icons. HUD ticks local+2150. Hype edit used VOD 2563-2731 of this game: not touched.",
+ "type": "gameplay",
+ "setup": "one life. snowballs only...",
+ "words": [
+  {
+   "w": "Watch",
+   "s": 2739.53,
+   "e": 2739.97,
+   "spk": "me"
+  },
+  {
+   "w": "this.",
+   "s": 2739.97,
+   "e": 2740.37,
+   "spk": "me"
+  },
+  {
+   "w": "SNOWBALL!",
+   "s": 2747.85,
+   "e": 2749.05,
+   "spk": "callout"
+  },
+  {
+   "w": "Take",
+   "s": 2749.78,
+   "e": 2750.14,
+   "spk": "me"
+  },
+  {
+   "w": "that.",
+   "s": 2750.14,
+   "e": 2750.52,
+   "spk": "me"
+  },
+  {
+   "w": "SNOWBALL!",
+   "s": 2768.2,
+   "e": 2769.4,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh",
+   "s": 2769.62,
+   "e": 2769.9,
+   "spk": "me"
+  },
+  {
+   "w": "my",
+   "s": 2769.9,
+   "e": 2770.04,
+   "spk": "me"
+  },
+  {
+   "w": "gosh.",
+   "s": 2770.04,
+   "e": 2770.32,
+   "spk": "me"
+  },
+  {
+   "w": "SNOWBALL!",
+   "s": 2781.85,
+   "e": 2783.05,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh,",
+   "s": 2781.99,
+   "e": 2782.13,
+   "spk": "me"
+  },
+  {
+   "w": "nice.",
+   "s": 2782.25,
+   "e": 2782.49,
+   "spk": "me"
+  },
+  {
+   "w": "SNOWBALL!",
+   "s": 2806.85,
+   "e": 2808.05,
+   "spk": "callout"
+  },
+  {
+   "w": "SNOWBALL!",
+   "s": 2840.0,
+   "e": 2841.2,
+   "spk": "callout"
+  },
+  {
+   "w": "Oh,",
+   "s": 2841.24,
+   "e": 2841.52,
+   "spk": "me"
+  },
+  {
+   "w": "got",
+   "s": 2841.7,
+   "e": 2841.9,
+   "spk": "me"
+  },
+  {
+   "w": "him.",
+   "s": 2841.9,
+   "e": 2842.12,
+   "spk": "me"
+  },
+  {
+   "w": "Yeah,",
+   "s": 2842.24,
+   "e": 2842.42,
+   "spk": "me"
+  },
+  {
+   "w": "let's",
+   "s": 2842.48,
+   "e": 2842.7,
+   "spk": "me"
+  },
+  {
+   "w": "go.",
+   "s": 2842.7,
+   "e": 2843.06,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2899.88,
+   "e": 2900.22,
+   "spk": "me"
+  },
+  {
+   "w": "need",
+   "s": 2900.22,
+   "e": 2900.36,
+   "spk": "me"
+  },
+  {
+   "w": "another",
+   "s": 2900.36,
+   "e": 2900.66,
+   "spk": "me"
+  },
+  {
+   "w": "snowball.",
+   "s": 2900.66,
+   "e": 2901.12,
+   "spk": "me"
+  },
+  {
+   "w": "Oh,",
+   "s": 2901.48,
+   "e": 2901.68,
+   "spk": "me"
+  },
+  {
+   "w": "NO SNOWBALLS",
+   "s": 2903.75,
+   "e": 2905.15,
+   "spk": "callout"
+  },
+  {
+   "w": "man.",
+   "s": 2906.38,
+   "e": 2906.8,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2906.86,
+   "e": 2906.96,
+   "spk": "me"
+  },
+  {
+   "w": "gotta",
+   "s": 2906.96,
+   "e": 2907.14,
+   "spk": "me"
+  },
+  {
+   "w": "go",
+   "s": 2907.14,
+   "e": 2907.3,
+   "spk": "me"
+  },
+  {
+   "w": "get",
+   "s": 2907.3,
+   "e": 2907.46,
+   "spk": "me"
+  },
+  {
+   "w": "it.",
+   "s": 2907.46,
+   "e": 2908.12,
+   "spk": "me"
+  },
+  {
+   "w": "I",
+   "s": 2910.62,
+   "e": 2910.96,
+   "spk": "me"
+  },
+  {
+   "w": "gotta",
+   "s": 2910.96,
+   "e": 2911.08,
+   "spk": "me"
+  },
+  {
+   "w": "go",
+   "s": 2911.08,
+   "e": 2911.16,
+   "spk": "me"
+  },
+  {
+   "w": "re-up",
+   "s": 2911.16,
+   "e": 2911.36,
+   "spk": "me"
+  },
+  {
+   "w": "on",
+   "s": 2911.36,
+   "e": 2911.48,
+   "spk": "me"
+  },
+  {
+   "w": "my",
+   "s": 2911.48,
+   "e": 2911.62,
+   "spk": "me"
+  },
+  {
+   "w": "snowballs",
+   "s": 2911.62,
+   "e": 2912.02,
+   "spk": "me"
+  },
+  {
+   "w": "real",
+   "s": 2912.02,
+   "e": 2912.22,
+   "spk": "me"
+  },
+  {
+   "w": "quick.",
+   "s": 2912.22,
+   "e": 2912.46,
+   "spk": "me"
+  }
+ ],
+ "zooms": [
+  {
+   "t0": 2748.0,
+   "t1": 2751.0,
+   "box": "feed"
+  },
+  {
+   "t0": 2782.0,
+   "t1": 2784.6,
+   "box": "feed"
+  },
+  {
+   "t0": 2904.0,
+   "t1": 2907.0,
+   "box": "feed"
+  }
+ ],
+ "moods": [
+  [
+   2739.2,
+   2751.0,
+   "laugh"
+  ],
+  [
+   2766.0,
+   2809.0,
+   "shocked"
+  ],
+  [
+   2837.0,
+   2843.4,
+   "laugh"
+  ],
+  [
+   2899.5,
+   2906.0,
+   "rage"
+  ],
+  [
+   2906.0,
+   2912.4,
+   "laugh"
+  ]
+ ],
+ "boost": [
+  [
+   2739.4,
+   2740.3
+  ],
+  [
+   2749.6,
+   2750.6
+  ],
+  [
+   2769.4,
+   2770.4
+  ],
+  [
+   2781.8,
+   2782.6
+  ],
+  [
+   2841.1,
+   2843.2
+  ],
+  [
+   2899.7,
+   2901.2
+  ],
+  [
+   2906.2,
+   2912.3
+  ]
+ ],
+ "caption": "When you try to win with snowballs only and actually pull it off, until you run out. Warzone Rebirth Island. Would you go snowballs only? #callofduty #warzone #mrhype420 #rebirthisland #gaming",
+ "name": "2026-12-31_snowballs_until_i_ran_out"
+}

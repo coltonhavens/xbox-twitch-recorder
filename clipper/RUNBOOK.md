@@ -1190,3 +1190,11 @@ Example: gamehype/dec27_full_game_30kill/ (VOD 2959549470, 30-kill MW4 Dominatio
 - Long videos: Nov 27 stream 2944595531 game at VOD ~1455-2141 = Rebirth Casual Resurgence VICTORY 31 kills (AAR at VOD ~2225, only in the next window). Built + queued (gamehype/2026-12-30_long_wz31_rebirth). Same stream's Zodiac game (VICTORY 10 kills, VOD ~2330-3124) is weak: last kill ~2840. Dec 10 stream 2954745284 game VOD ~2410-3180: Rebirth 2ND PLACE 15 kills 2.83 E/D 6742 damage (stats card at window local ~1030-1035 = VOD ~3180-3185), lots of snowball talk: second long video.
 - reel_wz.py dropkill index is 1-based (h1..h3). [0, t] crashes at the very end (drop_at None) after every piece is rendered; pieces are cached, so fixing the cfg and rerunning is quick.
 - Title search check blocked again (web fetch approval not answered in a scheduled run): titles use phrases verified Dec 28.
+
+## NIGHTLY NOTES Dec 31
+- Still no stream newer than Dec 16 (Twitch lists 0 VODs; no new MrHype420-*.mp4 in Drive). GHL: 2 @mrhype4208 posts scheduled Dec 31-Jan 4 (the Dec 30 nightly clips, Dec 31 16:00Z + 18:00Z), so up to 5 clips; 3 passed.
+- Source: the Dec 30 long-video windows (artifact 18268288378, run 52815753543: wzA_2944595531.mp4 = VOD 1300-2180, wzB = 2170-3140, wzC_2954745284.mp4 = VOD 2150-3240; expires ~Jan 6). The long-video cfg files (gamehype/2026-12-30_long_*/cfg_*.json ticks + lines, vt.txt) point at kills and lit lines again.
+- wzC (Dec 10 snowball game): the Dec 10 hype edit used VOD 2563-2731, so only kills after that are clip material. Snowball life 2739-2912 clipped (snowballs until he ran out).
+- wzA (Nov 27 31-kill Rebirth win): the bottom-center kill cards show ONE LIFE from the 10TH KILL (MERCILESS from a throwing knife, VOD 1693.6) to the 30TH (2103.3). Read the card crop (720p crop 560x150 at 360,570, 0.3 s after each HUD tick) to prove a long life fast. 15TH-23RD still unused (no clean lines).
+- wzB not checked tonight (Zodiac game, noted weak Dec 30). Kills 1-9 of the wzA life (before VOD 1693) not checked.
+- Local test render with the twitch_fetch shim (Dec 28 note) on all 3 plans before pushing.

@@ -1,0 +1,117 @@
+{
+ "vod": "2944595531",
+ "pieces": [
+  [
+   2016.0,
+   2026.0
+  ],
+  [
+   2032.8,
+   2034.8
+  ],
+  [
+   2037.5,
+   2044.0
+  ],
+  [
+   2049.0,
+   2054.5
+  ],
+  [
+   2077.0,
+   2083.0
+  ],
+  [
+   2099.0,
+   2105.0
+  ]
+ ],
+ "title": "Kills 24 to 30\nSTILL THE SAME LIFE",
+ "meaning": "Late in a 31-kill Rebirth win he is still on the same life: the game's own kill cards count 24TH to 30TH KILL (a double and a sniper kill on the way).",
+ "story": "setup: the kill card reads 24TH KILL (VOD 2019.3) -> 25TH (2024.3) -> 'Vamos!' (2033.5) -> window double 26TH+27TH (2040.9/2041.2) -> 28TH (2052.3) -> sniper 29TH (2081.0) -> payoff 30TH KILL card (2103.3), same life. Kill cards read by eye. His only lines here are 'Vamos!' (voice tag lit); the post-game talk after the 31st kill is already clipped (my_bullet_mattered).",
+ "type": "gameplay",
+ "setup": "same life, 24th kill...",
+ "words": [
+  {
+   "w": "24!",
+   "s": 2019.1,
+   "e": 2020.1,
+   "spk": "callout"
+  },
+  {
+   "w": "25!",
+   "s": 2024.1,
+   "e": 2025.1,
+   "spk": "callout"
+  },
+  {
+   "w": "Vamos!",
+   "s": 2033.5,
+   "e": 2034.2,
+   "spk": "me"
+  },
+  {
+   "w": "26!",
+   "s": 2040.7,
+   "e": 2041.2,
+   "spk": "callout"
+  },
+  {
+   "w": "27! DOUBLE",
+   "s": 2041.1,
+   "e": 2042.5,
+   "spk": "callout"
+  },
+  {
+   "w": "28!",
+   "s": 2052.1,
+   "e": 2053.1,
+   "spk": "callout"
+  },
+  {
+   "w": "29! SNIPED",
+   "s": 2080.8,
+   "e": 2082.2,
+   "spk": "callout"
+  },
+  {
+   "w": "30!",
+   "s": 2103.1,
+   "e": 2104.7,
+   "spk": "callout"
+  }
+ ],
+ "zooms": [
+  {
+   "t0": 2041.2,
+   "t1": 2044.0,
+   "box": "feed"
+  }
+ ],
+ "moods": [
+  [
+   2016.0,
+   2026.0,
+   "shocked"
+  ],
+  [
+   2032.8,
+   2034.8,
+   "laugh"
+  ],
+  [
+   2037.5,
+   2105.0,
+   "shocked"
+  ]
+ ],
+ "boost": [
+  [
+   2033.3,
+   2034.4,
+   3.0
+  ]
+ ],
+ "caption": "Kill 24 to kill 30 and still on the same life. Count the kill cards. Warzone Rebirth Island, 31-kill win. How long do your lives last? #callofduty #warzone #mrhype420 #rebirthisland #gaming",
+ "name": "2026-12-31_kills_24_to_30_same_life"
+}
