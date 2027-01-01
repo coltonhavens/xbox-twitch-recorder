@@ -4506,6 +4506,22 @@
    "plan": "gamehype/oneshot_styles/montage_rotation_2026-12-31_r11.json",
    "posted": "Daily Clips/2026-12-31 (Mac poster)",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/945a0db4-cb87-430b-8025-853d8fb869ee.mp4"
+  },
+  {
+   "date": "2027-01-01",
+   "rotation": "r12",
+   "theme": "Stay Frosty snowman mode only: triple, the 4-snipe life (g_frosty, first use in a rotation), collateral double, triple collateral last",
+   "hook": "g_frosty fourth snipe 17.4 (4 SNIPES. ONE LIFE., first time as hook; XP popups 8.7/10.1/12.1/17.4 checked by eye, BLOODTHIRSTY)",
+   "order": [
+    "g 17.4 hook",
+    "f_frosty",
+    "g_frosty four",
+    "h 23.02",
+    "h 8.48"
+   ],
+   "plan": "gamehype/oneshot_styles/montage_rotation_2027-01-01_r12.json",
+   "posted": "Daily Clips/2027-01-01 (Mac poster)",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/ac6482e7-997d-4a78-a22f-0cdcbb1105a2.mp4"
   }
  ],
  "knife_rankit": [
@@ -4586,6 +4602,15 @@
    "B": "2956388876 3152 two hatchets one life",
    "C": "2951673665 2663 three knives one life",
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/1ea68356-d69b-4771-a6ab-b393bfdf196e.mp4"
+  },
+  {
+   "date": "2027-01-01",
+   "queued": "Daily Clips/2027-01-01/rankit_throwing_knives_2027-01-01.mp4",
+   "config": "rankit_knife_10.json",
+   "A": "2955228694 605 long throw",
+   "B": "2951673665 2618 two knives one life",
+   "C": "2955990978 3936 three knives in 4 s",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/66ee9aed-c2f0-4d18-82e2-f74b5270688f.mp4"
   }
  ],
  "knife_shorts": [
@@ -4715,6 +4740,22 @@
     "2951673665 5543 four knives one life (finale)"
    ],
    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/d3a3e9cd-f002-48f2-bb1c-563c350e8aff.mp4"
+  },
+  {
+   "date": "2027-01-01",
+   "queued": "Daily Clips/2027-01-01/throwing_knife_2027-01-01.mp4",
+   "plan": "knife_short_2027-01-01_k10.json",
+   "hook": "2956337061 2548 second knife 10.88 (2 KNIVES. 4 SECONDS., first time as hook)",
+   "plays": [
+    "2955228694 605 long",
+    "2951673665 2618 two knives",
+    "2956337061 2548 three in 6 s",
+    "2956337061 809 long",
+    "2956388876 3152 two hatchets",
+    "2955990978 3936 three in 4 s",
+    "2951673665 5543 four knives one life (finale)"
+   ],
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_31wUodB3b7VAOPnCqjMV76s2ceT/2fc8d204-6633-45bb-a617-8a906e337348.mp4"
   }
  ],
  "knife_youtube_long": [
