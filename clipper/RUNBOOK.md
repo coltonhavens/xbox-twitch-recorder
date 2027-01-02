@@ -1235,3 +1235,11 @@ Example: gamehype/dec27_full_game_30kill/ (VOD 2959549470, 30-kill MW4 Dominatio
 - z27 copy of reel_wz.py adds "silence" ranges (game + mic at 0, music only): used for his business talk over the killcam / 6TH PLACE card (VOD 1766-1790), killcam cut out.
 - enc2200.sh run with setsid from a wrapper: the wrapper returns at once; never start a second encode to the same output name (two pass-2 runs wrote one file).
 - Helper Results Jan 1: Dec 30 jobs all ok (31-kill posted Jan 1 01:05Z, 15-kill scheduled Jan 1 20:05Z, both saves ok). The two Dec 31 jobs (Jan 2 01:05Z / 20:05Z) had no answer ~24 h after they were queued.
+
+## NIGHTLY NOTES Jan 2 2027
+- Still no stream newer than Dec 16 (Twitch lists 0 VODs). GHL get-posts returned 401 "route not yet supported by the IAM Service" twice: the queue could not be read, so 3 clips (the base count).
+- Tonight = 3 whole-game count-ups (TOP RULE) from the long-video windows still on disk: 14-kill Rebirth win (2945683422, wz14), 15-kill 2ND PLACE snowball game (2954745284, wzC), 13-kill Casual Rebirth win (2944595531, wz13). Ticks from the long-video cfg files, each checked on a pre/post HUD sheet (0 -> N = end screen).
+- clipper/mkplan_wholegame.py builds these plans from a small json (ticks + cfg lines + extras + covers); kill windows tick-3.5 .. tick+1.8, lines -0.5/+0.7, merge gaps < 2.5 s, callouts "N!" on each tick, boost + bleep from the lines.
+- Lines said over black / killcams after a win go over the end card with "covers" (picture from the end-card time, his audio kept).
+- The vertical crop cuts off the KILLS box on the VICTORY / placement card (only E/D and damage show). The N! callouts carry the count; a "zooms" box for the end-card KILLS number would fix it (renderer upgrade).
+- All long-video windows with cfg ticks are now used for whole-game clips except kb33 (Kill Block 33 kills, mostly business talk) and wz22 (Zodiac, almost no lines). wz14/wz13 artifact (run 52360819492) expires Jan 4, wzC (run 52815753543) Jan 6.

@@ -1,0 +1,415 @@
+{
+ "vod": "2944595531",
+ "pieces": [
+  [
+   608.0,
+   613.3
+  ],
+  [
+   630.5,
+   635.8
+  ],
+  [
+   730.0,
+   739.5
+  ],
+  [
+   748.5,
+   753.8
+  ],
+  [
+   771.3,
+   776.6
+  ],
+  [
+   803.0,
+   808.3
+  ],
+  [
+   908.7,
+   911.4
+  ],
+  [
+   932.5,
+   937.8
+  ],
+  [
+   943.5,
+   948.8
+  ],
+  [
+   1040.3,
+   1047.0
+  ],
+  [
+   1068.7,
+   1074.0
+  ],
+  [
+   1180.3,
+   1185.6
+  ],
+  [
+   1247.9,
+   1254.2
+  ],
+  [
+   1259.0,
+   1264.3
+  ],
+  [
+   1270.0,
+   1282.4
+  ],
+  [
+   1298.2,
+   1300.6
+  ],
+  [
+   1302.4,
+   1304.7
+  ]
+ ],
+ "title": "13 KILL WIN\nWATCH THE COUNT",
+ "meaning": "A whole Warzone Rebirth Island Casual Resurgence win: all 13 of his kills in order with the game's kill counter going up 0 to 13, mostly sniper kills, one death and a kill that lands while he redeploys, a double, a laggy connection, and the VICTORY screen with 13 kills.",
+ "story": "setup: 1ST kill 611.5 (sniper) -> 2 -> 3, downs Flatlight, gets killed (~738) -> redeploying, the downed enemy dies: 4 ticks while he's in the air (752, kill feed zoomed) -> 5, 6 -> 'My shots are garbage' -> 7, 8 -> sniper double 9 + 10 in 1.4 s -> 11 -> 12 -> 'My internet is a little laggy, just a touch' -> 13 (sniper) -> 'I'm hurt, can't tell what's going on' -> payoff: VICTORY 13 kills, 'We just finished, we just won the game. Winner winner.' HUD counter read at every tick (0->13 = VICTORY 13). Kill 4 is not seen on screen (bleed-out while he redeploys); the counter and feed show it.",
+ "type": "gameplay",
+ "setup": "one game. count every kill...",
+ "words": [
+  {
+   "w": "1!",
+   "s": 611.35,
+   "e": 612.1,
+   "spk": "callout"
+  },
+  {
+   "w": "2!",
+   "s": 633.85,
+   "e": 634.6,
+   "spk": "callout"
+  },
+  {
+   "w": "3!",
+   "s": 733.35,
+   "e": 734.1,
+   "spk": "callout"
+  },
+  {
+   "w": "4!",
+   "s": 751.85,
+   "e": 752.6,
+   "spk": "callout"
+  },
+  {
+   "w": "5!",
+   "s": 774.65,
+   "e": 775.4,
+   "spk": "callout"
+  },
+  {
+   "w": "6!",
+   "s": 806.35,
+   "e": 807.1,
+   "spk": "callout"
+  },
+  {
+   "w": "My",
+   "s": 909.24,
+   "e": 909.38,
+   "spk": "me"
+  },
+  {
+   "w": "shots",
+   "s": 909.38,
+   "e": 909.84,
+   "spk": "me"
+  },
+  {
+   "w": "are",
+   "s": 909.84,
+   "e": 910.06,
+   "spk": "me"
+  },
+  {
+   "w": "garbage.",
+   "s": 910.06,
+   "e": 910.72,
+   "spk": "me"
+  },
+  {
+   "w": "7!",
+   "s": 935.85,
+   "e": 936.6,
+   "spk": "callout"
+  },
+  {
+   "w": "8!",
+   "s": 946.85,
+   "e": 947.6,
+   "spk": "callout"
+  },
+  {
+   "w": "9!",
+   "s": 1043.65,
+   "e": 1044.4,
+   "spk": "callout"
+  },
+  {
+   "w": "10!",
+   "s": 1045.05,
+   "e": 1045.8,
+   "spk": "callout"
+  },
+  {
+   "w": "11!",
+   "s": 1072.05,
+   "e": 1072.8,
+   "spk": "callout"
+  },
+  {
+   "w": "12!",
+   "s": 1183.65,
+   "e": 1184.4,
+   "spk": "callout"
+  },
+  {
+   "w": "My",
+   "s": 1248.4,
+   "e": 1248.7,
+   "spk": "me"
+  },
+  {
+   "w": "internet",
+   "s": 1248.7,
+   "e": 1248.98,
+   "spk": "me"
+  },
+  {
+   "w": "is",
+   "s": 1248.98,
+   "e": 1249.12,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 1249.12,
+   "e": 1249.3,
+   "spk": "me"
+  },
+  {
+   "w": "little",
+   "s": 1249.3,
+   "e": 1249.4,
+   "spk": "me"
+  },
+  {
+   "w": "laggy,",
+   "s": 1249.4,
+   "e": 1250.0,
+   "spk": "me"
+  },
+  {
+   "w": "just",
+   "s": 1252.58,
+   "e": 1252.82,
+   "spk": "me"
+  },
+  {
+   "w": "a",
+   "s": 1252.82,
+   "e": 1253.06,
+   "spk": "me"
+  },
+  {
+   "w": "touch.",
+   "s": 1253.06,
+   "e": 1253.5,
+   "spk": "me"
+  },
+  {
+   "w": "13!",
+   "s": 1262.35,
+   "e": 1263.1,
+   "spk": "callout"
+  },
+  {
+   "w": "I'm",
+   "s": 1270.55,
+   "e": 1271.19,
+   "spk": "me"
+  },
+  {
+   "w": "hurt,",
+   "s": 1271.19,
+   "e": 1271.39,
+   "spk": "me"
+  },
+  {
+   "w": "can't",
+   "s": 1272.29,
+   "e": 1273.47,
+   "spk": "me"
+  },
+  {
+   "w": "tell",
+   "s": 1273.47,
+   "e": 1273.69,
+   "spk": "me"
+  },
+  {
+   "w": "what's",
+   "s": 1273.69,
+   "e": 1273.89,
+   "spk": "me"
+  },
+  {
+   "w": "going",
+   "s": 1273.89,
+   "e": 1274.05,
+   "spk": "me"
+  },
+  {
+   "w": "on.",
+   "s": 1274.05,
+   "e": 1274.59,
+   "spk": "me"
+  },
+  {
+   "w": "We",
+   "s": 1298.68,
+   "e": 1299.26,
+   "spk": "me"
+  },
+  {
+   "w": "just",
+   "s": 1299.26,
+   "e": 1299.38,
+   "spk": "me"
+  },
+  {
+   "w": "finished,",
+   "s": 1299.38,
+   "e": 1299.66,
+   "spk": "me"
+  },
+  {
+   "w": "we",
+   "s": 1299.66,
+   "e": 1299.86,
+   "spk": "me"
+  },
+  {
+   "w": "just",
+   "s": 1299.86,
+   "e": 1300.0,
+   "spk": "me"
+  },
+  {
+   "w": "won",
+   "s": 1300.0,
+   "e": 1300.16,
+   "spk": "me"
+  },
+  {
+   "w": "the",
+   "s": 1300.16,
+   "e": 1300.3,
+   "spk": "me"
+  },
+  {
+   "w": "game.",
+   "s": 1300.3,
+   "e": 1300.46,
+   "spk": "me"
+  },
+  {
+   "w": "Winner",
+   "s": 1302.6,
+   "e": 1303.36,
+   "spk": "me"
+  },
+  {
+   "w": "winner.",
+   "s": 1303.36,
+   "e": 1304.02,
+   "spk": "me"
+  }
+ ],
+ "zooms": [
+  {
+   "t0": 752.0,
+   "t1": 753.8,
+   "box": "feed"
+  },
+  {
+   "t0": 1043.9,
+   "t1": 1047.0,
+   "box": "feed"
+  }
+ ],
+ "moods": [
+  [
+   600,
+   736,
+   "shocked"
+  ],
+  [
+   736,
+   749,
+   "rage"
+  ],
+  [
+   749,
+   905,
+   "shocked"
+  ],
+  [
+   905,
+   912,
+   "rage"
+  ],
+  [
+   912,
+   1282,
+   "shocked"
+  ],
+  [
+   1282,
+   1305,
+   "laugh"
+  ]
+ ],
+ "boost": [
+  [
+   909.14,
+   910.87
+  ],
+  [
+   1248.3,
+   1253.65
+  ],
+  [
+   1270.45,
+   1274.74
+  ],
+  [
+   1298.58,
+   1304.17
+  ]
+ ],
+ "bleep": [],
+ "caption": "13 kills, one Warzone win, most of them with a sniper. Watch the count go from 0 to 13, even with laggy internet. Rebirth Island Casual Resurgence. What's your go-to sniper? #callofduty #warzone #mrhype420 #codclips #gaming",
+ "name": "2027-01-02_13_kill_win_count",
+ "covers": [
+  {
+   "t0": 1298.2,
+   "t1": 1300.6,
+   "from": 1282.4
+  },
+  {
+   "t0": 1302.4,
+   "t1": 1304.7,
+   "from": 1284.5
+  }
+ ]
+}
